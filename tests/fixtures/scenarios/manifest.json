@@ -1,7 +1,7 @@
 {
   "files": {
     "golden.json": {
-      "sha256": "816336d3e6cf0f8d5bcab1d12670d62bb7b25eb0219cfa6398f7f17e7219f5ac",
+      "sha256": "c711f3fec2a81793e8bc291057f3fa7c8f97e81c71cb0651141888a2598c8891",
       "source": "scratchpad/proto/oracle/golden.json",
       "producedBy": "engine/scripts/generate-scenarios.ts",
       "scenarios": 163,

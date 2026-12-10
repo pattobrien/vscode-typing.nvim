@@ -5,7 +5,178 @@
     "commit": "08f343be02ce1b20296470396a42f0fa47820449",
     "license": "MIT",
     "root": "editors/vscode",
-    "licenseFile": "LICENSE.md",
+    "licenseFile": "editors/vscode/LICENSE.md",
     "languages": ["toml"]
+  },
+  {
+    "name": "prisma",
+    "repository": "prisma/language-tools",
+    "commit": "0b0562e5674df974cc95199c44d907e8845f74a2",
+    "license": "Apache-2.0",
+    "root": "packages/vscode",
+    "licenseFile": "LICENSE",
+    "languages": ["prisma"]
+  },
+  {
+    "name": "hashicorp-syntax",
+    "repository": "hashicorp/syntax",
+    "commit": "552e39b6df1d01ebaadfbe32f9e220854ba04491",
+    "license": "MPL-2.0",
+    "root": "",
+    "licenseFile": "LICENSE",
+    "languages": []
+  },
+  {
+    "name": "terraform",
+    "repository": "hashicorp/vscode-terraform",
+    "commit": "ca39d1821816a3769006f6857f770a3a65fbf619",
+    "license": "MPL-2.0",
+    "root": "",
+    "licenseFile": "LICENSE",
+    "languages": ["terraform", "terraform-vars"],
+    "grammarsFrom": "hashicorp-syntax"
+  },
+  {
+    "name": "hcl",
+    "repository": "hashicorp/vscode-hcl",
+    "commit": "c863c5bb0a8ba6a6cda192019c18afa4c181921b",
+    "license": "MPL-2.0",
+    "root": "",
+    "licenseFile": "LICENSE",
+    "languages": ["hcl"],
+    "grammarsFrom": "hashicorp-syntax"
+  },
+  {
+    "name": "graphql",
+    "repository": "graphql/graphiql",
+    "commit": "53c2c605a74bd62966809c18a1c3c5191e681927",
+    "license": "MIT",
+    "root": "packages/vscode-graphql-syntax",
+    "licenseFile": "packages/vscode-graphql-syntax/LICENSE",
+    "languages": ["graphql"]
+  },
+  {
+    "name": "protobuf",
+    "repository": "DrBlury/protobuf-vsc-extension",
+    "commit": "d4306292d22319f96e784a979ae70b2f1fb84525",
+    "license": "MIT",
+    "root": "",
+    "licenseFile": "LICENSE",
+    "languages": ["proto", "textproto"]
+  },
+  {
+    "name": "nix-ide",
+    "repository": "nix-community/vscode-nix-ide",
+    "commit": "1d26f139a6ff4ce22ca18faabc3d2596513470ac",
+    "license": "MIT",
+    "root": "",
+    "licenseFile": "LICENSE",
+    "languages": ["nix"]
+  },
+  {
+    "name": "kotlin",
+    "repository": "fwcd/vscode-kotlin",
+    "commit": "99e5ab9fc9ea7d951c0c693eb93d19a3ac3577ca",
+    "license": "MIT",
+    "root": "",
+    "licenseFile": "LICENSE",
+    "languages": ["kotlin"]
+  },
+  {
+    "name": "zig",
+    "repository": "ziglang/vscode-zig",
+    "commit": "ac345ffb9e3f8ccf2558da42ecefa62f571b53a9",
+    "license": "MIT",
+    "root": "",
+    "licenseFile": "LICENSE",
+    "languages": ["zig"]
+  },
+  {
+    "name": "json5",
+    "repository": "mrmlnc/vscode-json5",
+    "commit": "e884b89929103ff009322c393080ff45a4544e88",
+    "license": "MIT",
+    "root": "",
+    "licenseFile": "LICENSE",
+    "languages": ["json5"]
+  },
+  {
+    "name": "just",
+    "repository": "nefrob/vscode-just",
+    "commit": "2218b62d78a36afa1cf0007961d308639f28973c",
+    "license": "MIT",
+    "root": "",
+    "licenseFile": "LICENSE",
+    "languages": ["just"]
+  },
+  {
+    "name": "vscode-go",
+    "repository": "golang/vscode-go",
+    "commit": "480dbd8ae35c3f171e746ea8967806d6ecaa08bf",
+    "license": "MIT",
+    "root": "extension",
+    "licenseFile": "extension/LICENSE",
+    "languages": ["go.mod", "go.work", "go.sum"]
+  },
+  {
+    "name": "vitest",
+    "repository": "vitest-dev/vscode",
+    "commit": "86bb5e8b7eb56977e16afacc0cdba117284b94b7",
+    "license": "MIT",
+    "root": "",
+    "licenseFile": "LICENSE",
+    "languages": ["vitest-snapshot"]
+  },
+  {
+    "name": "mermaid-chart",
+    "repository": "Mermaid-Chart/vscode-mermaid-chart",
+    "commit": "cfe6581dc05bfd3a00e841dbe094c7420cf6a439",
+    "license": "MIT",
+    "root": "",
+    "licenseFile": "LICENSE",
+    "languages": ["mermaid"]
+  },
+  {
+    "name": "tailwindcss",
+    "repository": "tailwindlabs/tailwindcss-intellisense",
+    "commit": "5067ff7ec0b4b8bb5c3325a69c1f3410eb5b350a",
+    "license": "MIT",
+    "root": "packages/vscode-tailwindcss",
+    "licenseFile": "packages/vscode-tailwindcss/LICENSE",
+    "languages": ["tailwindcss"],
+    "scopes": [
+      "tailwindcss.at-rules.injection",
+      "tailwindcss.at-apply.injection",
+      "tailwindcss.theme-fn.injection",
+      "tailwindcss.screen-fn.injection",
+      "tailwindcss.at-rules.scss.injection"
+    ]
+  },
+  {
+    "name": "astro",
+    "repository": "withastro/astro",
+    "commit": "49d7ab655036ed06ed66121eb43b13b31b580315",
+    "license": "MIT",
+    "root": "packages/language-tools/vscode",
+    "licenseFile": "packages/language-tools/vscode/LICENSE",
+    "languages": ["astro"]
+  },
+  {
+    "name": "vue",
+    "repository": "vuejs/language-tools",
+    "commit": "8ddc6b89494286afa7832f6da334cb1f6db065ef",
+    "license": "MIT",
+    "root": "extensions/vscode",
+    "licenseFile": "extensions/vscode/LICENSE",
+    "languages": ["vue"],
+    "scopes": [
+      "vue.directives",
+      "vue.interpolations",
+      "vue.v-pre.html",
+      "vue.v-pre.pug",
+      "vue.pug.raw-text",
+      "vue.sfc.script.leading-operator-fix",
+      "vue.sfc.style.variable.injection"
+    ]
   }
 ]

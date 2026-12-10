@@ -50,10 +50,14 @@ const ThirdPartyExtension = z.object({
   root: z.string(),
   licenseFile: z.string(),
   languages: z.array(z.string()),
+  scopes: z.array(z.string()).default([]),
+  grammarsFrom: z.string().optional(),
 });
+type ThirdPartyExtension = z.infer<typeof ThirdPartyExtension>;
 const thirdParty = z
   .array(ThirdPartyExtension)
   .parse(JSON.parse(readFileSync(path.join(root, "engine", "extensions.json"), "utf8")));
+const thirdPartyByName = new Map(thirdParty.map((extension) => [extension.name, extension]));
 
 const ExtensionManifest = z.object({
   contributes: z
@@ -125,8 +129,8 @@ function vendor(extension: string, relative: string) {
   return target;
 }
 
-function vendorThirdParty(extension: z.infer<typeof ThirdPartyExtension>, relative: string) {
-  const file = path.posix.join(extension.root, normalize(relative));
+function fetchThirdParty(extension: ThirdPartyExtension, file: string, target: string) {
+  if (files[target]) return target;
   const bytes = execFileSync(
     "gh",
     [
@@ -137,11 +141,34 @@ function vendorThirdParty(extension: z.infer<typeof ThirdPartyExtension>, relati
     ],
     { maxBuffer: 64 * 1024 * 1024 },
   );
-  const target = `${extension.name}/${normalize(relative)}`;
   mkdirSync(path.dirname(path.join(outDir, target)), { recursive: true });
   writeFileSync(path.join(outDir, target), bytes);
   files[target] = createHash("sha256").update(bytes).digest("hex");
   return target;
+}
+
+function vendorThirdParty(extension: ThirdPartyExtension, relative: string) {
+  return fetchThirdParty(
+    extension,
+    path.posix.join(extension.root, normalize(relative)),
+    `${extension.name}/${normalize(relative)}`,
+  );
+}
+
+function vendorThirdPartyLicense(extension: ThirdPartyExtension) {
+  return fetchThirdParty(
+    extension,
+    extension.licenseFile,
+    `${extension.name}/${path.posix.basename(extension.licenseFile)}`,
+  );
+}
+
+function grammarProvider(extension: ThirdPartyExtension) {
+  if (!extension.grammarsFrom) return extension;
+  const provider = thirdPartyByName.get(extension.grammarsFrom);
+  if (!provider)
+    throw new Error(`${extension.name}: unknown grammarsFrom ${extension.grammarsFrom}`);
+  return provider;
 }
 
 for (const extension of readdirSync(extensionsDir).sort()) {
@@ -164,21 +191,31 @@ for (const extension of thirdParty) {
   const manifest = ExtensionManifest.parse(
     parse(readFileSync(path.join(outDir, vendorThirdParty(extension, "package.json")), "utf8")),
   );
-  vendorThirdParty(extension, extension.licenseFile);
+  vendorThirdPartyLicense(extension);
+  const taken = new Set<string>();
   for (const language of manifest.contributes?.languages ?? []) {
     if (!extension.languages.includes(language.id)) continue;
     const configuration = language.configuration
       ? vendorThirdParty(extension, language.configuration)
       : undefined;
     languages.push({ ...language, configuration, extension: extension.name });
+    taken.add(language.id);
   }
+  const provider = grammarProvider(extension);
   for (const grammar of manifest.contributes?.grammars ?? []) {
-    if (!grammar.language || !extension.languages.includes(grammar.language)) continue;
+    const wanted = grammar.language
+      ? extension.languages.includes(grammar.language)
+      : extension.scopes.includes(grammar.scopeName);
+    if (!wanted) continue;
     grammars.push({
       ...grammar,
-      path: vendorThirdParty(extension, grammar.path),
-      extension: extension.name,
+      path: vendorThirdParty(provider, grammar.path),
+      extension: provider.name,
     });
+    taken.add(grammar.language ?? grammar.scopeName);
+  }
+  for (const wanted of [...extension.languages, ...extension.scopes]) {
+    if (!taken.has(wanted)) throw new Error(`${extension.name}: ${wanted} is not contributed`);
   }
 }
 

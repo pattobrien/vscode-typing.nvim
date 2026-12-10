@@ -1,0 +1,1084 @@
+{
+  "name": "protobuf-vsc",
+  "displayName": "Protobuf VSC",
+  "description": "Comprehensive Protocol Buffers support for VS Code with syntax highlighting, IntelliSense, diagnostics, formatting, protoc compilation, breaking change detection, and more. Successor to vscode-proto3.",
+  "version": "v0.0.0-dev",
+  "publisher": "DrBlury",
+  "author": {
+    "name": "Julian Bensch",
+    "url": "https://github.com/DrBlury"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DrBlury/protobuf-vsc-extension"
+  },
+  "bugs": {
+    "url": "https://github.com/DrBlury/protobuf-vsc-extension/issues"
+  },
+  "homepage": "https://github.com/DrBlury/protobuf-vsc-extension#readme",
+  "icon": "logo.png",
+  "galleryBanner": {
+    "color": "#1e1e1e",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.109.0"
+  },
+  "allowScripts": {
+    "@vscode/vsce-sign@2.1.0": true,
+    "esbuild@0.28.2": true,
+    "keytar@7.9.0": true,
+    "libxmljs2@0.37.0": true,
+    "tree-sitter-cli@0.26.13": true
+  },
+  "categories": [
+    "Programming Languages",
+    "Linters",
+    "Formatters",
+    "Snippets"
+  ],
+  "activationEvents": [
+    "onLanguage:proto",
+    "onLanguage:textproto",
+    "onCustomEditor:protobuf.binaryInspector"
+  ],
+  "keywords": [
+    "protobuf",
+    "proto",
+    "protocol buffers",
+    "grpc",
+    "proto3",
+    "proto2",
+    "textproto",
+    "pbtxt",
+    "buf",
+    "protoc",
+    "protolint",
+    "clang-format",
+    "api",
+    "schema",
+    "serialization",
+    "rpc",
+    "microservices"
+  ],
+  "main": "./dist/extension.js",
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": false,
+      "description": "Protobuf VSC can run configured local toolchains and therefore requires a trusted workspace."
+    }
+  },
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "protobuf-explorer",
+          "title": "Protobuf",
+          "icon": "resources/protobuf-icon.svg"
+        }
+      ]
+    },
+    "languages": [
+      {
+        "id": "proto",
+        "aliases": [
+          "Protocol Buffers",
+          "protobuf",
+          "proto3",
+          "proto"
+        ],
+        "extensions": [
+          ".proto"
+        ],
+        "configuration": "./language-configuration.json"
+      },
+      {
+        "id": "textproto",
+        "aliases": [
+          "Protocol Buffers Text Format",
+          "textproto",
+          "pbtxt"
+        ],
+        "extensions": [
+          ".textproto",
+          ".pbtxt",
+          ".prototxt",
+          ".txtpb",
+          ".textpb",
+          ".pb.txt"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "proto",
+        "scopeName": "source.proto",
+        "path": "./syntaxes/proto.tmLanguage.json"
+      },
+      {
+        "language": "textproto",
+        "scopeName": "source.textproto",
+        "path": "./syntaxes/textproto.tmLanguage.json"
+      },
+      {
+        "scopeName": "markdown.codeblock.proto",
+        "path": "./syntaxes/proto.markdown-injection.json",
+        "injectTo": ["text.html.markdown"]
+      }
+    ],
+    "snippets": [
+      {
+        "language": "proto",
+        "path": "./snippets/proto.json"
+      }
+    ],
+    "configuration": {
+      "title": "Protobuf",
+      "properties": {
+        "protobuf.formatter.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable/disable the formatter and automatic semicolon fixes"
+        },
+        "protobuf.formatter.preset": {
+          "type": "string",
+          "enum": [
+            "minimal",
+            "google",
+            "buf",
+            "custom"
+          ],
+          "default": "minimal",
+          "description": "Formatter preset. 'minimal' uses built-in indenter. 'google' uses clang-format (if available). 'buf' uses buf format."
+        },
+        "protobuf.formatOnSave": {
+          "type": "boolean",
+          "default": false,
+          "description": "Automatically format proto files on save"
+        },
+        "protobuf.enableBetaFeatures": {
+          "type": "boolean",
+          "default": false,
+          "description": "Enable beta features such as the Playground (reload required)."
+        },
+        "protobuf.binaryInspector.enabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Enable the Protobuf Binary Inspector custom editor for .pb and .bin files."
+        },
+        "protobuf.indentSize": {
+          "type": "number",
+          "default": 2,
+          "minimum": 1,
+          "maximum": 8,
+          "description": "Number of spaces for indentation"
+        },
+        "protobuf.useTabIndent": {
+          "type": "boolean",
+          "default": false,
+          "description": "Use tabs instead of spaces"
+        },
+        "protobuf.maxLineLength": {
+          "type": "number",
+          "default": 120,
+          "minimum": 80,
+          "maximum": 200,
+          "description": "Maximum line length for formatting"
+        },
+        "protobuf.formatter.alignFields": {
+          "type": "boolean",
+          "default": true,
+          "description": "Align field names and field numbers for prettier formatting. When enabled, field numbers and option keys are vertically aligned."
+        },
+        "protobuf.formatter.insertEmptyLineBetweenDefinitions": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically insert a single empty line between top-level definitions (message/enum/service) when missing. Applies to the built-in formatter."
+        },
+        "protobuf.formatter.maxEmptyLines": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0,
+          "description": "Collapse runs of blank lines down to this limit when formatting. Set to 1 to keep at most one consecutive empty line."
+        },
+        "protobuf.formatter.preserveMultiLineFields": {
+          "type": "boolean",
+          "default": false,
+          "description": "Preserve multi-line field declarations. When enabled, field declarations split across multiple lines (e.g., 'type name =\\n    1;') are kept as-is instead of being joined to a single line."
+        },
+        "protobuf.organizeImports.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable or disable the organize imports feature. When disabled, no sorting or grouping of imports will be performed."
+        },
+        "protobuf.organizeImports.groupByCategory": {
+          "type": "boolean",
+          "default": true,
+          "description": "Group imports by category when organizing: Google well-known protos first, then third-party libraries (buf/, validate/, googleapis, etc.), then local project imports. Groups are separated by blank lines. When disabled, imports are sorted alphabetically without grouping."
+        },
+        "protobuf.semanticHighlighting.enabled": {
+          "type": "string",
+          "enum": [
+            "hybrid",
+            "semantic",
+            "textmate"
+          ],
+          "enumDescriptions": [
+            "Hybrid mode: Semantic tokens for types and names, TextMate for keywords and scalars",
+            "Semantic only: All highlighting from Tree-sitter semantic tokens (overrides TextMate)",
+            "TextMate only (default): All highlighting from TextMate grammar (disables semantic tokens)"
+          ],
+          "default": "textmate",
+          "description": "Choose highlighting mode: 'textmate' (default), 'hybrid' (Tree-sitter types with TextMate keywords), or 'semantic' (Tree-sitter only)"
+        },
+        "protobuf.includes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Additional paths to search for imports"
+        },
+        "protobuf.protoSrcsDir": {
+          "type": "string",
+          "default": "",
+          "description": "Optional subdirectory path to limit proto file searches (e.g., 'protos' or 'src/proto'). When set, proto files are searched in {workspaceFolder}/{protoSrcsDir}/** instead of {workspaceFolder}/**. This significantly improves performance in large repositories with many ignored files."
+        },
+        "protobuf.workspace.ignorePatterns": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Additional folders or gitignore-style patterns to exclude from workspace proto discovery (diagnostics, symbols, go-to-definition). Repository .gitignore files are honored automatically."
+        },
+        "protobuf.renumber.startNumber": {
+          "type": "number",
+          "default": 1,
+          "minimum": 1,
+          "description": "Starting field number when renumbering"
+        },
+        "protobuf.renumber.increment": {
+          "type": "number",
+          "default": 1,
+          "minimum": 1,
+          "maximum": 100,
+          "description": "Increment between field numbers when renumbering"
+        },
+        "protobuf.renumber.preserveReserved": {
+          "type": "boolean",
+          "default": true,
+          "description": "Skip reserved field numbers when renumbering"
+        },
+        "protobuf.renumber.skipInternalRange": {
+          "type": "boolean",
+          "default": true,
+          "description": "Skip the internal reserved range (19000-19999) when renumbering"
+        },
+        "protobuf.renumber.autoSuggestNext": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically suggest the next available field number in completions"
+        },
+        "protobuf.renumber.onFormat": {
+          "type": "boolean",
+          "default": false,
+          "description": "Automatically renumber fields sequentially when formatting (removes gaps like 1,2,3,5,6 -> 1,2,3,4,5)"
+        },
+        "protobuf.parser": {
+          "type": "string",
+          "enum": [
+            "tree-sitter",
+            "legacy"
+          ],
+          "enumDescriptions": [
+            "Tree-sitter parser (recommended).",
+            "Legacy custom parser used prior to Tree-sitter."
+          ],
+          "default": "tree-sitter",
+          "description": "Select which parser powers language features. Tree-sitter is the default; choose 'legacy' to force the original parser."
+        },
+        "protobuf.diagnostics.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable/disable all diagnostics"
+        },
+        "protobuf.diagnostics.useBuiltIn": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable/disable built-in AST-based diagnostics. When disabled, only external linters (buf, protolint) will provide diagnostics. Useful when testing Tree-sitter parser or preferring external tool validation."
+        },
+        "protobuf.diagnostics.namingConventions": {
+          "type": "boolean",
+          "default": false,
+          "description": "Check Protobuf style-guide naming conventions (PascalCase for messages/enums, snake_case for fields)"
+        },
+        "protobuf.diagnostics.referenceChecks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Check for undefined references"
+        },
+        "protobuf.diagnostics.importChecks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Validate import statements"
+        },
+        "protobuf.diagnostics.fieldTagChecks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Check for field tag issues (duplicates, reserved, out of range)"
+        },
+        "protobuf.diagnostics.duplicateFieldChecks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Check for duplicate field names"
+        },
+        "protobuf.diagnostics.discouragedConstructs": {
+          "type": "boolean",
+          "default": false,
+          "description": "Warn about valid but discouraged patterns"
+        },
+        "protobuf.diagnostics.deprecatedUsage": {
+          "type": "boolean",
+          "default": false,
+          "description": "Warn when deprecated fields or enum values are used"
+        },
+        "protobuf.diagnostics.unusedSymbols": {
+          "type": "boolean",
+          "default": false,
+          "description": "Warn about unused messages, enums, and services"
+        },
+        "protobuf.diagnostics.circularDependencies": {
+          "type": "boolean",
+          "default": true,
+          "description": "Detect circular import dependencies"
+        },
+        "protobuf.diagnostics.documentationComments": {
+          "type": "boolean",
+          "default": false,
+          "description": "Detect undocumented APIs"
+        },
+        "protobuf.diagnostics.editionFeatures": {
+          "type": "boolean",
+          "default": true,
+          "description": "Check for edition features usage and missing edition declarations"
+        },
+        "protobuf.diagnostics.breakingChanges": {
+          "type": "boolean",
+          "default": false,
+          "description": "Check for breaking changes against the configured baseline"
+        },
+        "protobuf.diagnostics.severity.namingConventions": {
+          "type": "string",
+          "enum": [
+            "error",
+            "warning",
+            "information",
+            "hint",
+            "none"
+          ],
+          "default": "warning",
+          "description": "Severity level for naming convention violations. Set to 'none' to disable this diagnostic category."
+        },
+        "protobuf.diagnostics.severity.referenceErrors": {
+          "type": "string",
+          "enum": [
+            "error",
+            "warning",
+            "information",
+            "hint",
+            "none"
+          ],
+          "default": "error",
+          "description": "Severity level for undefined reference errors. Set to 'none' to disable reference diagnostics."
+        },
+        "protobuf.diagnostics.severity.fieldTagIssues": {
+          "type": "string",
+          "enum": [
+            "error",
+            "warning",
+            "information",
+            "hint",
+            "none"
+          ],
+          "default": "error",
+          "description": "Severity level for field tag issues. Set to 'none' to disable field-tag and duplicate-field diagnostics."
+        },
+        "protobuf.diagnostics.severity.discouragedConstructs": {
+          "type": "string",
+          "enum": [
+            "error",
+            "warning",
+            "information",
+            "hint",
+            "none"
+          ],
+          "default": "warning",
+          "description": "Severity level for discouraged constructs. Set to 'none' to disable this diagnostic category."
+        },
+        "protobuf.diagnostics.severity.nonCanonicalImportPath": {
+          "type": "string",
+          "enum": [
+            "error",
+            "warning",
+            "information",
+            "hint",
+            "none"
+          ],
+          "default": "none",
+          "description": "Severity level for reporting of a non-canonical import path. Set to 'none' to suppress this warning."
+        },
+        "protobuf.diagnostics.severity.breakingChanges": {
+          "type": "string",
+          "enum": [
+            "error",
+            "warning",
+            "information",
+            "hint",
+            "none"
+          ],
+          "default": "error",
+          "description": "Severity level for breaking changes. Set to 'none' to disable breaking-change diagnostics."
+        },
+        "protobuf.completion.autoImport": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically add import statements when completing types from other files"
+        },
+        "protobuf.completion.includeGoogleTypes": {
+          "type": "boolean",
+          "default": true,
+          "description": "Include Google well-known types in completions"
+        },
+        "protobuf.hover.showFieldNumbers": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show field numbers in hover information"
+        },
+        "protobuf.hover.showDocumentation": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show documentation comments in hover information"
+        },
+        "protobuf.protoc.path": {
+          "type": "string",
+          "default": "protoc",
+          "description": "Path to the protoc compiler. Defaults to 'protoc' in PATH"
+        },
+        "protobuf.protoc.compileOnSave": {
+          "type": "boolean",
+          "default": false,
+          "description": "Automatically compile proto files on save (legacy, use codegen.generateOnSave instead)"
+        },
+        "protobuf.codegen.generateOnSave": {
+          "type": "boolean",
+          "default": false,
+          "description": "Automatically generate code from proto files on save"
+        },
+        "protobuf.codegen.tool": {
+          "type": "string",
+          "enum": [
+            "protoc",
+            "buf"
+          ],
+          "default": "buf",
+          "enumDescriptions": [
+            "Use protoc compiler with configured options",
+            "Use buf generate with buf.gen.yaml configuration"
+          ],
+          "description": "Code generation tool to use"
+        },
+        "protobuf.protoc.compileAllPath": {
+          "type": "string",
+          "default": "",
+          "description": "Search path for 'Compile All Protos' action. Defaults to workspace root"
+        },
+        "protobuf.protoc.useAbsolutePath": {
+          "type": "boolean",
+          "default": false,
+          "description": "Use absolute paths when compiling"
+        },
+        "protobuf.protoc.options": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Additional protoc compiler options (e.g., ['--proto_path=protos', '--java_out=gen/java'])",
+          "examples": [
+            [
+              "--proto_path=${workspaceFolder}/protos",
+              "--java_out=${workspaceFolder}/gen/java",
+              "--go_out=${workspaceFolder}/gen/go"
+            ]
+          ]
+        },
+        "protobuf.protoc.excludePatterns": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Folders or patterns to exclude from 'Compile All Protos'. Supports folder names (e.g., 'nanopb'), path segments (e.g., 'nanopb/tests'), and glob patterns (e.g., '**/test/**')",
+          "examples": [
+            [
+              "nanopb",
+              "third_party",
+              "**/test/**",
+              "**/tests/**"
+            ]
+          ]
+        },
+        "protobuf.buf.path": {
+          "type": "string",
+          "default": "buf",
+          "description": "Path to the buf CLI. Defaults to 'buf' in PATH. Ignored when 'protobuf.buf.useManaged' is true."
+        },
+        "protobuf.buf.useManaged": {
+          "type": "boolean",
+          "default": false,
+          "description": "Use the buf CLI installed by the Protobuf VSC extension instead of the system PATH. When enabled, the extension will use its own managed buf binary."
+        },
+        "protobuf.grpcurl.path": {
+          "type": "string",
+          "default": "grpcurl",
+          "description": "Path to the grpcurl CLI. Used by the Protobuf Playground for gRPC requests. Defaults to 'grpcurl' in PATH."
+        },
+        "protobuf.breaking.enabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Enable breaking change detection"
+        },
+        "protobuf.breaking.againstStrategy": {
+          "type": "string",
+          "enum": [
+            "git",
+            "file",
+            "none"
+          ],
+          "default": "git",
+          "description": "Strategy for breaking change detection baseline"
+        },
+        "protobuf.breaking.againstGitRef": {
+          "type": "string",
+          "default": "HEAD~1",
+          "description": "Git reference to compare against (e.g., 'HEAD~1', 'main', 'origin/main')"
+        },
+        "protobuf.breaking.againstFilePath": {
+          "type": "string",
+          "default": "",
+          "description": "File path to compare against (when strategy is 'file')"
+        },
+        "protobuf.externalLinter.enabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Enable external linter integration (buf, protolint, or api-linter)"
+        },
+        "protobuf.externalLinter.linter": {
+          "type": "string",
+          "enum": [
+            "buf",
+            "protolint",
+            "api-linter",
+            "none"
+          ],
+          "default": "none",
+          "description": "External linter to use"
+        },
+        "protobuf.externalLinter.bufPath": {
+          "type": "string",
+          "default": "buf",
+          "description": "Path to the buf CLI"
+        },
+        "protobuf.externalLinter.protolintPath": {
+          "type": "string",
+          "default": "protolint",
+          "description": "Path to the protolint CLI"
+        },
+        "protobuf.externalLinter.apiLinterPath": {
+          "type": "string",
+          "default": "api-linter",
+          "description": "Path to the api-linter CLI (Google API Linter)"
+        },
+        "protobuf.externalLinter.bufConfigPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to buf.yaml configuration file"
+        },
+        "protobuf.externalLinter.protolintConfigPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to .protolint.yaml configuration file"
+        },
+        "protobuf.externalLinter.apiLinterConfigPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to api-linter configuration file"
+        },
+        "protobuf.externalLinter.runOnSave": {
+          "type": "boolean",
+          "default": true,
+          "description": "Run external linter on file save"
+        },
+        "protobuf.clangFormat.enabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Enable clang-format for formatting proto files. When enabled, clang-format will be used regardless of the formatter.preset setting. Requires clang-format to be installed."
+        },
+        "protobuf.clangFormat.path": {
+          "type": "string",
+          "default": "clang-format",
+          "description": "Path to clang-format executable"
+        },
+        "protobuf.clangFormat.style": {
+          "type": "string",
+          "default": "file",
+          "description": "clang-format style (LLVM, Google, Chromium, Mozilla, WebKit, Microsoft, GNU, or file)"
+        },
+        "protobuf.clangFormat.fallbackStyle": {
+          "type": "string",
+          "default": "Google",
+          "description": "Fallback style when 'file' style is used but no .clang-format file is found"
+        },
+        "protobuf.clangFormat.configPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to a custom .clang-format config file. Supports ${workspaceFolder} variable. When set, clang-format will use this config instead of searching for .clang-format in the file's directory."
+        },
+        "protobuf.debug.verboseLogging": {
+          "type": "boolean",
+          "default": false,
+          "description": "Enable super verbose logging for debugging issues. When enabled, logs all operations, requests, and internal state. Useful when reporting bugs."
+        },
+        "protobuf.debug.logLevel": {
+          "type": "string",
+          "enum": [
+            "error",
+            "warn",
+            "info",
+            "debug",
+            "verbose"
+          ],
+          "default": "info",
+          "description": "Set the log level for the language server. Use 'verbose' for maximum detail when debugging issues."
+        },
+        "protobuf.codegen.profiles": {
+          "type": "object",
+          "default": {},
+          "description": "Codegen profiles. Define named profiles with protoc arguments.",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "List of arguments for protoc"
+          }
+        },
+        "protobuf.autoDetection.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable automatic detection of protobuf tools (buf, protolint, protoc, clang-format) on startup"
+        },
+        "protobuf.autoDetection.prompted": {
+          "type": "boolean",
+          "default": false,
+          "description": "Internal flag to track if user has been prompted for auto-detection configuration"
+        },
+        "protobuf.dependencySuggestion.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable automatic dependency suggestions when unresolved imports are detected"
+        },
+        "protobuf.dependencySuggestion.autoAdd": {
+          "type": "boolean",
+          "default": false,
+          "description": "Automatically add suggested dependencies without prompting (not recommended)"
+        }
+      }
+    },
+    "configurationDefaults": {
+      "[proto]": {
+        "editor.codeActionsOnSave": {
+          "source.fixAll": "explicit"
+        },
+        "editor.semanticHighlighting.enabled": true
+      }
+    },
+    "commands": [
+      {
+        "command": "protobuf.organizeImports",
+        "title": "Organize Imports",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.debugDefinition",
+        "title": "Debug: Test Definition Provider",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.formatDocument",
+        "title": "Format Document",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.goToDefinition",
+        "title": "Go to Definition",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.showSchemaGraph",
+        "title": "Show Schema Graph",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.findReferences",
+        "title": "Find All References",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.openImportedFile",
+        "title": "Open Imported Proto",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.renumberDocument",
+        "title": "Renumber All Fields in Document",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.renumberMessage",
+        "title": "Renumber Fields in Message",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.renumberFromCursor",
+        "title": "Renumber Fields from Cursor",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.renumberEnum",
+        "title": "Renumber Enum Values",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.listGrpcServices",
+        "title": "List gRPC Services",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.showGrpcService",
+        "title": "Show gRPC Service Details",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.generateGrpcClientStub",
+        "title": "Generate gRPC Client Stub",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.generateGrpcServerTemplate",
+        "title": "Generate gRPC Server Template",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.showGrpcServiceStats",
+        "title": "Show gRPC Service Statistics",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.compileFile",
+        "title": "Compile This Proto",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.compileAll",
+        "title": "Compile All Protos",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.checkBreakingChanges",
+        "title": "Check for Breaking Changes",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.runExternalLinter",
+        "title": "Run External Linter",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.showAvailableLintRules",
+        "title": "Show Available Lint Rules",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.toolchain.manage",
+        "title": "Manage Protobuf Toolchain",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.toolchain.useManaged",
+        "title": "Use Managed Toolchain (buf & protoc)",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.toolchain.useSystem",
+        "title": "Use System Toolchain (buf & protoc from PATH)",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.generateCode",
+        "title": "Generate Code",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.diffSchema",
+        "title": "Diff Schema with Git Ref",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.openPlayground",
+        "title": "Open Request Playground",
+        "category": "Protobuf",
+        "enablement": "config.protobuf.enableBetaFeatures"
+      },
+      {
+        "command": "protobuf.openProtovalidatePlayground",
+        "title": "Open Protovalidate Playground",
+        "category": "Protobuf",
+        "enablement": "config.protobuf.enableBetaFeatures"
+      },
+      {
+        "command": "protobuf.addBufDependency",
+        "title": "Add Buf Dependency",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.addBufDependencyQuick",
+        "title": "Add Buf Dependency (Quick)",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.exportBufDependencies",
+        "title": "Export Buf Dependencies (for import resolution)",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.migrateToProto3",
+        "title": "Migrate File to Proto3",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.detectTools",
+        "title": "Detect and Configure Tools",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.suggestDependencies",
+        "title": "Suggest Dependencies for Unresolved Imports",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.showDocumentation",
+        "title": "Show Documentation Preview",
+        "category": "Protobuf"
+      },
+      {
+        "command": "protobuf.sidebar.refresh",
+        "title": "Refresh Sidebar",
+        "category": "Protobuf",
+        "icon": "$(refresh)"
+      }
+    ],
+    "customEditors": [
+      {
+        "viewType": "protobuf.binaryInspector",
+        "displayName": "Protobuf Binary Inspector",
+        "selector": [
+          {
+            "filenamePattern": "*.pb"
+          },
+          {
+            "filenamePattern": "*.bin"
+          }
+        ],
+        "priority": "option"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "protobuf.renumberMessage",
+          "when": "resourceLangId == proto",
+          "group": "1_modification"
+        },
+        {
+          "command": "protobuf.compileFile",
+          "when": "resourceLangId == proto",
+          "group": "2_compilation"
+        },
+        {
+          "command": "protobuf.checkBreakingChanges",
+          "when": "resourceLangId == proto",
+          "group": "3_validation"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "protobuf.formatDocument",
+          "when": "resourceLangId == proto"
+        },
+        {
+          "command": "protobuf.renumberDocument",
+          "when": "resourceLangId == proto"
+        },
+        {
+          "command": "protobuf.renumberMessage",
+          "when": "resourceLangId == proto"
+        },
+        {
+          "command": "protobuf.openImportedFile",
+          "when": "resourceLangId == proto"
+        },
+        {
+          "command": "protobuf.renumberEnum",
+          "when": "resourceLangId == proto"
+        },
+        {
+          "command": "protobuf.compileFile",
+          "when": "resourceLangId == proto"
+        },
+        {
+          "command": "protobuf.compileAll"
+        },
+        {
+          "command": "protobuf.showSchemaGraph",
+          "when": "resourceLangId == proto"
+        },
+        {
+          "command": "protobuf.checkBreakingChanges",
+          "when": "resourceLangId == proto"
+        },
+        {
+          "command": "protobuf.runExternalLinter",
+          "when": "resourceLangId == proto"
+        },
+        {
+          "command": "protobuf.showAvailableLintRules"
+        },
+        {
+          "command": "protobuf.showDocumentation",
+          "when": "resourceLangId == proto"
+        },
+        {
+          "command": "protobuf.sidebar.refresh",
+          "when": "false"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "protobuf.sidebar.refresh",
+          "when": "view == protobufExplorer",
+          "group": "navigation"
+        }
+      ]
+    },
+    "views": {
+      "protobuf-explorer": [
+        {
+          "id": "protobufExplorer",
+          "name": "Protobuf",
+          "icon": "$(file-code)",
+          "contextualTitle": "Protobuf Explorer"
+        }
+      ],
+      "explorer": [
+        {
+          "icon": "resources/protobuf-icon.svg",
+          "id": "protobufOptionInspector",
+          "name": "Proto Options",
+          "when": "protobuf.optionInspector.visible"
+        }
+      ]
+    },
+    "viewsWelcome": [
+      {
+        "view": "protobufExplorer",
+        "contents": "Welcome to Protobuf VSC!\n\nNo proto files found in workspace.\n\n[Create Proto File](command:workbench.action.files.newUntitledFile)\n\nTo get started, create a .proto file or open a workspace with proto files.",
+        "when": "workspaceFolderCount > 0"
+      }
+    ]
+  },
+  "scripts": {
+    "pretest": "node -e \"require('fs').mkdirSync('.vscode-test',{recursive:true});\"",
+    "vscode:prepublish": "npm run build",
+    "build": "npm run compile && npm run build:tree-sitter && npm run bundle",
+    "compile": "tsc -b",
+    "watch": "tsc -b -w",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint ./src",
+    "lint:fix": "eslint ./src --fix",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "format:check": "prettier --check \"src/**/*.ts\"",
+    "test": "node --no-experimental-webstorage ./node_modules/jest/bin/jest.js",
+    "test:watch": "node --no-experimental-webstorage ./node_modules/jest/bin/jest.js --watch",
+    "test:coverage": "node --no-experimental-webstorage ./node_modules/jest/bin/jest.js --coverage --runInBand",
+    "test:grammar": "npx vscode-tmgrammar-test -g syntaxes/proto.tmLanguage.json 'syntaxes/__tests__/*.proto.test'",
+    "test:parsers": "npx ts-node scripts/compare-parsers.ts --ci",
+    "test:parsers:all": "npx ts-node scripts/compare-parsers.ts --all",
+    "test:regressions": "npx ts-node --transpile-only scripts/check-regression-fixtures.ts",
+    "test:all": "npm run test && npm run test:grammar && npm run test:parsers && npm run test:regressions",
+    "test:security": "node test-security.js",
+    "build:tree-sitter": "cd tree-sitter-proto && npx tree-sitter build --wasm && mkdir -p ../out/tree-sitter && cp tree-sitter-proto.wasm ../out/tree-sitter/",
+    "bundle": "node scripts/bundle.js",
+    "test:tree-sitter": "cd tree-sitter-proto && npx tree-sitter test",
+    "package": "npx vsce package --no-dependencies",
+    "install-local": "npm run package && code --install-extension protobuf-vsc-*.vsix --force && osascript -e 'tell application \"Visual Studio Code\" to activate' -e 'tell application \"System Events\" to keystroke \"r\" using {command down, shift down}'"
+  },
+  "devDependencies": {
+    "@cyclonedx/cyclonedx-npm": "7.0.1",
+    "@eslint/js": "^10.0.1",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.11",
+    "@types/vscode": "1.109.0",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.59.0",
+    "@vscode/vsce": "^4.1.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.15.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.7",
+    "jest": "^30.5.2",
+    "jest-util": "^30.5.1",
+    "ovsx": "1.4.0",
+    "prettier": "^3.10.1",
+    "tree-sitter-cli": "^0.27.2",
+    "ts-jest": "^29.4.15",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3",
+    "vscode-tmgrammar-test": "^0.1.3"
+  },
+  "dependencies": {
+    "d3": "7.9.2",
+    "elkjs": "0.12.2",
+    "ignore": "^7.0.17",
+    "jspdf": "4.2.1",
+    "vscode-languageclient": "^12.0.0",
+    "vscode-languageserver": "^11.0.2",
+    "vscode-languageserver-textdocument": "^1.0.14",
+    "vscode-uri": "^3.2.0",
+    "web-tree-sitter": "^0.27.2",
+    "yaml": "^2.9.1"
+  },
+  "overrides": {
+    "baseline-browser-mapping": "2.11.20",
+    "dompurify": "3.5.1",
+    "minimatch": "11.0.10",
+    "vscode-tmgrammar-test": {
+      "glob": {
+        "minimatch": "3.1.5"
+      }
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "name": "vscode-graphql-syntax",
+  "version": "2.0.0",
+  "displayName": "GraphQL: Syntax Highlighting",
+  "description": "Adds syntax highlighting support for .graphql & embedded support for javascript, typescript, vue, markdown, python, php, reason, ocaml and rescript",
+  "publisher": "GraphQL",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "vscode": "^1.104.0",
+    "node": ">=22.18.0"
+  },
+  "files": [
+    "assets",
+    "grammars",
+    "language",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "package.json"
+  ],
+  "icon": "assets/images/logo.png",
+  "contributors": [
+    {
+      "name": "Divyendu Singh",
+      "url": "https://www.divyendusingh.com/"
+    }
+  ],
+  "galleryBanner": {
+    "color": "#032539",
+    "theme": "dark"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "graphql",
+        "extensions": [
+          ".gql",
+          ".graphql",
+          ".graphqls"
+        ],
+        "aliases": [
+          "GraphQL",
+          "graphql"
+        ],
+        "configuration": "./language/language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "graphql",
+        "path": "./grammars/graphql.json",
+        "scopeName": "source.graphql"
+      },
+      {
+        "injectTo": [
+          "source.js",
+          "source.ts",
+          "source.js.jsx",
+          "source.tsx",
+          "source.vue",
+          "source.svelte",
+          "source.astro",
+          "text.html.markdown",
+          "text.html.derivative",
+          "text.html.vue"
+        ],
+        "scopeName": "inline.graphql",
+        "path": "./grammars/graphql.js.json",
+        "embeddedLanguages": {
+          "meta.embedded.block.graphql": "graphql"
+        }
+      },
+      {
+        "injectTo": [
+          "source.reason",
+          "source.ocaml",
+          "text.html.markdown",
+          "text.html.derivative"
+        ],
+        "scopeName": "inline.graphql.re",
+        "path": "./grammars/graphql.re.json",
+        "embeddedLanguages": {
+          "meta.embedded.block.graphql": "graphql"
+        }
+      },
+      {
+        "injectTo": [
+          "source.rescript",
+          "text.html.markdown",
+          "text.html.derivative"
+        ],
+        "scopeName": "inline.graphql.res",
+        "path": "./grammars/graphql.rescript.json",
+        "embeddedLanguages": {
+          "meta.embedded.block.graphql": "graphql"
+        }
+      },
+      {
+        "injectTo": [
+          "text.html.markdown",
+          "text.html.derivative"
+        ],
+        "scopeName": "inline.graphql.markdown.codeblock",
+        "path": "./grammars/graphql.markdown.codeblock.json",
+        "embeddedLanguages": {
+          "meta.embedded.block.graphql": "graphql"
+        }
+      },
+      {
+        "injectTo": [
+          "source.python",
+          "text.html.markdown",
+          "text.html.derivative"
+        ],
+        "scopeName": "inline.graphql.python",
+        "path": "./grammars/graphql.python.json",
+        "embeddedLanguages": {
+          "meta.embedded.block.graphql": "graphql"
+        }
+      },
+      {
+        "injectTo": [
+          "text.html.php",
+          "text.html.markdown",
+          "text.html.derivative"
+        ],
+        "scopeName": "inline.graphql.php",
+        "path": "./grammars/graphql.php.json",
+        "embeddedLanguages": {
+          "meta.embedded.block.graphql": "graphql"
+        }
+      },
+      {
+        "injectTo": [
+          "source.scala",
+          "text.html.markdown",
+          "text.html.derivative"
+        ],
+        "scopeName": "inline.graphql.scala",
+        "path": "./grammars/graphql.scala.json",
+        "embeddedLanguages": {
+          "meta.embedded.block.graphql": "graphql"
+        }
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/graphql/graphiql",
+    "directory": "packages/vscode-graphql-syntax"
+  },
+  "devDependencies": {
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "@vscode/vsce": "^4.1.1",
+    "ovsx": "^1.4.0",
+    "vscode-oniguruma": "^2.0.1",
+    "vscode-textmate": "^9.4.0"
+  },
+  "homepage": "https://github.com/graphql/graphiql/blob/main/packages/vscode-graphql-syntax/README.md",
+  "scripts": {
+    "types:check": "tsc --noEmit",
+    "vsce:package": "vsce package --no-dependencies",
+    "test": "vitest run"
+  }
+}

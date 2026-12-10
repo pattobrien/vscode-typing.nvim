@@ -4530,5 +4530,1408 @@
         3
       ]
     }
+  },
+  {
+    "id": "prisma-attribute-parens",
+    "lang": "prisma",
+    "note": "( auto-closes after an attribute name",
+    "before": {
+      "lines": [
+        "  id Int @id @default"
+      ],
+      "cursor": [
+        0,
+        21
+      ]
+    },
+    "keys": [
+      "("
+    ],
+    "after": {
+      "lines": [
+        "  id Int @id @default()"
+      ],
+      "cursor": [
+        0,
+        22
+      ]
+    }
+  },
+  {
+    "id": "prisma-model-braces-enter",
+    "lang": "prisma",
+    "note": "{ auto-closes and Enter between braces indents (bracket rule; no onEnterRules in this config)",
+    "before": {
+      "lines": [
+        "model User "
+      ],
+      "cursor": [
+        0,
+        11
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "model User {",
+        "  ",
+        "}"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "prisma-string-type-over",
+    "lang": "prisma",
+    "note": "\" auto-closes, and typing the closing \" types over the inserted one",
+    "before": {
+      "lines": [
+        "  url = "
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    },
+    "keys": [
+      "\"",
+      "a",
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "  url = \"a\""
+      ],
+      "cursor": [
+        0,
+        11
+      ]
+    }
+  },
+  {
+    "id": "terraform-interpolation-brace-before-quote",
+    "lang": "terraform",
+    "note": "{ auto-closes even though the next character is \", because autoCloseBefore includes \"",
+    "before": {
+      "lines": [
+        "name = \"$\""
+      ],
+      "cursor": [
+        0,
+        9
+      ]
+    },
+    "keys": [
+      "{"
+    ],
+    "after": {
+      "lines": [
+        "name = \"${}\""
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    }
+  },
+  {
+    "id": "terraform-block-braces-enter",
+    "lang": "terraform",
+    "note": "{ auto-closes after a block header and Enter between braces indents",
+    "before": {
+      "lines": [
+        "resource \"aws_s3_bucket\" \"logs\" "
+      ],
+      "cursor": [
+        0,
+        32
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "resource \"aws_s3_bucket\" \"logs\" {",
+        "  ",
+        "}"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "terraform-quote-not-closed-inside-string",
+    "lang": "terraform",
+    "note": "\" has notIn: [string], so the quote that ends an open string is not doubled",
+    "before": {
+      "lines": [
+        "description = \"say "
+      ],
+      "cursor": [
+        0,
+        19
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "description = \"say \""
+      ],
+      "cursor": [
+        0,
+        20
+      ]
+    }
+  },
+  {
+    "id": "hcl-list-bracket",
+    "lang": "hcl",
+    "note": "[ auto-closes",
+    "before": {
+      "lines": [
+        "args = "
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "["
+    ],
+    "after": {
+      "lines": [
+        "args = []"
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    }
+  },
+  {
+    "id": "hcl-block-braces-enter",
+    "lang": "hcl",
+    "note": "{ auto-closes after a block header and Enter between braces indents",
+    "before": {
+      "lines": [
+        "job \"web\" "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "job \"web\" {",
+        "  ",
+        "}"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "hcl-quote-closes-inside-string",
+    "lang": "hcl",
+    "note": "Contrast with terraform: this config's \" pair has no notIn, so a quote typed at the end of an open string still inserts a pair. Lower confidence than the others.",
+    "before": {
+      "lines": [
+        "x = \"say "
+      ],
+      "cursor": [
+        0,
+        9
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "x = \"say \"\""
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    }
+  },
+  {
+    "id": "graphql-field-args-parens",
+    "lang": "graphql",
+    "note": "( auto-closes after a field name",
+    "before": {
+      "lines": [
+        "  user"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "("
+    ],
+    "after": {
+      "lines": [
+        "  user()"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    }
+  },
+  {
+    "id": "graphql-type-braces-enter",
+    "lang": "graphql",
+    "note": "{ auto-closes and Enter between braces indents",
+    "before": {
+      "lines": [
+        "type Query "
+      ],
+      "cursor": [
+        0,
+        11
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "type Query {",
+        "  ",
+        "}"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "graphql-quote-not-closed-in-comment",
+    "lang": "graphql",
+    "note": "\" has notIn: [string, comment], so it does not pair inside a # comment",
+    "before": {
+      "lines": [
+        "# say "
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "# say \""
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    }
+  },
+  {
+    "id": "proto-map-angle-brackets",
+    "lang": "proto",
+    "note": "< auto-closes (this config lists <> as a pair)",
+    "before": {
+      "lines": [
+        "  map"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    },
+    "keys": [
+      "<"
+    ],
+    "after": {
+      "lines": [
+        "  map<>"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    }
+  },
+  {
+    "id": "proto-message-braces-enter",
+    "lang": "proto",
+    "note": "{ auto-closes and Enter between braces indents",
+    "before": {
+      "lines": [
+        "message User "
+      ],
+      "cursor": [
+        0,
+        13
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "message User {",
+        "  ",
+        "}"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "proto-quote-not-closed-inside-string",
+    "lang": "proto",
+    "note": "\" has notIn: [string], so the quote that ends an open string is not doubled",
+    "before": {
+      "lines": [
+        "option java_package = \"com "
+      ],
+      "cursor": [
+        0,
+        27
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "option java_package = \"com \""
+      ],
+      "cursor": [
+        0,
+        28
+      ]
+    }
+  },
+  {
+    "id": "gomod-paren-stays-open",
+    "lang": "go.mod",
+    "note": "the configuration declares no brackets or autoClosingPairs, so ( does not auto-close",
+    "before": {
+      "lines": [
+        "require "
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    },
+    "keys": [
+      "("
+    ],
+    "after": {
+      "lines": [
+        "require ("
+      ],
+      "cursor": [
+        0,
+        9
+      ]
+    }
+  },
+  {
+    "id": "gowork-enter-after-paren-no-indent",
+    "lang": "go.work",
+    "note": "no brackets and no indentation rules, so Enter after ( keeps the current (zero) indent",
+    "before": {
+      "lines": [
+        "use ("
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "use (",
+        ""
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "gomod-quote-stays-open",
+    "lang": "go.mod",
+    "note": "no quote pair is declared, so \" does not auto-close",
+    "before": {
+      "lines": [
+        "replace "
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "replace \""
+      ],
+      "cursor": [
+        0,
+        9
+      ]
+    }
+  },
+  {
+    "id": "vitest-backtick-closes",
+    "lang": "vitest-snapshot",
+    "note": "a backtick auto-closes when starting a snapshot body",
+    "before": {
+      "lines": [
+        "exports[`adds 1`] = "
+      ],
+      "cursor": [
+        0,
+        20
+      ]
+    },
+    "keys": [
+      "`"
+    ],
+    "after": {
+      "lines": [
+        "exports[`adds 1`] = ``"
+      ],
+      "cursor": [
+        0,
+        21
+      ]
+    }
+  },
+  {
+    "id": "vitest-braces-enter-inside-template",
+    "lang": "vitest-snapshot",
+    "note": "{ still auto-closes inside the template string (notIn is comment only) and Enter between the braces indents",
+    "before": {
+      "lines": [
+        "exports[`obj 1`] = `",
+        ""
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "exports[`obj 1`] = `",
+        "{",
+        "  ",
+        "}"
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "vitest-jsdoc-not-in-template",
+    "lang": "vitest-snapshot",
+    "note": "/** does not expand to /** */ inside the template string (notIn string)",
+    "before": {
+      "lines": [
+        "exports[`doc 1`] = `",
+        "/*"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    },
+    "keys": [
+      "*"
+    ],
+    "after": {
+      "lines": [
+        "exports[`doc 1`] = `",
+        "/**"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "mermaid-official-bracket-closes",
+    "lang": "mermaid",
+    "note": "[ auto-closes after a node id",
+    "before": {
+      "lines": [
+        "  A"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    },
+    "keys": [
+      "["
+    ],
+    "after": {
+      "lines": [
+        "  A[]"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    }
+  },
+  {
+    "id": "mermaid-official-brace-enter",
+    "lang": "mermaid",
+    "note": "{ auto-closes and Enter between the braces indents and outdents",
+    "before": {
+      "lines": [
+        "  B"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "  B{",
+        "    ",
+        "  }"
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "mermaid-official-quote-stays-open",
+    "lang": "mermaid",
+    "note": "no quote pair is declared, so \" does not auto-close inside a node label",
+    "before": {
+      "lines": [
+        "  A[]"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "  A[\"]"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    }
+  },
+  {
+    "id": "nix-indented-string-pair",
+    "lang": "nix",
+    "note": "typing '' auto-closes the two-character indented-string pair",
+    "before": {
+      "lines": [
+        "  script = "
+      ],
+      "cursor": [
+        0,
+        11
+      ]
+    },
+    "keys": [
+      "'",
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "  script = ''''"
+      ],
+      "cursor": [
+        0,
+        13
+      ]
+    }
+  },
+  {
+    "id": "nix-indented-string-enter",
+    "lang": "nix",
+    "note": "Enter between '' and '' applies the indentOutdent onEnterRule",
+    "before": {
+      "lines": [
+        "  script = ''''"
+      ],
+      "cursor": [
+        0,
+        13
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "  script = ''",
+        "    ",
+        "  ''"
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "nix-quote-inside-indented-string",
+    "lang": "nix",
+    "note": "\" does not auto-close inside a '' string (notIn string, needs the grammar)",
+    "before": {
+      "lines": [
+        "x = '' echo  '';"
+      ],
+      "cursor": [
+        0,
+        12
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "x = '' echo \" '';"
+      ],
+      "cursor": [
+        0,
+        13
+      ]
+    }
+  },
+  {
+    "id": "kotlin-block-comment-pair",
+    "lang": "kotlin",
+    "note": "/* auto-closes with ' */'",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "/",
+      "*"
+    ],
+    "after": {
+      "lines": [
+        "/* */"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "kotlin-fun-braces-enter",
+    "lang": "kotlin",
+    "note": "{ auto-closes and Enter between braces indents (no onEnterRules upstream)",
+    "before": {
+      "lines": [
+        "fun main() "
+      ],
+      "cursor": [
+        0,
+        11
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "fun main() {",
+        "  ",
+        "}"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "kotlin-apostrophe-inside-string",
+    "lang": "kotlin",
+    "note": "' does not auto-close inside a string (notIn string, needs the grammar)",
+    "before": {
+      "lines": [
+        "val s = \"say  now\""
+      ],
+      "cursor": [
+        0,
+        13
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "val s = \"say ' now\""
+      ],
+      "cursor": [
+        0,
+        14
+      ]
+    }
+  },
+  {
+    "id": "zig-struct-braces",
+    "lang": "zig",
+    "note": "{ auto-closes and Enter between braces indents",
+    "before": {
+      "lines": [
+        "const Point = struct "
+      ],
+      "cursor": [
+        0,
+        21
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "const Point = struct {",
+        "  ",
+        "}"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "zig-doc-comment-enter",
+    "lang": "zig",
+    "note": "Enter on a /// doc comment line continues it (onEnterRules appendText)",
+    "before": {
+      "lines": [
+        "/// Adds two numbers."
+      ],
+      "cursor": [
+        0,
+        21
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "/// Adds two numbers.",
+        "/// "
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "zig-multiline-string-enter",
+    "lang": "zig",
+    "note": "Enter on a \\\\ multiline string line starts the next line with \\\\ at the same indent",
+    "before": {
+      "lines": [
+        "    \\\\hello"
+      ],
+      "cursor": [
+        0,
+        11
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "    \\\\hello",
+        "    \\\\"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    }
+  },
+  {
+    "id": "json5-single-quote-pair",
+    "lang": "json5",
+    "note": "' auto-closes as a string quote",
+    "before": {
+      "lines": [
+        "{ name: }"
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "{ name: ''}"
+      ],
+      "cursor": [
+        0,
+        9
+      ]
+    }
+  },
+  {
+    "id": "json5-object-enter",
+    "lang": "json5",
+    "note": "{ auto-closes and Enter between braces indents",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "{",
+        "  ",
+        "}"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "json5-double-quote-inside-single-quoted",
+    "lang": "json5",
+    "note": "\" does not auto-close inside a single-quoted string; the built-in jsonc grammar gets this wrong and inserts two",
+    "before": {
+      "lines": [
+        "{ msg: 'say  now' }"
+      ],
+      "cursor": [
+        0,
+        12
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "{ msg: 'say \" now' }"
+      ],
+      "cursor": [
+        0,
+        13
+      ]
+    }
+  },
+  {
+    "id": "just-backtick-pair",
+    "lang": "just",
+    "note": "` auto-closes for command evaluation",
+    "before": {
+      "lines": [
+        "rev := "
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "`"
+    ],
+    "after": {
+      "lines": [
+        "rev := ``"
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    }
+  },
+  {
+    "id": "just-conditional-braces-enter",
+    "lang": "just",
+    "note": "{ auto-closes and Enter between braces indents (no onEnterRules upstream)",
+    "before": {
+      "lines": [
+        "x := if os() == \"linux\" "
+      ],
+      "cursor": [
+        0,
+        24
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "x := if os() == \"linux\" {",
+        "  ",
+        "}"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "just-interpolation-type-over",
+    "lang": "just",
+    "note": "{{ auto-closes to {{}} in a recipe body and both } are typed over",
+    "before": {
+      "lines": [
+        "build target:",
+        "  cargo build --target "
+      ],
+      "cursor": [
+        1,
+        23
+      ]
+    },
+    "keys": [
+      "{",
+      "{",
+      "t",
+      "}",
+      "}"
+    ],
+    "after": {
+      "lines": [
+        "build target:",
+        "  cargo build --target {{t}}"
+      ],
+      "cursor": [
+        1,
+        28
+      ]
+    }
+  },
+  {
+    "id": "tailwindcss-theme-fn-quote",
+    "lang": "tailwindcss",
+    "note": "' auto-closes inside theme()",
+    "before": {
+      "lines": [
+        ".a { color: theme(); }"
+      ],
+      "cursor": [
+        0,
+        18
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        ".a { color: theme(''); }"
+      ],
+      "cursor": [
+        0,
+        19
+      ]
+    }
+  },
+  {
+    "id": "tailwindcss-apply-enter-dedent",
+    "lang": "tailwindcss",
+    "note": "Enter after an @apply line keeps the indent, then } matches decreaseIndentPattern and dedents",
+    "before": {
+      "lines": [
+        ".btn {",
+        "  @apply px-4 py-2;"
+      ],
+      "cursor": [
+        1,
+        19
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "}"
+    ],
+    "after": {
+      "lines": [
+        ".btn {",
+        "  @apply px-4 py-2;",
+        "}"
+      ],
+      "cursor": [
+        2,
+        1
+      ]
+    }
+  },
+  {
+    "id": "tailwindcss-source-inline-string",
+    "lang": "tailwindcss",
+    "note": "{ must not auto-close inside the string of @source inline(\"\"); needs the skipped tailwindcss.at-rules.injection grammar, otherwise the engine gives {}",
+    "before": {
+      "lines": [
+        "@source inline(\"\");"
+      ],
+      "cursor": [
+        0,
+        16
+      ]
+    },
+    "keys": [
+      "{"
+    ],
+    "after": {
+      "lines": [
+        "@source inline(\"{\");"
+      ],
+      "cursor": [
+        0,
+        17
+      ]
+    }
+  },
+  {
+    "id": "astro-template-tag-enter",
+    "lang": "astro",
+    "note": "onEnterRules: Enter between an opening and closing tag in markup indents and outdents",
+    "before": {
+      "lines": [
+        "<div></div>"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "<div>",
+        "  ",
+        "</div>"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "astro-script-brace-enter",
+    "lang": "astro",
+    "note": "inside <script> (source.js -> javascript): { auto-closes from the astro pairs, Enter between braces uses the javascript rules",
+    "before": {
+      "lines": [
+        "<script>",
+        "  function greet() ",
+        "</script>"
+      ],
+      "cursor": [
+        1,
+        19
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "<script>",
+        "  function greet() {",
+        "    ",
+        "  }",
+        "</script>"
+      ],
+      "cursor": [
+        2,
+        4
+      ]
+    }
+  },
+  {
+    "id": "astro-style-brace-enter",
+    "lang": "astro",
+    "note": "inside <style> (source.css -> css): { auto-closes, Enter between braces indents by the css brackets",
+    "before": {
+      "lines": [
+        "<style>",
+        "  .card ",
+        "</style>"
+      ],
+      "cursor": [
+        1,
+        8
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "<style>",
+        "  .card {",
+        "    ",
+        "  }",
+        "</style>"
+      ],
+      "cursor": [
+        2,
+        4
+      ]
+    }
+  },
+  {
+    "id": "astro-frontmatter-jsdoc",
+    "lang": "astro",
+    "note": "frontmatter (source.ts -> typescript): /** auto-closes with the astro pair ' */', Enter continues the JSDoc block by the typescript onEnterRules",
+    "before": {
+      "lines": [
+        "---",
+        "",
+        "---"
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    },
+    "keys": [
+      "/",
+      "*",
+      "*",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "---",
+        "/**",
+        " * ",
+        " */",
+        "---"
+      ],
+      "cursor": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "id": "vue-template-tag-enter",
+    "lang": "vue",
+    "note": "inside <template> (text.html.derivative -> html): Enter between tags indents and outdents by the html onEnterRules",
+    "before": {
+      "lines": [
+        "<template>",
+        "  <div></div>",
+        "</template>"
+      ],
+      "cursor": [
+        1,
+        7
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "<template>",
+        "  <div>",
+        "    ",
+        "  </div>",
+        "</template>"
+      ],
+      "cursor": [
+        2,
+        4
+      ]
+    }
+  },
+  {
+    "id": "vue-script-ts-brace-enter",
+    "lang": "vue",
+    "note": "inside <script setup lang=\"ts\"> (source.ts -> typescript): { auto-closes from the vue pairs, Enter between braces uses the typescript rules",
+    "before": {
+      "lines": [
+        "<script setup lang=\"ts\">",
+        "function greet() ",
+        "</script>"
+      ],
+      "cursor": [
+        1,
+        17
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "<script setup lang=\"ts\">",
+        "function greet() {",
+        "  ",
+        "}",
+        "</script>"
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "vue-style-brace-enter",
+    "lang": "vue",
+    "note": "inside <style scoped> (source.css -> css): { auto-closes, Enter between braces indents by the css brackets",
+    "before": {
+      "lines": [
+        "<style scoped>",
+        ".card ",
+        "</style>"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "<style scoped>",
+        ".card {",
+        "  ",
+        "}",
+        "</style>"
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "vue-sfc-root-template-enter",
+    "lang": "vue",
+    "note": "SFC top level (vue): Enter between <template> and </template> indents and outdents by the vue onEnterRules",
+    "before": {
+      "lines": [
+        "<template></template>"
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "<template>",
+        "  ",
+        "</template>"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
   }
 ]

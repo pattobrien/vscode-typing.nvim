@@ -9,6 +9,108 @@
       "repository": "tamasfe/taplo",
       "commit": "08f343be02ce1b20296470396a42f0fa47820449",
       "license": "MIT"
+    },
+    {
+      "name": "prisma",
+      "repository": "prisma/language-tools",
+      "commit": "0b0562e5674df974cc95199c44d907e8845f74a2",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "hashicorp-syntax",
+      "repository": "hashicorp/syntax",
+      "commit": "552e39b6df1d01ebaadfbe32f9e220854ba04491",
+      "license": "MPL-2.0"
+    },
+    {
+      "name": "terraform",
+      "repository": "hashicorp/vscode-terraform",
+      "commit": "ca39d1821816a3769006f6857f770a3a65fbf619",
+      "license": "MPL-2.0"
+    },
+    {
+      "name": "hcl",
+      "repository": "hashicorp/vscode-hcl",
+      "commit": "c863c5bb0a8ba6a6cda192019c18afa4c181921b",
+      "license": "MPL-2.0"
+    },
+    {
+      "name": "graphql",
+      "repository": "graphql/graphiql",
+      "commit": "53c2c605a74bd62966809c18a1c3c5191e681927",
+      "license": "MIT"
+    },
+    {
+      "name": "protobuf",
+      "repository": "DrBlury/protobuf-vsc-extension",
+      "commit": "d4306292d22319f96e784a979ae70b2f1fb84525",
+      "license": "MIT"
+    },
+    {
+      "name": "nix-ide",
+      "repository": "nix-community/vscode-nix-ide",
+      "commit": "1d26f139a6ff4ce22ca18faabc3d2596513470ac",
+      "license": "MIT"
+    },
+    {
+      "name": "kotlin",
+      "repository": "fwcd/vscode-kotlin",
+      "commit": "99e5ab9fc9ea7d951c0c693eb93d19a3ac3577ca",
+      "license": "MIT"
+    },
+    {
+      "name": "zig",
+      "repository": "ziglang/vscode-zig",
+      "commit": "ac345ffb9e3f8ccf2558da42ecefa62f571b53a9",
+      "license": "MIT"
+    },
+    {
+      "name": "json5",
+      "repository": "mrmlnc/vscode-json5",
+      "commit": "e884b89929103ff009322c393080ff45a4544e88",
+      "license": "MIT"
+    },
+    {
+      "name": "just",
+      "repository": "nefrob/vscode-just",
+      "commit": "2218b62d78a36afa1cf0007961d308639f28973c",
+      "license": "MIT"
+    },
+    {
+      "name": "vscode-go",
+      "repository": "golang/vscode-go",
+      "commit": "480dbd8ae35c3f171e746ea8967806d6ecaa08bf",
+      "license": "MIT"
+    },
+    {
+      "name": "vitest",
+      "repository": "vitest-dev/vscode",
+      "commit": "86bb5e8b7eb56977e16afacc0cdba117284b94b7",
+      "license": "MIT"
+    },
+    {
+      "name": "mermaid-chart",
+      "repository": "Mermaid-Chart/vscode-mermaid-chart",
+      "commit": "cfe6581dc05bfd3a00e841dbe094c7420cf6a439",
+      "license": "MIT"
+    },
+    {
+      "name": "tailwindcss",
+      "repository": "tailwindlabs/tailwindcss-intellisense",
+      "commit": "5067ff7ec0b4b8bb5c3325a69c1f3410eb5b350a",
+      "license": "MIT"
+    },
+    {
+      "name": "astro",
+      "repository": "withastro/astro",
+      "commit": "49d7ab655036ed06ed66121eb43b13b31b580315",
+      "license": "MIT"
+    },
+    {
+      "name": "vue",
+      "repository": "vuejs/language-tools",
+      "commit": "8ddc6b89494286afa7832f6da334cb1f6db065ef",
+      "license": "MIT"
     }
   ],
   "languages": [
@@ -1316,6 +1418,244 @@
         "uv.lock"
       ],
       "extension": "even-better-toml"
+    },
+    {
+      "id": "prisma",
+      "configuration": "prisma/language-configuration.json",
+      "aliases": [
+        "Prisma",
+        "prisma"
+      ],
+      "extensions": [
+        ".prisma"
+      ],
+      "extension": "prisma"
+    },
+    {
+      "id": "terraform",
+      "configuration": "terraform/language-configuration.json",
+      "aliases": [
+        "Terraform",
+        "terraform"
+      ],
+      "extensions": [
+        ".tf"
+      ],
+      "extension": "terraform"
+    },
+    {
+      "id": "terraform-vars",
+      "configuration": "terraform/language-configuration.json",
+      "extensions": [
+        ".tfvars"
+      ],
+      "extension": "terraform"
+    },
+    {
+      "id": "hcl",
+      "configuration": "hcl/language-configuration.json",
+      "aliases": [
+        "HCL"
+      ],
+      "extensions": [
+        ".hcl"
+      ],
+      "extension": "hcl"
+    },
+    {
+      "id": "graphql",
+      "configuration": "graphql/language/language-configuration.json",
+      "aliases": [
+        "GraphQL",
+        "graphql"
+      ],
+      "extensions": [
+        ".gql",
+        ".graphql",
+        ".graphqls"
+      ],
+      "extension": "graphql"
+    },
+    {
+      "id": "proto",
+      "configuration": "protobuf/language-configuration.json",
+      "aliases": [
+        "Protocol Buffers",
+        "protobuf",
+        "proto3",
+        "proto"
+      ],
+      "extensions": [
+        ".proto"
+      ],
+      "extension": "protobuf"
+    },
+    {
+      "id": "textproto",
+      "configuration": "protobuf/language-configuration.json",
+      "aliases": [
+        "Protocol Buffers Text Format",
+        "textproto",
+        "pbtxt"
+      ],
+      "extensions": [
+        ".textproto",
+        ".pbtxt",
+        ".prototxt",
+        ".txtpb",
+        ".textpb",
+        ".pb.txt"
+      ],
+      "extension": "protobuf"
+    },
+    {
+      "id": "nix",
+      "configuration": "nix-ide/language-configuration.json",
+      "aliases": [
+        "Nix",
+        "nix"
+      ],
+      "extensions": [
+        ".nix"
+      ],
+      "extension": "nix-ide"
+    },
+    {
+      "id": "kotlin",
+      "configuration": "kotlin/language-configuration.json",
+      "aliases": [
+        "Kotlin"
+      ],
+      "extensions": [
+        ".kt",
+        ".kts"
+      ],
+      "extension": "kotlin"
+    },
+    {
+      "id": "zig",
+      "configuration": "zig/language-configuration.json",
+      "aliases": [
+        "Zig"
+      ],
+      "extensions": [
+        ".zig",
+        ".zon"
+      ],
+      "extension": "zig"
+    },
+    {
+      "id": "json5",
+      "configuration": "json5/json5.configuration.json",
+      "aliases": [
+        "JSON5",
+        "json5"
+      ],
+      "extensions": [
+        ".json5"
+      ],
+      "extension": "json5"
+    },
+    {
+      "id": "just",
+      "configuration": "just/language-configuration.json",
+      "aliases": [
+        "Just",
+        "vscode-just"
+      ],
+      "extensions": [
+        ".just",
+        ".justfile",
+        "justfile",
+        "Justfile"
+      ],
+      "extension": "just"
+    },
+    {
+      "id": "go.mod",
+      "configuration": "vscode-go/languages/go.mod.language-configuration.json",
+      "aliases": [
+        "Go Module File"
+      ],
+      "filenames": [
+        "go.mod"
+      ],
+      "extension": "vscode-go"
+    },
+    {
+      "id": "go.work",
+      "configuration": "vscode-go/languages/go.mod.language-configuration.json",
+      "aliases": [
+        "Go Work File"
+      ],
+      "filenames": [
+        "go.work"
+      ],
+      "extension": "vscode-go"
+    },
+    {
+      "id": "go.sum",
+      "aliases": [
+        "Go Checksum File"
+      ],
+      "filenames": [
+        "go.sum"
+      ],
+      "extension": "vscode-go"
+    },
+    {
+      "id": "vitest-snapshot",
+      "configuration": "vitest/language-configuration.json",
+      "aliases": [
+        "Vitest Snapshot"
+      ],
+      "extensions": [
+        ".js.snap",
+        ".jsx.snap",
+        ".ts.snap",
+        ".tsx.snap"
+      ],
+      "extension": "vitest"
+    },
+    {
+      "id": "mermaid",
+      "configuration": "mermaid-chart/language-configuration.json",
+      "aliases": [
+        "Mermaid",
+        "mermaid"
+      ],
+      "extensions": [
+        ".mmd",
+        ".mermaid"
+      ],
+      "extension": "mermaid-chart"
+    },
+    {
+      "id": "tailwindcss",
+      "configuration": "tailwindcss/tailwindcss.language.configuration.json",
+      "aliases": [
+        "Tailwind CSS"
+      ],
+      "extension": "tailwindcss"
+    },
+    {
+      "id": "astro",
+      "configuration": "astro/languages/astro-language-configuration.json",
+      "aliases": [
+        "Astro"
+      ],
+      "extensions": [
+        ".astro"
+      ],
+      "extension": "astro"
+    },
+    {
+      "id": "vue",
+      "configuration": "vue/languages/vue-language-configuration.json",
+      "extensions": [
+        ".vue"
+      ],
+      "extension": "vue"
     }
   ],
   "grammars": [
@@ -2112,6 +2452,333 @@
       "scopeName": "source.toml",
       "path": "even-better-toml/toml.tmLanguage.json",
       "extension": "even-better-toml"
+    },
+    {
+      "language": "prisma",
+      "scopeName": "source.prisma",
+      "path": "prisma/syntaxes/prisma.tmLanguage.json",
+      "embeddedLanguages": {
+        "meta.embedded.block.sql": "sql",
+        "meta.embedded.block.json": "json"
+      },
+      "extension": "prisma"
+    },
+    {
+      "language": "terraform",
+      "scopeName": "source.hcl.terraform",
+      "path": "hashicorp-syntax/syntaxes/terraform.tmGrammar.json",
+      "extension": "hashicorp-syntax"
+    },
+    {
+      "language": "terraform-vars",
+      "scopeName": "source.hcl.terraform",
+      "path": "hashicorp-syntax/syntaxes/terraform.tmGrammar.json",
+      "extension": "hashicorp-syntax"
+    },
+    {
+      "language": "hcl",
+      "scopeName": "source.hcl",
+      "path": "hashicorp-syntax/syntaxes/hcl.tmGrammar.json",
+      "extension": "hashicorp-syntax"
+    },
+    {
+      "language": "graphql",
+      "scopeName": "source.graphql",
+      "path": "graphql/grammars/graphql.json",
+      "extension": "graphql"
+    },
+    {
+      "language": "proto",
+      "scopeName": "source.proto",
+      "path": "protobuf/syntaxes/proto.tmLanguage.json",
+      "extension": "protobuf"
+    },
+    {
+      "language": "textproto",
+      "scopeName": "source.textproto",
+      "path": "protobuf/syntaxes/textproto.tmLanguage.json",
+      "extension": "protobuf"
+    },
+    {
+      "language": "nix",
+      "scopeName": "source.nix",
+      "path": "nix-ide/dist/nix.tmLanguage.json",
+      "extension": "nix-ide"
+    },
+    {
+      "language": "kotlin",
+      "scopeName": "source.kotlin",
+      "path": "kotlin/syntaxes/kotlin.tmLanguage.json",
+      "extension": "kotlin"
+    },
+    {
+      "language": "zig",
+      "scopeName": "source.zig",
+      "path": "zig/syntaxes/zig.tmLanguage.json",
+      "extension": "zig"
+    },
+    {
+      "language": "json5",
+      "scopeName": "source.json5",
+      "path": "json5/syntaxes/json5.json",
+      "extension": "json5"
+    },
+    {
+      "language": "just",
+      "scopeName": "source.just",
+      "path": "just/syntaxes/just.tmLanguage.json",
+      "embeddedLanguages": {
+        "source.js": "javascript",
+        "source.ts": "typescript",
+        "source.perl": "perl",
+        "source.python": "python",
+        "source.ruby": "ruby",
+        "source.shell": "shell"
+      },
+      "extension": "just"
+    },
+    {
+      "language": "go.mod",
+      "scopeName": "go.mod",
+      "path": "vscode-go/syntaxes/go.mod.tmGrammar.json",
+      "extension": "vscode-go"
+    },
+    {
+      "language": "go.work",
+      "scopeName": "go.mod",
+      "path": "vscode-go/syntaxes/go.mod.tmGrammar.json",
+      "extension": "vscode-go"
+    },
+    {
+      "language": "go.sum",
+      "scopeName": "go.sum",
+      "path": "vscode-go/syntaxes/go.sum.tmGrammar.json",
+      "extension": "vscode-go"
+    },
+    {
+      "language": "vitest-snapshot",
+      "scopeName": "source.vitest.snap",
+      "path": "vitest/syntaxes/vitest-snapshot.tmLanguage",
+      "extension": "vitest"
+    },
+    {
+      "language": "mermaid",
+      "scopeName": "source.mermaid",
+      "path": "mermaid-chart/syntaxes/mermaid.tmLanguage.json",
+      "extension": "mermaid-chart"
+    },
+    {
+      "language": "tailwindcss",
+      "scopeName": "source.css.tailwind",
+      "path": "tailwindcss/syntaxes/source.css.tailwind.tmLanguage.json",
+      "tokenTypes": {
+        "meta.function.url string.quoted": "other"
+      },
+      "extension": "tailwindcss"
+    },
+    {
+      "scopeName": "tailwindcss.at-rules.injection",
+      "path": "tailwindcss/syntaxes/at-rules.tmLanguage.json",
+      "injectTo": [
+        "source.css",
+        "source.vue",
+        "source.svelte",
+        "text.html",
+        "source.gjs",
+        "source.gts"
+      ],
+      "extension": "tailwindcss"
+    },
+    {
+      "scopeName": "tailwindcss.at-rules.scss.injection",
+      "path": "tailwindcss/syntaxes/at-rules.scss.tmLanguage.json",
+      "injectTo": [
+        "source.css.scss"
+      ],
+      "extension": "tailwindcss"
+    },
+    {
+      "scopeName": "tailwindcss.at-apply.injection",
+      "path": "tailwindcss/syntaxes/at-apply.tmLanguage.json",
+      "injectTo": [
+        "source.css",
+        "source.css.postcss",
+        "source.vue",
+        "source.svelte",
+        "text.html",
+        "source.gjs",
+        "source.gts"
+      ],
+      "extension": "tailwindcss"
+    },
+    {
+      "scopeName": "tailwindcss.theme-fn.injection",
+      "path": "tailwindcss/syntaxes/theme-fn.tmLanguage.json",
+      "injectTo": [
+        "source.css",
+        "source.css.postcss",
+        "source.vue",
+        "source.svelte",
+        "text.html",
+        "source.gjs",
+        "source.gts"
+      ],
+      "extension": "tailwindcss"
+    },
+    {
+      "scopeName": "tailwindcss.screen-fn.injection",
+      "path": "tailwindcss/syntaxes/screen-fn.tmLanguage.json",
+      "injectTo": [
+        "source.css",
+        "source.css.postcss",
+        "source.vue",
+        "source.svelte",
+        "text.html",
+        "source.gjs",
+        "source.gts"
+      ],
+      "extension": "tailwindcss"
+    },
+    {
+      "language": "astro",
+      "scopeName": "source.astro",
+      "path": "astro/syntaxes/astro.tmLanguage.json",
+      "embeddedLanguages": {
+        "text.html": "html",
+        "text.html.markdown": "markdown",
+        "source.css": "css",
+        "source.css.less": "less",
+        "source.css.scss": "scss",
+        "source.sass": "sass",
+        "source.stylus": "stylus",
+        "source.js": "javascript",
+        "source.ts": "typescript",
+        "source.json": "json",
+        "source.tsx": "typescriptreact",
+        "meta.tag.tsx": "jsx-tags",
+        "meta.tag.without-attributes.tsx": "jsx-tags",
+        "meta.tag.attributes.tsx": "typescriptreact",
+        "meta.embedded.expression.tsx": "typescriptreact"
+      },
+      "unbalancedBracketScopes": [
+        "keyword.operator.relational",
+        "storage.type.function.arrow",
+        "keyword.operator.bitwise.shift",
+        "meta.brace.angle",
+        "punctuation.definition.tag",
+        "keyword.operator.assignment.compound.bitwise.ts"
+      ],
+      "extension": "astro"
+    },
+    {
+      "language": "vue",
+      "scopeName": "text.html.vue",
+      "path": "vue/syntaxes/vue.tmLanguage.json",
+      "embeddedLanguages": {
+        "text.html.vue": "vue",
+        "text": "plaintext",
+        "text.html.derivative": "html",
+        "text.html.markdown": "markdown",
+        "text.pug": "jade",
+        "source.css": "css",
+        "source.css.scss": "scss",
+        "source.css.less": "less",
+        "source.sass": "sass",
+        "source.stylus": "stylus",
+        "source.postcss": "postcss",
+        "source.js": "javascript",
+        "source.ts": "typescript",
+        "source.js.jsx": "javascriptreact",
+        "source.tsx": "typescriptreact",
+        "source.coffee": "coffeescript",
+        "meta.tag.js": "jsx-tags",
+        "meta.tag.tsx": "jsx-tags",
+        "meta.tag.without-attributes.js": "jsx-tags",
+        "meta.tag.without-attributes.tsx": "jsx-tags",
+        "source.json": "json",
+        "source.json.comments": "jsonc",
+        "source.json5": "json5",
+        "source.yaml": "yaml",
+        "source.toml": "toml",
+        "source.graphql": "graphql"
+      },
+      "unbalancedBracketScopes": [
+        "keyword.operator.relational",
+        "storage.type.function.arrow",
+        "keyword.operator.bitwise.shift",
+        "meta.brace.angle",
+        "punctuation.definition.tag"
+      ],
+      "extension": "vue"
+    },
+    {
+      "scopeName": "vue.directives",
+      "path": "vue/syntaxes/vue.directives.tmLanguage.json",
+      "injectTo": [
+        "text.html.vue",
+        "text.html.markdown",
+        "text.html.derivative",
+        "text.pug"
+      ],
+      "extension": "vue"
+    },
+    {
+      "scopeName": "vue.interpolations",
+      "path": "vue/syntaxes/vue.interpolations.tmLanguage.json",
+      "injectTo": [
+        "text.html.vue",
+        "text.html.markdown",
+        "text.html.derivative",
+        "text.pug"
+      ],
+      "extension": "vue"
+    },
+    {
+      "scopeName": "vue.v-pre.pug",
+      "path": "vue/syntaxes/vue.v-pre.pug.tmLanguage.json",
+      "injectTo": [
+        "text.html.vue",
+        "text.html.markdown",
+        "text.html.derivative",
+        "text.pug"
+      ],
+      "extension": "vue"
+    },
+    {
+      "scopeName": "vue.v-pre.html",
+      "path": "vue/syntaxes/vue.v-pre.html.tmLanguage.json",
+      "injectTo": [
+        "text.html.vue",
+        "text.html.markdown",
+        "text.html.derivative",
+        "text.pug"
+      ],
+      "extension": "vue"
+    },
+    {
+      "scopeName": "vue.pug.raw-text",
+      "path": "vue/syntaxes/vue-pug-raw-text.json",
+      "injectTo": [
+        "text.html.vue",
+        "text.pug"
+      ],
+      "extension": "vue"
+    },
+    {
+      "scopeName": "vue.sfc.script.leading-operator-fix",
+      "path": "vue/syntaxes/vue-sfc-script-leading-operator-fix.json",
+      "injectTo": [
+        "text.html.vue"
+      ],
+      "extension": "vue"
+    },
+    {
+      "scopeName": "vue.sfc.style.variable.injection",
+      "path": "vue/syntaxes/vue-sfc-style-variable-injection.json",
+      "injectTo": [
+        "text.html.vue"
+      ],
+      "extension": "vue"
     }
   ],
   "files": {
@@ -2258,6 +2925,86 @@
     "even-better-toml/package.json": "f6fe2436dc286fc3b6fbf423c43f458893af6969fd2f446816a992ee53d7210a",
     "even-better-toml/LICENSE.md": "552604656340642782345c47dda89218136f141a25aaecdfd1501180841ff98b",
     "even-better-toml/language-configuration.json": "b7430e9b77e196bb5da5e541f58f7a6b63504ffeda8a48a8e71f1d1b09f696b3",
-    "even-better-toml/toml.tmLanguage.json": "535d51829eee1b852589f501344d88348aa0b8a630285406f004cc51de656a33"
+    "even-better-toml/toml.tmLanguage.json": "535d51829eee1b852589f501344d88348aa0b8a630285406f004cc51de656a33",
+    "prisma/package.json": "b7217c7beea47bb516b96c217740b7f42a8d65f94bdc55043f82de02599a4dfc",
+    "prisma/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "prisma/language-configuration.json": "ab5d446ada833f7310b189e1003eb05ad0cab3854f3011ea6086b0ca81fee072",
+    "prisma/syntaxes/prisma.tmLanguage.json": "ed57483de7d5f4337664fe88b68655c7390a168bf9afcc68463988f0049f28a6",
+    "hashicorp-syntax/package.json": "1f5164979f57b84bd6061bb4faab5ff9ef6f2c8dde182f38b8358297a91f0c4b",
+    "hashicorp-syntax/LICENSE": "eeee9e927d8039479976f714644a09bb4db8e23c3ac287d75446e5ebdb9b25c3",
+    "terraform/package.json": "ef5b4b6ad4696196eb9135d91e0e777a54102f424988c09292c6613bb2d2798d",
+    "terraform/LICENSE": "8e9a40f786d63d6617cd339c0afd98938162267284050f2d924d7ab4d50f1161",
+    "terraform/language-configuration.json": "f76761c0b65e0161e16d82af13e7d331ff0264a2802abae8283975641ca8f516",
+    "hashicorp-syntax/syntaxes/terraform.tmGrammar.json": "63b2c259398559c41e6479ef016a85eb345eab0bcee207064d06ae4332961344",
+    "hcl/package.json": "578ef0dccd179c5c4c1dbda76426c639fa7ee75ffa0cfaf2e28ef7f003a49d05",
+    "hcl/LICENSE": "1d6b69184f4ae65c8437de1cd4d67927f33cc3fc0d4dedd5a655111103bf8550",
+    "hcl/language-configuration.json": "a98ecb24883df0521dd5d867fc8ecc6430d9ddff4f7591e869dd4144ea155d38",
+    "hashicorp-syntax/syntaxes/hcl.tmGrammar.json": "a2f5b031aa75fc301ab24b57f3c24d06a7affe16cf42aa1d6b58f0652eb28d1a",
+    "graphql/package.json": "55c18953a1a4a944ddad9021739ada476cb257dca55055228b54d748bb20d985",
+    "graphql/LICENSE": "4b18fbe55c4e8f9169cb702be138f4d858a2dad920c39857204ffdc9c1c9fdc4",
+    "graphql/language/language-configuration.json": "d6783cabccc9541e0916b843c2710766489f1ab0f0703f01c8e6b4fc73f0937b",
+    "graphql/grammars/graphql.json": "163350abd98686f1a0c8abfd1c882f2356d480872701a18eab7a1aeb49f694f1",
+    "protobuf/package.json": "f9213e5e265f4f4206dd5433478da58ba24d806b54d3db4fdcbc385417761521",
+    "protobuf/LICENSE": "54f71b895aab67ee9e1487c945cc316e8b0280985d816c9a6eae7fdf9f6f3794",
+    "protobuf/language-configuration.json": "64bd5ba405ea1ae58682b024f31a629af0ca51bf4f61d726c338db234b8ff0b5",
+    "protobuf/syntaxes/proto.tmLanguage.json": "39053f4b62b33179691c02cd9cbff58d39337fae18fd694e7c7c9b1ed7fa05b9",
+    "protobuf/syntaxes/textproto.tmLanguage.json": "4d221976fa49891283ea4e97cc715793a19f88fae701e63e64782a13c2268170",
+    "nix-ide/package.json": "31c15f258383ff8bbba57b1c489f2322caf4a206c603257a745122f75b21f787",
+    "nix-ide/LICENSE": "9e94ea177d31d1178600ce07301b6c8d3ada49deb976050f51de9ceb4c0b9304",
+    "nix-ide/language-configuration.json": "7ff31c0961f29a0c3843867e545a64ab3b353bcb1ab4f4d9c7ed64a96be5b21b",
+    "nix-ide/dist/nix.tmLanguage.json": "3820c4a68e756cff005f24ec6f4446aff08ceecc75837adfefa78c6abafcbf0d",
+    "kotlin/package.json": "1f811ab8ff83c5c9ee797fd2a796d68af62f1896083ec61db1ad468019a81b97",
+    "kotlin/LICENSE": "1690b72b5a2beb330c98c0715929bf789cb8d91670c29ff2e4abcdae84329136",
+    "kotlin/language-configuration.json": "a98de0ad1026bc36fa24f6eb139120f4f6bcfd3e3116a6ae140ec30408f965f9",
+    "kotlin/syntaxes/kotlin.tmLanguage.json": "459f3a3ea00b80c9af08f80def97933bd876ec6b3670748b15268b3b429256f5",
+    "zig/package.json": "b29832a4fce5c354c5eaffc144915c706dcc5eb0fa62da0cdeb1a5f3fa25de9f",
+    "zig/LICENSE": "d847c2d8f8bb86bbd7efd630c34657c5f2b39de37230c70a4a9adb91a7f831a4",
+    "zig/language-configuration.json": "c97692b0d77eab79b471e3a4cc3727908ffed81e379e0e18d324132733023411",
+    "zig/syntaxes/zig.tmLanguage.json": "30f6f9f9883757e762626b52dae2527cd3d6eb03496f4ce44b91d5f75a585242",
+    "json5/package.json": "24dd10fe9bbe77c6f8f5b5b149fcd913028fd70f937404baea9573726e616733",
+    "json5/LICENSE": "9363d160bf41d46d83901a5d24fc3fe2094c2afc17b4a2378914b273977ee2de",
+    "json5/json5.configuration.json": "f1df63c5f009cdd97fa6d1bfff70217a4520d2638216d07100c8b7b59425a99c",
+    "json5/syntaxes/json5.json": "07d73045f08c4f1e37e803288267fb8a1957f2a590bf2f777cba04ac65b34074",
+    "just/package.json": "6d2fbe30d954115a9b25f9e06e00baf74466f72c70b2797d78e5720493eebfed",
+    "just/LICENSE": "a0667d0a44c36e5f9236b707a5ac5a91d550c84baf9804202e9b77f5eff10d2c",
+    "just/language-configuration.json": "14bf8b794c08543d5a05bb4d9f8b1d36464eab1538b43110a8a2acdb5a945299",
+    "just/syntaxes/just.tmLanguage.json": "10071ea84af1556cc082d45e9328cb9b36938a16062d191139535688ff554f15",
+    "vscode-go/package.json": "703216fb9251badaf169a31fe091f3d011dbcc081f04d6f1ce98248b9eaff37d",
+    "vscode-go/LICENSE": "2e46ef7f3550a854441ef2884720e58bbf6f97f0e3d01c744d00df7e1c37832d",
+    "vscode-go/languages/go.mod.language-configuration.json": "0301a994937a85ab408cd53a67dd1ce1dc6bedbecd6ee952925686021c4f1759",
+    "vscode-go/syntaxes/go.mod.tmGrammar.json": "c74d8e072ae97988b2b984c87849148883420f10b1ce67755551a0360b4ef23c",
+    "vscode-go/syntaxes/go.sum.tmGrammar.json": "36d4acfdb15f2ee4d45ec7a9b235e6085868d66b7b35a4a8683bc04541fefa71",
+    "vitest/package.json": "bae040e6f9ba969ef8c3933443a5a6df80b259b674960d12304fe42bc567c25b",
+    "vitest/LICENSE": "d176f1f7629981d4fd56b6cb25815c36391c1587e3076ba4ce5b24b419c23511",
+    "vitest/language-configuration.json": "18d81327675e3304bf2afb1491e3ab453c50366444ff1c7bdbafc36cc2a0150e",
+    "vitest/syntaxes/vitest-snapshot.tmLanguage": "e11f4081c353499b38e0f196e8e8ad628542a2eeaaa008c4d4fc136da22f2846",
+    "mermaid-chart/package.json": "01c4a82228290d1b10f4fc265b2e1075119c1390adf71897d719d6e7cd79aa09",
+    "mermaid-chart/LICENSE": "144bfddac26a2a87869b79068a0462da21929eabc71bd6ea0b114d133a3c1e81",
+    "mermaid-chart/language-configuration.json": "110679818f06547d470759ce517d9ac836e9c046708697fd176aea92586af016",
+    "mermaid-chart/syntaxes/mermaid.tmLanguage.json": "b1d6151a88fa1ae5bc7ab0bf5d09b4af2d02042d42eba7e66aed0db81e497849",
+    "tailwindcss/package.json": "1f729141cc88db8316529eed31885641d46e51262d21df38e3e68ea3da6d3541",
+    "tailwindcss/LICENSE": "94915f77fd3d2f65b640107e05b6123a4c02191d2cbd7fcb967861542acfe752",
+    "tailwindcss/tailwindcss.language.configuration.json": "1441ac250123895d9928d1d950014a21aa43d7519c781ac84be66900ffc49741",
+    "tailwindcss/syntaxes/source.css.tailwind.tmLanguage.json": "a0419036f40fd31580e6b2360b06a2196ed3b6aa173fbdc4e9c4fb4fe70a0c59",
+    "tailwindcss/syntaxes/at-rules.tmLanguage.json": "b389b70f08e0b76714d7f9afb660da3307878682a39619cd82d3ea83b4267099",
+    "tailwindcss/syntaxes/at-rules.scss.tmLanguage.json": "111722adbdb3d5020b9177a0f34ecaaef688de0fbe3240324f526f2862eb3d73",
+    "tailwindcss/syntaxes/at-apply.tmLanguage.json": "7bb11d4b4c83b2579dadb47c016e117f8ca1862cf27c81e25ce170d152743444",
+    "tailwindcss/syntaxes/theme-fn.tmLanguage.json": "c846f2aeecb72e47c333851f473c729397201f2762559bd69e546fc36d6c55ef",
+    "tailwindcss/syntaxes/screen-fn.tmLanguage.json": "9b41e3d0183e8cc8998f24c0da5536759381ede5949d1aa6c05b8fafa6c4d459",
+    "astro/package.json": "81fca31023cc82203df17b108a992e4ee67cf021f117608d240663073d4070c0",
+    "astro/LICENSE": "20cf794eed74f21c594d1085de7f0d3b7c5cc6951d449b8f0b0809de32392d1e",
+    "astro/languages/astro-language-configuration.json": "f8d334ff7e5e1e3789f42d93fcc064ed449d982733b53f628faf0eca6464f1d6",
+    "astro/syntaxes/astro.tmLanguage.json": "7316dbb4a1701865fcdb9e3b0afd029491b7eaafbb83f65746be7a80bfef52e8",
+    "vue/package.json": "f5f4ce2b868a4f03771f83cfca8d0e3d48a72dd813c347419861d5819209e706",
+    "vue/LICENSE": "a56351045b45475385a9479d7310208ff0be9489babdb4e635fcea5d7dc1fb02",
+    "vue/languages/vue-language-configuration.json": "1ffa90eec40430b46058c46d2ff877f47e15f47cd96ccd720ddaacadc604a893",
+    "vue/syntaxes/vue.tmLanguage.json": "ecb4ac5a273b4fa65246daf75212ce31e4ba0bbbfa0f5033c1096c9c96fcce80",
+    "vue/syntaxes/vue.directives.tmLanguage.json": "dba4b79f0411104beebbc80634220b6071d80cbec5e3dae82f51d7452a807206",
+    "vue/syntaxes/vue.interpolations.tmLanguage.json": "040c68a0c50600a643514867952320129399df6f5778e63b442f6b46da929869",
+    "vue/syntaxes/vue.v-pre.pug.tmLanguage.json": "e74d0e7e556b363f4dbd93717b58866dad7358d60dc7915997aaad7746dff550",
+    "vue/syntaxes/vue.v-pre.html.tmLanguage.json": "b0481707ab80b872086ea14b3cdda2e9f1d652a74d8cdcc97023f82c77c02e63",
+    "vue/syntaxes/vue-pug-raw-text.json": "ca3faacbd706b2c83b29908a54a2ad1c4911dd76b4f18acc406bfdedffc6c28d",
+    "vue/syntaxes/vue-sfc-script-leading-operator-fix.json": "ecc0b4d11d20b43678da8389ba1d0574f107acc57ffd4ad90a0a5939733f848b",
+    "vue/syntaxes/vue-sfc-style-variable-injection.json": "ddc245b1ea8434ba912883ca2a7b59c2675db633192310f0018a288871fa4b3e"
   }
 }
