@@ -1,0 +1,90 @@
+{
+	"upstream": {
+		"repository": "microsoft/vscode",
+		"tag": "1.150.0",
+		"commit": "c1c08d4bc39acf595a956a93846b9cd257d466af"
+	},
+	"file": "src/vs/editor/contrib/indentation/test/browser/indentationLineProcessor.test.ts",
+	"languageConfigurations": {},
+	"options": {},
+	"tests": {
+		"Indentation Context Processor - TypeScript/JavaScript brackets inside of string": {
+			"title": "brackets inside of string",
+			"titlePath": [
+				"Indentation Context Processor - TypeScript/JavaScript",
+				"brackets inside of string"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"Indentation Context Processor - TypeScript/JavaScript brackets inside of comment": {
+			"title": "brackets inside of comment",
+			"titlePath": [
+				"Indentation Context Processor - TypeScript/JavaScript",
+				"brackets inside of comment"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"Indentation Context Processor - TypeScript/JavaScript brackets inside of regex": {
+			"title": "brackets inside of regex",
+			"titlePath": [
+				"Indentation Context Processor - TypeScript/JavaScript",
+				"brackets inside of regex"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"Processed Indent Rules Support - TypeScript/JavaScript should increase": {
+			"title": "should increase",
+			"titlePath": [
+				"Processed Indent Rules Support - TypeScript/JavaScript",
+				"should increase"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"Processed Indent Rules Support - TypeScript/JavaScript should decrease": {
+			"title": "should decrease",
+			"titlePath": [
+				"Processed Indent Rules Support - TypeScript/JavaScript",
+				"should decrease"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"Processed Indent Rules Support - TypeScript/JavaScript should increase next line": {
+			"title": "should increase next line",
+			"titlePath": [
+				"Processed Indent Rules Support - TypeScript/JavaScript",
+				"should increase next line"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		}
+	}
+}

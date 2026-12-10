@@ -1,0 +1,142 @@
+{
+  "sources": [
+    {
+      "name": "markdown-all-in-one",
+      "repository": "yzhang-gh/vscode-markdown",
+      "release": "v3.6.3",
+      "commit": "414d6e33c62acd3b3740b6b8e12cf2996ec18394",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "f4b092db1eea5ab7d5c3f226ae82329f378b3071d73da0d6dd4921ff62dc1701",
+          "gitBlob": "18550f66de2c802e9dda253aae77131299bbc257"
+        },
+        {
+          "path": "package.json",
+          "sha256": "38928a157016ccc309bb01d89b5a9489891f42c199bc1da70c16efe33434eea9",
+          "gitBlob": "5f5ef3b58b059802f1188cd5027224506025becf"
+        },
+        {
+          "path": "src/configuration/fallback.ts",
+          "sha256": "62fd7160b6a70ae4c6dc37b36f4c4fae97b2b5efe63e32a46c4452a5c19def7f",
+          "gitBlob": "e06fb2f69b18f05b47f12cd2f8524061ce01de92"
+        },
+        {
+          "path": "src/configuration/manager.ts",
+          "sha256": "4bd5ec063b20632b38693eaafc5c8ea59c5c3075786ebb2b3235023ec4a8a5bc",
+          "gitBlob": "048a7cbf8222398edf5072d2297bdb3cf7c9d2b8"
+        },
+        {
+          "path": "src/contract/LanguageIdentifier.ts",
+          "sha256": "ce7f3caf84023779b2547d64c68bbdfbd9178ced482acad9c9268dff581490ee",
+          "gitBlob": "240a09894b8a728471cda4a6a9290bff530ed13a"
+        },
+        {
+          "path": "src/contract/SlugifyMode.ts",
+          "sha256": "6f747a8827bcd927b3f81bc53dbfb65a872596b60e38ec5a101152f0354755fb",
+          "gitBlob": "2d2c0731276b76a070eda8ff2537cf37dcf5688c"
+        },
+        {
+          "path": "src/editor-context-service/context-service-in-fenced-code-block.ts",
+          "sha256": "dae765bf49f53bd6fb0f5be102842210e7eb2bc9c20413d913228a2171bfddda",
+          "gitBlob": "90b9ef4c55a16d06b3cc92f3bec616d883a7e679"
+        },
+        {
+          "path": "src/editor-context-service/context-service-in-list.ts",
+          "sha256": "d0e27c7ede2ab2da598d20e9152b11503258454fbd6289628b0d59d31f8bc449",
+          "gitBlob": "b071a199ecada73204ceb39490acf36fce21d17d"
+        },
+        {
+          "path": "src/editor-context-service/context-service-in-math-env.ts",
+          "sha256": "208cd77faa228a95734040f83f55c78d66f93e6111fdf1f30b1418dc34601597",
+          "gitBlob": "28afab6b1ab9eee25b705b4152f29ac52a22a528"
+        },
+        {
+          "path": "src/editor-context-service/i-context-service.ts",
+          "sha256": "2dbdc80bc4ec36193cc94917e094901110a67877a693073fac12e38048d0eeef",
+          "gitBlob": "f02cbbab2a403b0ebe6f276cd955b8936a4340e8"
+        },
+        {
+          "path": "src/editor-context-service/manager.ts",
+          "sha256": "12825140fdcaa42a16cd442a7e766d68b3ad2a53af9117d2fe2c37c7dc144478",
+          "gitBlob": "4e325fa787ab7d9d1591181450b709fb924f5785"
+        },
+        {
+          "path": "src/listEditing.ts",
+          "sha256": "32fc946dee92781fcca9605822e61c5052c246c47941d622f04816febfe90f16",
+          "gitBlob": "f34b259fcf008331f14e0a96901f0ba78ce75b05"
+        },
+        {
+          "path": "src/markdownEngine.ts",
+          "sha256": "bfbb2222faca2b97aa85027a35a0d31ace7de49a9f955c8d92bbb810b2c0972d",
+          "gitBlob": "eface842bc887624c69e7571496747f29c8dacc9"
+        },
+        {
+          "path": "src/markdownExtensions.ts",
+          "sha256": "a1ce29460350d334eef489ac678c20fe7841358902e3cf09cdd636f0740d7ca8",
+          "gitBlob": "a3872379bcc4b97de743a76b1db09d192817ff73"
+        },
+        {
+          "path": "src/test/suite/integration/blockquoteEditing.test.ts",
+          "sha256": "6c41fbbfb20ed7fd1861b123847944abe717e95c20e6efb12b6bc02121e4c577",
+          "gitBlob": "0e1ecdb1bed10cb4b179dbab4885d9ec2c385fb0"
+        },
+        {
+          "path": "src/test/suite/integration/listEditing.fallback.test.ts",
+          "sha256": "d8064782454f57641b71aff39d859c97ef43887d591834b7814d7e04fab7e129",
+          "gitBlob": "6b08c2ac23d065560313901e6f955cf1d093334d"
+        },
+        {
+          "path": "src/test/suite/integration/listEditing.test.ts",
+          "sha256": "58fef31e23f8a2af0937e5652ea1c9091743d50fe13ad986ee6fcbe2a1932967",
+          "gitBlob": "408453c54038f4d47cd1848d1420969fa2a5eebb"
+        },
+        {
+          "path": "src/test/suite/integration/listRenumbering.test.ts",
+          "sha256": "372166f9ab86100494deedbf0722b06d210099603a7ff1678b9a88b59d869593",
+          "gitBlob": "2511839c8f4b5e5ba83569381117483c2b1c029e"
+        },
+        {
+          "path": "src/test/suite/util/configuration.ts",
+          "sha256": "b86b188ba37dee46e833bd2a72c2cf396386649d6de6e719f314b0dfb9710271",
+          "gitBlob": "454b4361793af6799de3e296985178d781147b0a"
+        },
+        {
+          "path": "src/test/suite/util/generic.ts",
+          "sha256": "05699624b0f4b4b71c0ffff6e0dc65195a6fbc78719d7436e22891857ac8617e",
+          "gitBlob": "ec9a85e5cf59a63db776b3d1807aefb6e7941bf3"
+        },
+        {
+          "path": "src/util/contextCheck.ts",
+          "sha256": "3577fe2b05815862086b286f6668ac383ea3310f752d4a8598adac6bf8bc4078",
+          "gitBlob": "90ecec5658ddd67e533a5765ea2510f696e77c39"
+        },
+        {
+          "path": "src/util/generic.ts",
+          "sha256": "e3d92cbb89d09f26fcd9e52379684ace7395e9f76899975c1b4df106b74a5d6f",
+          "gitBlob": "30be915fc0100358c406a65e7dfd503587aab98d"
+        },
+        {
+          "path": "src/util/lazy.ts",
+          "sha256": "23c0ef6642e8734b5684e79c13e9dc82694a33da19de99d8efcc72f918f9f766",
+          "gitBlob": "701dc02670162afee1352e1c2d42d8b1eee64dbe"
+        },
+        {
+          "path": "src/util/slugify.ts",
+          "sha256": "fde7bf5dfd856189312bf6b58c9c1d382bf41205f91031ec20ef9b5cc51fa876",
+          "gitBlob": "f64b677974fc86e7b1ed357f79a963d4616d8e68"
+        },
+        {
+          "path": "tsconfig.base.json",
+          "sha256": "73a8b4d3a7f93a8f7a04c7497c0107a1dfb2b148b0fbdb3bca22992c6710f21f",
+          "gitBlob": "53f5a2566446e5322aef34f8770784de9d1e825a"
+        },
+        {
+          "path": "tsconfig.json",
+          "sha256": "b97e8d578caf77d4863e039c3c431c4fd2c7479b0fc6187aaf8edb9107c1afb3",
+          "gitBlob": "f22fff26467c99220388777a3f4d99d0fa89c76c"
+        }
+      ]
+    }
+  ]
+}

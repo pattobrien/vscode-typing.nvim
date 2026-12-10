@@ -1,0 +1,33 @@
+{
+  "files": {
+    "golden.json": {
+      "sha256": "41d039c017e787cf95cfb33e124366214da8b95ecc1f63c2fcdbd15e409cfa8d",
+      "source": "scratchpad/proto/oracle/golden.json",
+      "producedBy": "engine/scripts/generate-scenarios.ts",
+      "scenarios": 129,
+      "options": {
+        "tabSize": 2,
+        "indentSize": 2,
+        "insertSpaces": true,
+        "autoIndent": "full"
+      }
+    },
+    "cursor-tests.json": {
+      "sha256": "cdc9f2fc8ea45db182be42adeaa1f94a0eadbf5191ed464dc672c13d69156f2d",
+      "source": "scratchpad/proto/oracle/cursor-tests.json",
+      "producedBy": "engine/scripts/generate-scenarios.ts",
+      "portedFrom": "src/vs/editor/test/browser/controller/cursor.test.ts@c132f72a",
+      "scenarios": 333
+    },
+    "cursor-test-setup.json": {
+      "sha256": "a1663b88b428ebabd12754ab0921daa3d7f0004837e9ed8bb21f8fb94148959c",
+      "producedBy": "scratchpad/proto/oracle/port-cursor-tests.mjs",
+      "contents": "language configurations and model options of the ported cursor.test.ts tests; autoClosingLanguageTokenized tokens recorded from the tokenizer in that test"
+    }
+  },
+  "engine": {
+    "source": "conformance/vendor/vscode",
+    "tag": "1.150.0",
+    "vscodeCommit": "c1c08d4bc39acf595a956a93846b9cd257d466af"
+  }
+}

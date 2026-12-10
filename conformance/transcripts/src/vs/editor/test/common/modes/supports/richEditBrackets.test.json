@@ -1,0 +1,142 @@
+{
+	"upstream": {
+		"repository": "microsoft/vscode",
+		"tag": "1.150.0",
+		"commit": "c1c08d4bc39acf595a956a93846b9cd257d466af"
+	},
+	"file": "src/vs/editor/test/common/modes/supports/richEditBrackets.test.ts",
+	"languageConfigurations": {},
+	"options": {},
+	"tests": {
+		"richEditBrackets findPrevBracketInToken one char 1": {
+			"title": "findPrevBracketInToken one char 1",
+			"titlePath": [
+				"richEditBrackets",
+				"findPrevBracketInToken one char 1"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"richEditBrackets findPrevBracketInToken one char 2": {
+			"title": "findPrevBracketInToken one char 2",
+			"titlePath": [
+				"richEditBrackets",
+				"findPrevBracketInToken one char 2"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"richEditBrackets findPrevBracketInToken one char 3": {
+			"title": "findPrevBracketInToken one char 3",
+			"titlePath": [
+				"richEditBrackets",
+				"findPrevBracketInToken one char 3"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"richEditBrackets findPrevBracketInToken more chars 1": {
+			"title": "findPrevBracketInToken more chars 1",
+			"titlePath": [
+				"richEditBrackets",
+				"findPrevBracketInToken more chars 1"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"richEditBrackets findPrevBracketInToken more chars 2": {
+			"title": "findPrevBracketInToken more chars 2",
+			"titlePath": [
+				"richEditBrackets",
+				"findPrevBracketInToken more chars 2"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"richEditBrackets findPrevBracketInToken more chars 3": {
+			"title": "findPrevBracketInToken more chars 3",
+			"titlePath": [
+				"richEditBrackets",
+				"findPrevBracketInToken more chars 3"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"richEditBrackets findNextBracketInToken one char": {
+			"title": "findNextBracketInToken one char",
+			"titlePath": [
+				"richEditBrackets",
+				"findNextBracketInToken one char"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"richEditBrackets findNextBracketInToken more chars": {
+			"title": "findNextBracketInToken more chars",
+			"titlePath": [
+				"richEditBrackets",
+				"findNextBracketInToken more chars"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"richEditBrackets findNextBracketInToken with emoty result": {
+			"title": "findNextBracketInToken with emoty result",
+			"titlePath": [
+				"richEditBrackets",
+				"findNextBracketInToken with emoty result"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"richEditBrackets issue #3894: [Handlebars] Curly braces edit issues": {
+			"title": "issue #3894: [Handlebars] Curly braces edit issues",
+			"titlePath": [
+				"richEditBrackets",
+				"issue #3894: [Handlebars] Curly braces edit issues"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		}
+	}
+}

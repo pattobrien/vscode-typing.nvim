@@ -1,0 +1,2230 @@
+{
+  "source": {
+    "repository": "https://github.com/microsoft/vscode.git",
+    "commit": "c1c08d4bc39acf595a956a93846b9cd257d466af"
+  },
+  "languages": [
+    {
+      "id": "bat",
+      "configuration": "bat/language-configuration.json",
+      "aliases": [
+        "Batch",
+        "bat"
+      ],
+      "extensions": [
+        ".bat",
+        ".cmd"
+      ],
+      "extension": "bat"
+    },
+    {
+      "id": "clojure",
+      "configuration": "clojure/language-configuration.json",
+      "aliases": [
+        "Clojure",
+        "clojure"
+      ],
+      "extensions": [
+        ".clj",
+        ".cljs",
+        ".cljc",
+        ".cljx",
+        ".clojure",
+        ".edn"
+      ],
+      "extension": "clojure"
+    },
+    {
+      "id": "coffeescript",
+      "configuration": "coffeescript/language-configuration.json",
+      "aliases": [
+        "CoffeeScript",
+        "coffeescript",
+        "coffee"
+      ],
+      "extensions": [
+        ".coffee",
+        ".cson",
+        ".iced"
+      ],
+      "extension": "coffeescript"
+    },
+    {
+      "id": "jsonc",
+      "extensions": [
+        ".code-workspace",
+        "language-configuration.json",
+        "icon-theme.json",
+        "color-theme.json"
+      ],
+      "filenames": [
+        "settings.json",
+        "launch.json",
+        "tasks.json",
+        "mcp.json",
+        "keybindings.json",
+        "extensions.json",
+        "argv.json",
+        "profiles.json",
+        "devcontainer.json",
+        ".devcontainer.json"
+      ],
+      "extension": "configuration-editing"
+    },
+    {
+      "id": "json",
+      "extensions": [
+        ".code-profile"
+      ],
+      "extension": "configuration-editing"
+    },
+    {
+      "id": "ignore",
+      "aliases": [],
+      "extension": "copilot"
+    },
+    {
+      "id": "markdown",
+      "extensions": [
+        ".copilotmd"
+      ],
+      "extension": "copilot"
+    },
+    {
+      "id": "c",
+      "configuration": "cpp/language-configuration.json",
+      "aliases": [
+        "C",
+        "c"
+      ],
+      "extensions": [
+        ".c",
+        ".i"
+      ],
+      "extension": "cpp"
+    },
+    {
+      "id": "cpp",
+      "configuration": "cpp/language-configuration.json",
+      "aliases": [
+        "C++",
+        "Cpp",
+        "cpp"
+      ],
+      "extensions": [
+        ".cpp",
+        ".cppm",
+        ".cc",
+        ".ccm",
+        ".cxx",
+        ".cxxm",
+        ".c++",
+        ".c++m",
+        ".hpp",
+        ".hh",
+        ".hxx",
+        ".h++",
+        ".h",
+        ".ii",
+        ".ino",
+        ".inl",
+        ".ipp",
+        ".ixx",
+        ".mpp",
+        ".mxx",
+        ".tpp",
+        ".txx",
+        ".hpp.in",
+        ".h.in"
+      ],
+      "extension": "cpp"
+    },
+    {
+      "id": "cuda-cpp",
+      "configuration": "cpp/language-configuration.json",
+      "aliases": [
+        "CUDA C++"
+      ],
+      "extensions": [
+        ".cu",
+        ".cuh"
+      ],
+      "extension": "cpp"
+    },
+    {
+      "id": "csharp",
+      "configuration": "csharp/language-configuration.json",
+      "aliases": [
+        "C#",
+        "csharp"
+      ],
+      "extensions": [
+        ".cs",
+        ".csx",
+        ".cake"
+      ],
+      "extension": "csharp"
+    },
+    {
+      "id": "css",
+      "configuration": "css/language-configuration.json",
+      "aliases": [
+        "CSS",
+        "css"
+      ],
+      "extensions": [
+        ".css"
+      ],
+      "extension": "css"
+    },
+    {
+      "id": "dart",
+      "configuration": "dart/language-configuration.json",
+      "aliases": [
+        "Dart"
+      ],
+      "extensions": [
+        ".dart"
+      ],
+      "extension": "dart"
+    },
+    {
+      "id": "diff",
+      "configuration": "diff/language-configuration.json",
+      "aliases": [
+        "Diff",
+        "diff"
+      ],
+      "extensions": [
+        ".diff",
+        ".patch",
+        ".rej"
+      ],
+      "extension": "diff"
+    },
+    {
+      "id": "dockerfile",
+      "configuration": "docker/language-configuration.json",
+      "aliases": [
+        "Docker",
+        "Dockerfile",
+        "Containerfile"
+      ],
+      "extensions": [
+        ".dockerfile",
+        ".containerfile"
+      ],
+      "filenames": [
+        "Dockerfile",
+        "Containerfile"
+      ],
+      "extension": "docker"
+    },
+    {
+      "id": "dotenv",
+      "configuration": "dotenv/language-configuration.json",
+      "aliases": [
+        "Dotenv"
+      ],
+      "extensions": [
+        ".env"
+      ],
+      "filenames": [
+        ".env",
+        ".flaskenv",
+        "user-dirs.dirs"
+      ],
+      "extension": "dotenv"
+    },
+    {
+      "id": "ignore",
+      "filenames": [
+        ".vscodeignore"
+      ],
+      "extension": "extension-editing"
+    },
+    {
+      "id": "fsharp",
+      "configuration": "fsharp/language-configuration.json",
+      "aliases": [
+        "F#",
+        "FSharp",
+        "fsharp"
+      ],
+      "extensions": [
+        ".fs",
+        ".fsi",
+        ".fsx",
+        ".fsscript"
+      ],
+      "extension": "fsharp"
+    },
+    {
+      "id": "git-commit",
+      "configuration": "git-base/languages/git-commit.language-configuration.json",
+      "aliases": [
+        "Git Commit Message",
+        "git-commit"
+      ],
+      "filenames": [
+        "COMMIT_EDITMSG",
+        "MERGE_MSG"
+      ],
+      "extension": "git-base"
+    },
+    {
+      "id": "git-rebase",
+      "configuration": "git-base/languages/git-rebase.language-configuration.json",
+      "aliases": [
+        "Git Rebase Message",
+        "git-rebase"
+      ],
+      "filenames": [
+        "git-rebase-todo"
+      ],
+      "extension": "git-base"
+    },
+    {
+      "id": "ignore",
+      "configuration": "git-base/languages/ignore.language-configuration.json",
+      "aliases": [
+        "Ignore",
+        "ignore"
+      ],
+      "extensions": [
+        ".gitignore_global",
+        ".gitignore",
+        ".git-blame-ignore-revs"
+      ],
+      "extension": "git-base"
+    },
+    {
+      "id": "go",
+      "configuration": "go/language-configuration.json",
+      "aliases": [
+        "Go"
+      ],
+      "extensions": [
+        ".go"
+      ],
+      "extension": "go"
+    },
+    {
+      "id": "groovy",
+      "configuration": "groovy/language-configuration.json",
+      "aliases": [
+        "Groovy",
+        "groovy"
+      ],
+      "extensions": [
+        ".groovy",
+        ".gvy",
+        ".gradle",
+        ".jenkinsfile",
+        ".nf"
+      ],
+      "filenames": [
+        "Jenkinsfile"
+      ],
+      "extension": "groovy"
+    },
+    {
+      "id": "handlebars",
+      "configuration": "handlebars/language-configuration.json",
+      "aliases": [
+        "Handlebars",
+        "handlebars"
+      ],
+      "extensions": [
+        ".handlebars",
+        ".hbs",
+        ".hjs"
+      ],
+      "extension": "handlebars"
+    },
+    {
+      "id": "hlsl",
+      "configuration": "hlsl/language-configuration.json",
+      "aliases": [
+        "HLSL",
+        "hlsl"
+      ],
+      "extensions": [
+        ".hlsl",
+        ".hlsli",
+        ".fx",
+        ".fxh",
+        ".vsh",
+        ".psh",
+        ".cginc",
+        ".compute"
+      ],
+      "extension": "hlsl"
+    },
+    {
+      "id": "html",
+      "configuration": "html/language-configuration.json",
+      "aliases": [
+        "HTML",
+        "htm",
+        "html",
+        "xhtml"
+      ],
+      "extensions": [
+        ".html",
+        ".htm",
+        ".shtml",
+        ".xhtml",
+        ".xht",
+        ".mdoc",
+        ".jsp",
+        ".asp",
+        ".aspx",
+        ".jshtm",
+        ".volt",
+        ".ejs",
+        ".rhtml"
+      ],
+      "extension": "html"
+    },
+    {
+      "id": "ini",
+      "configuration": "ini/ini.language-configuration.json",
+      "aliases": [
+        "Ini",
+        "ini"
+      ],
+      "extensions": [
+        ".ini"
+      ],
+      "extension": "ini"
+    },
+    {
+      "id": "properties",
+      "configuration": "ini/properties.language-configuration.json",
+      "aliases": [
+        "Properties",
+        "properties"
+      ],
+      "extensions": [
+        ".conf",
+        ".properties",
+        ".cfg",
+        ".directory",
+        ".gitattributes",
+        ".gitconfig",
+        ".gitmodules",
+        ".editorconfig",
+        ".repo"
+      ],
+      "filenames": [
+        "gitconfig"
+      ],
+      "extension": "ini"
+    },
+    {
+      "id": "java",
+      "configuration": "java/language-configuration.json",
+      "aliases": [
+        "Java",
+        "java"
+      ],
+      "extensions": [
+        ".java",
+        ".jav"
+      ],
+      "extension": "java"
+    },
+    {
+      "id": "javascriptreact",
+      "configuration": "javascript/javascript-language-configuration.json",
+      "aliases": [
+        "JavaScript JSX",
+        "JavaScript React",
+        "jsx"
+      ],
+      "extensions": [
+        ".jsx"
+      ],
+      "extension": "javascript"
+    },
+    {
+      "id": "javascript",
+      "configuration": "javascript/javascript-language-configuration.json",
+      "aliases": [
+        "JavaScript",
+        "javascript",
+        "js"
+      ],
+      "extensions": [
+        ".js",
+        ".es6",
+        ".mjs",
+        ".cjs",
+        ".pac"
+      ],
+      "filenames": [
+        "jakefile"
+      ],
+      "extension": "javascript"
+    },
+    {
+      "id": "jsx-tags",
+      "configuration": "javascript/tags-language-configuration.json",
+      "aliases": [],
+      "extension": "javascript"
+    },
+    {
+      "id": "json",
+      "configuration": "json/language-configuration.json",
+      "aliases": [
+        "JSON",
+        "json"
+      ],
+      "extensions": [
+        ".json",
+        ".bowerrc",
+        ".jscsrc",
+        ".webmanifest",
+        ".js.map",
+        ".css.map",
+        ".ts.map",
+        ".har",
+        ".jslintrc",
+        ".jsonld",
+        ".geojson",
+        ".ipynb",
+        ".vuerc"
+      ],
+      "filenames": [
+        "composer.lock",
+        ".watchmanconfig"
+      ],
+      "extension": "json"
+    },
+    {
+      "id": "jsonc",
+      "configuration": "json/language-configuration.json",
+      "aliases": [
+        "JSON with Comments"
+      ],
+      "extensions": [
+        ".jsonc",
+        ".eslintrc",
+        ".eslintrc.json",
+        ".jsfmtrc",
+        ".jshintrc",
+        ".swcrc",
+        ".hintrc",
+        ".babelrc",
+        ".toolset.jsonc"
+      ],
+      "filenames": [
+        "babel.config.json",
+        "bun.lock",
+        ".babelrc.json",
+        ".ember-cli",
+        "typedoc.json"
+      ],
+      "extension": "json"
+    },
+    {
+      "id": "jsonl",
+      "configuration": "json/language-configuration.json",
+      "aliases": [
+        "JSON Lines"
+      ],
+      "extensions": [
+        ".jsonl",
+        ".ndjson"
+      ],
+      "filenames": [],
+      "extension": "json"
+    },
+    {
+      "id": "snippets",
+      "configuration": "json/language-configuration.json",
+      "aliases": [
+        "Code Snippets"
+      ],
+      "extensions": [
+        ".code-snippets"
+      ],
+      "extension": "json"
+    },
+    {
+      "id": "julia",
+      "configuration": "julia/language-configuration.json",
+      "aliases": [
+        "Julia",
+        "julia"
+      ],
+      "extensions": [
+        ".jl"
+      ],
+      "extension": "julia"
+    },
+    {
+      "id": "juliamarkdown",
+      "aliases": [
+        "Julia Markdown",
+        "juliamarkdown"
+      ],
+      "extensions": [
+        ".jmd"
+      ],
+      "extension": "julia"
+    },
+    {
+      "id": "tex",
+      "configuration": "latex/latex-language-configuration.json",
+      "aliases": [
+        "TeX",
+        "tex"
+      ],
+      "extensions": [
+        ".sty",
+        ".cls",
+        ".bbx",
+        ".cbx"
+      ],
+      "extension": "latex"
+    },
+    {
+      "id": "latex",
+      "configuration": "latex/latex-language-configuration.json",
+      "aliases": [
+        "LaTeX",
+        "latex"
+      ],
+      "extensions": [
+        ".tex",
+        ".ltx",
+        ".ctx"
+      ],
+      "extension": "latex"
+    },
+    {
+      "id": "bibtex",
+      "aliases": [
+        "BibTeX",
+        "bibtex"
+      ],
+      "extensions": [
+        ".bib"
+      ],
+      "extension": "latex"
+    },
+    {
+      "id": "cpp_embedded_latex",
+      "configuration": "latex/latex-cpp-embedded-language-configuration.json",
+      "aliases": [],
+      "extension": "latex"
+    },
+    {
+      "id": "markdown_latex_combined",
+      "configuration": "latex/markdown-latex-combined-language-configuration.json",
+      "aliases": [],
+      "extension": "latex"
+    },
+    {
+      "id": "less",
+      "configuration": "less/language-configuration.json",
+      "aliases": [
+        "Less",
+        "less"
+      ],
+      "extensions": [
+        ".less"
+      ],
+      "extension": "less"
+    },
+    {
+      "id": "log",
+      "aliases": [
+        "Log"
+      ],
+      "extensions": [
+        ".log",
+        "*.log.?"
+      ],
+      "extension": "log"
+    },
+    {
+      "id": "lua",
+      "configuration": "lua/language-configuration.json",
+      "aliases": [
+        "Lua",
+        "lua"
+      ],
+      "extensions": [
+        ".lua"
+      ],
+      "extension": "lua"
+    },
+    {
+      "id": "makefile",
+      "configuration": "make/language-configuration.json",
+      "aliases": [
+        "Makefile",
+        "makefile"
+      ],
+      "extensions": [
+        ".mak",
+        ".mk"
+      ],
+      "filenames": [
+        "Makefile",
+        "makefile",
+        "GNUmakefile",
+        "OCamlMakefile"
+      ],
+      "extension": "make"
+    },
+    {
+      "id": "markdown",
+      "configuration": "markdown-basics/language-configuration.json",
+      "aliases": [
+        "Markdown",
+        "markdown"
+      ],
+      "extensions": [
+        ".md",
+        ".mkd",
+        ".mkdn",
+        ".mdwn",
+        ".mdown",
+        ".markdown",
+        ".markdn",
+        ".mdtxt",
+        ".mdtext",
+        ".litcoffee",
+        ".ron",
+        ".ronn",
+        ".workbook"
+      ],
+      "extension": "markdown-basics"
+    },
+    {
+      "id": "markdown-math",
+      "aliases": [],
+      "extension": "markdown-math"
+    },
+    {
+      "id": "ignore",
+      "extensions": [
+        ".npmignore"
+      ],
+      "extension": "npm"
+    },
+    {
+      "id": "properties",
+      "extensions": [
+        ".npmrc"
+      ],
+      "extension": "npm"
+    },
+    {
+      "id": "objective-c",
+      "configuration": "objective-c/language-configuration.json",
+      "aliases": [
+        "Objective-C"
+      ],
+      "extensions": [
+        ".m"
+      ],
+      "extension": "objective-c"
+    },
+    {
+      "id": "objective-cpp",
+      "configuration": "objective-c/language-configuration.json",
+      "aliases": [
+        "Objective-C++"
+      ],
+      "extensions": [
+        ".mm"
+      ],
+      "extension": "objective-c"
+    },
+    {
+      "id": "perl",
+      "configuration": "perl/perl.language-configuration.json",
+      "aliases": [
+        "Perl",
+        "perl"
+      ],
+      "extensions": [
+        ".pl",
+        ".pm",
+        ".pod",
+        ".t",
+        ".PL",
+        ".psgi"
+      ],
+      "extension": "perl"
+    },
+    {
+      "id": "raku",
+      "configuration": "perl/perl6.language-configuration.json",
+      "aliases": [
+        "Raku",
+        "Perl6",
+        "perl6"
+      ],
+      "extensions": [
+        ".raku",
+        ".rakumod",
+        ".rakutest",
+        ".rakudoc",
+        ".nqp",
+        ".p6",
+        ".pl6",
+        ".pm6"
+      ],
+      "extension": "perl"
+    },
+    {
+      "id": "php",
+      "configuration": "php/language-configuration.json",
+      "aliases": [
+        "PHP",
+        "php"
+      ],
+      "extensions": [
+        ".php",
+        ".php4",
+        ".php5",
+        ".phtml",
+        ".ctp"
+      ],
+      "extension": "php"
+    },
+    {
+      "id": "powershell",
+      "configuration": "powershell/language-configuration.json",
+      "aliases": [
+        "PowerShell",
+        "powershell",
+        "ps",
+        "ps1",
+        "pwsh"
+      ],
+      "extensions": [
+        ".ps1",
+        ".psm1",
+        ".psd1",
+        ".pssc",
+        ".psrc"
+      ],
+      "extension": "powershell"
+    },
+    {
+      "id": "prompt",
+      "configuration": "prompt-basics/language-configuration.json",
+      "aliases": [
+        "Prompt",
+        "prompt"
+      ],
+      "extensions": [
+        ".prompt.md"
+      ],
+      "extension": "prompt-basics"
+    },
+    {
+      "id": "instructions",
+      "configuration": "prompt-basics/language-configuration.json",
+      "aliases": [
+        "Instructions",
+        "instructions"
+      ],
+      "extensions": [
+        ".instructions.md",
+        "copilot-instructions.md"
+      ],
+      "extension": "prompt-basics"
+    },
+    {
+      "id": "chatagent",
+      "configuration": "prompt-basics/language-configuration.json",
+      "aliases": [
+        "Agent",
+        "chat agent"
+      ],
+      "extensions": [
+        ".agent.md",
+        ".chatmode.md"
+      ],
+      "extension": "prompt-basics"
+    },
+    {
+      "id": "skill",
+      "configuration": "prompt-basics/language-configuration.json",
+      "aliases": [
+        "Skill",
+        "skill"
+      ],
+      "filenames": [
+        "SKILL.md"
+      ],
+      "extension": "prompt-basics"
+    },
+    {
+      "id": "jade",
+      "configuration": "pug/language-configuration.json",
+      "aliases": [
+        "Pug",
+        "Jade",
+        "jade"
+      ],
+      "extensions": [
+        ".pug",
+        ".jade"
+      ],
+      "extension": "pug"
+    },
+    {
+      "id": "python",
+      "configuration": "python/language-configuration.json",
+      "aliases": [
+        "Python",
+        "py"
+      ],
+      "extensions": [
+        ".py",
+        ".rpy",
+        ".pyw",
+        ".cpy",
+        ".gyp",
+        ".gypi",
+        ".pyi",
+        ".ipy",
+        ".pyt"
+      ],
+      "filenames": [
+        "SConstruct",
+        "SConscript"
+      ],
+      "extension": "python"
+    },
+    {
+      "id": "r",
+      "configuration": "r/language-configuration.json",
+      "aliases": [
+        "R",
+        "r"
+      ],
+      "extensions": [
+        ".R",
+        ".Rhistory",
+        ".Rprofile",
+        ".rt"
+      ],
+      "extension": "r"
+    },
+    {
+      "id": "razor",
+      "configuration": "razor/language-configuration.json",
+      "aliases": [
+        "Razor",
+        "razor"
+      ],
+      "extensions": [
+        ".cshtml",
+        ".razor"
+      ],
+      "extension": "razor"
+    },
+    {
+      "id": "restructuredtext",
+      "configuration": "restructuredtext/language-configuration.json",
+      "aliases": [
+        "reStructuredText"
+      ],
+      "extensions": [
+        ".rst"
+      ],
+      "extension": "restructuredtext"
+    },
+    {
+      "id": "ruby",
+      "configuration": "ruby/language-configuration.json",
+      "aliases": [
+        "Ruby",
+        "rb"
+      ],
+      "extensions": [
+        ".rb",
+        ".rbx",
+        ".rjs",
+        ".gemspec",
+        ".rake",
+        ".ru",
+        ".erb",
+        ".podspec",
+        ".rbi"
+      ],
+      "filenames": [
+        "rakefile",
+        "gemfile",
+        "guardfile",
+        "podfile",
+        "capfile",
+        "cheffile",
+        "hobofile",
+        "vagrantfile",
+        "appraisals",
+        "rantfile",
+        "berksfile",
+        "berksfile.lock",
+        "thorfile",
+        "puppetfile",
+        "dangerfile",
+        "brewfile",
+        "fastfile",
+        "appfile",
+        "deliverfile",
+        "matchfile",
+        "scanfile",
+        "snapfile",
+        "gymfile"
+      ],
+      "extension": "ruby"
+    },
+    {
+      "id": "rust",
+      "configuration": "rust/language-configuration.json",
+      "aliases": [
+        "Rust",
+        "rust"
+      ],
+      "extensions": [
+        ".rs"
+      ],
+      "extension": "rust"
+    },
+    {
+      "id": "scss",
+      "configuration": "scss/language-configuration.json",
+      "aliases": [
+        "SCSS",
+        "scss"
+      ],
+      "extensions": [
+        ".scss"
+      ],
+      "extension": "scss"
+    },
+    {
+      "id": "search-result",
+      "aliases": [
+        "Search Result"
+      ],
+      "extensions": [
+        ".code-search"
+      ],
+      "extension": "search-result"
+    },
+    {
+      "id": "shaderlab",
+      "configuration": "shaderlab/language-configuration.json",
+      "aliases": [
+        "ShaderLab",
+        "shaderlab"
+      ],
+      "extensions": [
+        ".shader"
+      ],
+      "extension": "shaderlab"
+    },
+    {
+      "id": "shellscript",
+      "configuration": "shellscript/language-configuration.json",
+      "aliases": [
+        "Shell Script",
+        "shellscript",
+        "bash",
+        "fish",
+        "sh",
+        "zsh",
+        "ksh",
+        "csh"
+      ],
+      "extensions": [
+        ".sh",
+        ".bash",
+        ".bashrc",
+        ".bash_aliases",
+        ".bash_profile",
+        ".bash_login",
+        ".ebuild",
+        ".eclass",
+        ".profile",
+        ".bash_logout",
+        ".xprofile",
+        ".xsession",
+        ".xsessionrc",
+        ".Xsession",
+        ".zsh",
+        ".zshrc",
+        ".zprofile",
+        ".zlogin",
+        ".zlogout",
+        ".zshenv",
+        ".zsh-theme",
+        ".fish",
+        ".ksh",
+        ".csh",
+        ".cshrc",
+        ".tcshrc",
+        ".yashrc",
+        ".yash_profile"
+      ],
+      "filenames": [
+        "APKBUILD",
+        "PKGBUILD",
+        ".envrc",
+        ".hushlogin",
+        "zshrc",
+        "zshenv",
+        "zlogin",
+        "zprofile",
+        "zlogout",
+        "bashrc_Apple_Terminal",
+        "zshrc_Apple_Terminal"
+      ],
+      "extension": "shellscript"
+    },
+    {
+      "id": "sql",
+      "configuration": "sql/language-configuration.json",
+      "aliases": [
+        "MS SQL",
+        "T-SQL"
+      ],
+      "extensions": [
+        ".sql",
+        ".dsql"
+      ],
+      "extension": "sql"
+    },
+    {
+      "id": "swift",
+      "configuration": "swift/language-configuration.json",
+      "aliases": [
+        "Swift",
+        "swift"
+      ],
+      "extensions": [
+        ".swift"
+      ],
+      "extension": "swift"
+    },
+    {
+      "id": "typescript",
+      "configuration": "typescript-basics/language-configuration.json",
+      "aliases": [
+        "TypeScript",
+        "ts",
+        "typescript"
+      ],
+      "extensions": [
+        ".ts",
+        ".cts",
+        ".mts"
+      ],
+      "extension": "typescript-basics"
+    },
+    {
+      "id": "typescriptreact",
+      "configuration": "typescript-basics/language-configuration.json",
+      "aliases": [
+        "TypeScript JSX",
+        "TypeScript React",
+        "tsx"
+      ],
+      "extensions": [
+        ".tsx"
+      ],
+      "extension": "typescript-basics"
+    },
+    {
+      "id": "jsonc",
+      "filenames": [
+        "tsconfig.json",
+        "jsconfig.json"
+      ],
+      "extension": "typescript-basics"
+    },
+    {
+      "id": "json",
+      "extensions": [
+        ".tsbuildinfo"
+      ],
+      "extension": "typescript-basics"
+    },
+    {
+      "id": "vb",
+      "configuration": "vb/language-configuration.json",
+      "aliases": [
+        "Visual Basic",
+        "vb"
+      ],
+      "extensions": [
+        ".vb",
+        ".brs",
+        ".vbs",
+        ".bas",
+        ".vba"
+      ],
+      "extension": "vb"
+    },
+    {
+      "id": "xml",
+      "configuration": "xml/xml.language-configuration.json",
+      "aliases": [
+        "XML",
+        "xml"
+      ],
+      "extensions": [
+        ".xml",
+        ".xsd",
+        ".ascx",
+        ".atom",
+        ".axml",
+        ".axaml",
+        ".bpmn",
+        ".cpt",
+        ".csl",
+        ".csproj",
+        ".csproj.user",
+        ".dita",
+        ".ditamap",
+        ".dtd",
+        ".ent",
+        ".mod",
+        ".dtml",
+        ".fsproj",
+        ".fxml",
+        ".iml",
+        ".isml",
+        ".jmx",
+        ".launch",
+        ".menu",
+        ".mxml",
+        ".nuspec",
+        ".opml",
+        ".owl",
+        ".proj",
+        ".props",
+        ".pt",
+        ".publishsettings",
+        ".pubxml",
+        ".pubxml.user",
+        ".rbxlx",
+        ".rbxmx",
+        ".rdf",
+        ".rng",
+        ".rss",
+        ".shproj",
+        ".slnx",
+        ".storyboard",
+        ".svg",
+        ".targets",
+        ".tld",
+        ".tmx",
+        ".vbproj",
+        ".vbproj.user",
+        ".vcxproj",
+        ".vcxproj.filters",
+        ".wixproj",
+        ".wsdl",
+        ".wxi",
+        ".wxl",
+        ".wxs",
+        ".xaml",
+        ".xbl",
+        ".xib",
+        ".xlf",
+        ".xliff",
+        ".xpdl",
+        ".xul",
+        ".xoml"
+      ],
+      "extension": "xml"
+    },
+    {
+      "id": "xsl",
+      "configuration": "xml/xsl.language-configuration.json",
+      "aliases": [
+        "XSL",
+        "xsl"
+      ],
+      "extensions": [
+        ".xsl",
+        ".xslt"
+      ],
+      "extension": "xml"
+    },
+    {
+      "id": "dockercompose",
+      "configuration": "yaml/language-configuration.json",
+      "aliases": [
+        "Compose",
+        "compose"
+      ],
+      "extension": "yaml"
+    },
+    {
+      "id": "yaml",
+      "configuration": "yaml/language-configuration.json",
+      "aliases": [
+        "YAML",
+        "yaml"
+      ],
+      "extensions": [
+        ".yaml",
+        ".yml",
+        ".eyaml",
+        ".eyml",
+        ".cff",
+        ".yaml-tmlanguage",
+        ".yaml-tmpreferences",
+        ".yaml-tmtheme",
+        ".winget"
+      ],
+      "extension": "yaml"
+    }
+  ],
+  "grammars": [
+    {
+      "language": "bat",
+      "scopeName": "source.batchfile",
+      "path": "bat/syntaxes/batchfile.tmLanguage.json",
+      "extension": "bat"
+    },
+    {
+      "language": "clojure",
+      "scopeName": "source.clojure",
+      "path": "clojure/syntaxes/clojure.tmLanguage.json",
+      "extension": "clojure"
+    },
+    {
+      "language": "coffeescript",
+      "scopeName": "source.coffee",
+      "path": "coffeescript/syntaxes/coffeescript.tmLanguage.json",
+      "extension": "coffeescript"
+    },
+    {
+      "language": "c",
+      "scopeName": "source.c",
+      "path": "cpp/syntaxes/c.tmLanguage.json",
+      "extension": "cpp"
+    },
+    {
+      "language": "cpp",
+      "scopeName": "source.cpp.embedded.macro",
+      "path": "cpp/syntaxes/cpp.embedded.macro.tmLanguage.json",
+      "extension": "cpp"
+    },
+    {
+      "language": "cpp",
+      "scopeName": "source.cpp",
+      "path": "cpp/syntaxes/cpp.tmLanguage.json",
+      "extension": "cpp"
+    },
+    {
+      "scopeName": "source.c.platform",
+      "path": "cpp/syntaxes/platform.tmLanguage.json",
+      "extension": "cpp"
+    },
+    {
+      "language": "cuda-cpp",
+      "scopeName": "source.cuda-cpp",
+      "path": "cpp/syntaxes/cuda-cpp.tmLanguage.json",
+      "extension": "cpp"
+    },
+    {
+      "language": "csharp",
+      "scopeName": "source.cs",
+      "path": "csharp/syntaxes/csharp.tmLanguage.json",
+      "tokenTypes": {
+        "meta.interpolation": "other"
+      },
+      "unbalancedBracketScopes": [
+        "keyword.operator.relational.cs",
+        "keyword.operator.arrow.cs",
+        "punctuation.accessor.pointer.cs",
+        "keyword.operator.bitwise.shift.cs",
+        "keyword.operator.assignment.compound.bitwise.cs"
+      ],
+      "extension": "csharp"
+    },
+    {
+      "language": "css",
+      "scopeName": "source.css",
+      "path": "css/syntaxes/css.tmLanguage.json",
+      "tokenTypes": {
+        "meta.function.url string.quoted": "other"
+      },
+      "extension": "css"
+    },
+    {
+      "language": "dart",
+      "scopeName": "source.dart",
+      "path": "dart/syntaxes/dart.tmLanguage.json",
+      "extension": "dart"
+    },
+    {
+      "language": "diff",
+      "scopeName": "source.diff",
+      "path": "diff/syntaxes/diff.tmLanguage.json",
+      "extension": "diff"
+    },
+    {
+      "language": "dockerfile",
+      "scopeName": "source.dockerfile",
+      "path": "docker/syntaxes/docker.tmLanguage.json",
+      "extension": "docker"
+    },
+    {
+      "language": "dotenv",
+      "scopeName": "source.dotenv",
+      "path": "dotenv/syntaxes/dotenv.tmLanguage.json",
+      "extension": "dotenv"
+    },
+    {
+      "language": "fsharp",
+      "scopeName": "source.fsharp",
+      "path": "fsharp/syntaxes/fsharp.tmLanguage.json",
+      "extension": "fsharp"
+    },
+    {
+      "language": "git-commit",
+      "scopeName": "text.git-commit",
+      "path": "git-base/syntaxes/git-commit.tmLanguage.json",
+      "extension": "git-base"
+    },
+    {
+      "language": "git-rebase",
+      "scopeName": "text.git-rebase",
+      "path": "git-base/syntaxes/git-rebase.tmLanguage.json",
+      "extension": "git-base"
+    },
+    {
+      "language": "ignore",
+      "scopeName": "source.ignore",
+      "path": "git-base/syntaxes/ignore.tmLanguage.json",
+      "extension": "git-base"
+    },
+    {
+      "language": "go",
+      "scopeName": "source.go",
+      "path": "go/syntaxes/go.tmLanguage.json",
+      "extension": "go"
+    },
+    {
+      "language": "groovy",
+      "scopeName": "source.groovy",
+      "path": "groovy/syntaxes/groovy.tmLanguage.json",
+      "extension": "groovy"
+    },
+    {
+      "language": "handlebars",
+      "scopeName": "text.html.handlebars",
+      "path": "handlebars/syntaxes/Handlebars.tmLanguage.json",
+      "extension": "handlebars"
+    },
+    {
+      "language": "hlsl",
+      "scopeName": "source.hlsl",
+      "path": "hlsl/syntaxes/hlsl.tmLanguage.json",
+      "extension": "hlsl"
+    },
+    {
+      "scopeName": "text.html.basic",
+      "path": "html/syntaxes/html.tmLanguage.json",
+      "embeddedLanguages": {
+        "text.html": "html",
+        "source.css": "css",
+        "source.js": "javascript",
+        "source.python": "python",
+        "source.smarty": "smarty"
+      },
+      "tokenTypes": {
+        "meta.tag string.quoted": "other"
+      },
+      "extension": "html"
+    },
+    {
+      "language": "html",
+      "scopeName": "text.html.derivative",
+      "path": "html/syntaxes/html-derivative.tmLanguage.json",
+      "embeddedLanguages": {
+        "text.html": "html",
+        "source.css": "css",
+        "source.js": "javascript",
+        "source.python": "python",
+        "source.smarty": "smarty"
+      },
+      "tokenTypes": {
+        "meta.tag string.quoted": "other"
+      },
+      "extension": "html"
+    },
+    {
+      "language": "ini",
+      "scopeName": "source.ini",
+      "path": "ini/syntaxes/ini.tmLanguage.json",
+      "extension": "ini"
+    },
+    {
+      "language": "properties",
+      "scopeName": "source.ini",
+      "path": "ini/syntaxes/ini.tmLanguage.json",
+      "extension": "ini"
+    },
+    {
+      "language": "java",
+      "scopeName": "source.java",
+      "path": "java/syntaxes/java.tmLanguage.json",
+      "extension": "java"
+    },
+    {
+      "language": "javascriptreact",
+      "scopeName": "source.js.jsx",
+      "path": "javascript/syntaxes/JavaScriptReact.tmLanguage.json",
+      "embeddedLanguages": {
+        "meta.tag.js": "jsx-tags",
+        "meta.tag.without-attributes.js": "jsx-tags",
+        "meta.tag.attributes.js.jsx": "javascriptreact",
+        "meta.embedded.expression.js": "javascriptreact"
+      },
+      "tokenTypes": {
+        "punctuation.definition.template-expression": "other",
+        "entity.name.type.instance.jsdoc": "other",
+        "entity.name.function.tagged-template": "other",
+        "meta.import string.quoted": "other",
+        "variable.other.jsdoc": "other"
+      },
+      "extension": "javascript"
+    },
+    {
+      "language": "javascript",
+      "scopeName": "source.js",
+      "path": "javascript/syntaxes/JavaScript.tmLanguage.json",
+      "embeddedLanguages": {
+        "meta.tag.js": "jsx-tags",
+        "meta.tag.without-attributes.js": "jsx-tags",
+        "meta.tag.attributes.js": "javascript",
+        "meta.embedded.expression.js": "javascript"
+      },
+      "tokenTypes": {
+        "punctuation.definition.template-expression": "other",
+        "entity.name.type.instance.jsdoc": "other",
+        "entity.name.function.tagged-template": "other",
+        "meta.import string.quoted": "other",
+        "variable.other.jsdoc": "other"
+      },
+      "extension": "javascript"
+    },
+    {
+      "scopeName": "source.js.regexp",
+      "path": "javascript/syntaxes/Regular Expressions (JavaScript).tmLanguage",
+      "extension": "javascript"
+    },
+    {
+      "language": "json",
+      "scopeName": "source.json",
+      "path": "json/syntaxes/JSON.tmLanguage.json",
+      "extension": "json"
+    },
+    {
+      "language": "jsonc",
+      "scopeName": "source.json.comments",
+      "path": "json/syntaxes/JSONC.tmLanguage.json",
+      "extension": "json"
+    },
+    {
+      "language": "jsonl",
+      "scopeName": "source.json.lines",
+      "path": "json/syntaxes/JSONL.tmLanguage.json",
+      "extension": "json"
+    },
+    {
+      "language": "snippets",
+      "scopeName": "source.json.comments.snippets",
+      "path": "json/syntaxes/snippets.tmLanguage.json",
+      "extension": "json"
+    },
+    {
+      "language": "julia",
+      "scopeName": "source.julia",
+      "path": "julia/syntaxes/julia.tmLanguage.json",
+      "embeddedLanguages": {
+        "meta.embedded.inline.cpp": "cpp",
+        "meta.embedded.inline.javascript": "javascript",
+        "meta.embedded.inline.python": "python",
+        "meta.embedded.inline.r": "r",
+        "meta.embedded.inline.sql": "sql"
+      },
+      "extension": "julia"
+    },
+    {
+      "language": "tex",
+      "scopeName": "text.tex",
+      "path": "latex/syntaxes/TeX.tmLanguage.json",
+      "unbalancedBracketScopes": [
+        "keyword.control.ifnextchar.tex",
+        "punctuation.math.operator.tex"
+      ],
+      "extension": "latex"
+    },
+    {
+      "language": "latex",
+      "scopeName": "text.tex.latex",
+      "path": "latex/syntaxes/LaTeX.tmLanguage.json",
+      "embeddedLanguages": {
+        "source.cpp": "cpp_embedded_latex",
+        "source.css": "css",
+        "text.html": "html",
+        "source.java": "java",
+        "source.js": "javascript",
+        "source.julia": "julia",
+        "source.lua": "lua",
+        "source.python": "python",
+        "source.ruby": "ruby",
+        "source.ts": "typescript",
+        "text.xml": "xml",
+        "source.yaml": "yaml",
+        "meta.embedded.markdown_latex_combined": "markdown_latex_combined"
+      },
+      "unbalancedBracketScopes": [
+        "keyword.control.ifnextchar.tex",
+        "punctuation.math.operator.tex"
+      ],
+      "extension": "latex"
+    },
+    {
+      "language": "bibtex",
+      "scopeName": "text.bibtex",
+      "path": "latex/syntaxes/Bibtex.tmLanguage.json",
+      "extension": "latex"
+    },
+    {
+      "language": "markdown_latex_combined",
+      "scopeName": "text.tex.markdown_latex_combined",
+      "path": "latex/syntaxes/markdown-latex-combined.tmLanguage.json",
+      "extension": "latex"
+    },
+    {
+      "language": "cpp_embedded_latex",
+      "scopeName": "source.cpp.embedded.latex",
+      "path": "latex/syntaxes/cpp-grammar-bailout.tmLanguage.json",
+      "extension": "latex"
+    },
+    {
+      "language": "less",
+      "scopeName": "source.css.less",
+      "path": "less/syntaxes/less.tmLanguage.json",
+      "extension": "less"
+    },
+    {
+      "language": "log",
+      "scopeName": "text.log",
+      "path": "log/syntaxes/log.tmLanguage.json",
+      "extension": "log"
+    },
+    {
+      "language": "lua",
+      "scopeName": "source.lua",
+      "path": "lua/syntaxes/lua.tmLanguage.json",
+      "tokenTypes": {
+        "comment.line.double-dash.doc.lua": "other"
+      },
+      "extension": "lua"
+    },
+    {
+      "language": "makefile",
+      "scopeName": "source.makefile",
+      "path": "make/syntaxes/make.tmLanguage.json",
+      "tokenTypes": {
+        "string.interpolated": "other"
+      },
+      "extension": "make"
+    },
+    {
+      "language": "markdown",
+      "scopeName": "text.html.markdown",
+      "path": "markdown-basics/syntaxes/markdown.tmLanguage.json",
+      "embeddedLanguages": {
+        "meta.embedded.block.html": "html",
+        "source.js": "javascript",
+        "source.css": "css",
+        "meta.embedded.block.frontmatter": "yaml",
+        "meta.embedded.block.css": "css",
+        "meta.embedded.block.ini": "ini",
+        "meta.embedded.block.java": "java",
+        "meta.embedded.block.lua": "lua",
+        "meta.embedded.block.makefile": "makefile",
+        "meta.embedded.block.perl": "perl",
+        "meta.embedded.block.r": "r",
+        "meta.embedded.block.ruby": "ruby",
+        "meta.embedded.block.php": "php",
+        "meta.embedded.block.sql": "sql",
+        "meta.embedded.block.vs_net": "vs_net",
+        "meta.embedded.block.xml": "xml",
+        "meta.embedded.block.xsl": "xsl",
+        "meta.embedded.block.yaml": "yaml",
+        "meta.embedded.block.dosbatch": "dosbatch",
+        "meta.embedded.block.clojure": "clojure",
+        "meta.embedded.block.coffee": "coffee",
+        "meta.embedded.block.c": "c",
+        "meta.embedded.block.cpp": "cpp",
+        "meta.embedded.block.diff": "diff",
+        "meta.embedded.block.dockerfile": "dockerfile",
+        "meta.embedded.block.go": "go",
+        "meta.embedded.block.groovy": "groovy",
+        "meta.embedded.block.pug": "jade",
+        "meta.embedded.block.ignore": "ignore",
+        "meta.embedded.block.javascript": "javascript",
+        "meta.embedded.block.json": "json",
+        "meta.embedded.block.jsonc": "jsonc",
+        "meta.embedded.block.jsonl": "jsonl",
+        "meta.embedded.block.latex": "latex",
+        "meta.embedded.block.less": "less",
+        "meta.embedded.block.objc": "objc",
+        "meta.embedded.block.scss": "scss",
+        "meta.embedded.block.perl6": "perl6",
+        "meta.embedded.block.powershell": "powershell",
+        "meta.embedded.block.python": "python",
+        "meta.embedded.block.restructuredtext": "restructuredtext",
+        "meta.embedded.block.rust": "rust",
+        "meta.embedded.block.scala": "scala",
+        "meta.embedded.block.shellscript": "shellscript",
+        "meta.embedded.block.typescript": "typescript",
+        "meta.embedded.block.typescriptreact": "typescriptreact",
+        "meta.embedded.block.csharp": "csharp",
+        "meta.embedded.block.fsharp": "fsharp"
+      },
+      "unbalancedBracketScopes": [
+        "markup.underline.link.markdown",
+        "punctuation.definition.list.begin.markdown",
+        "keyword.operator.relational.cs",
+        "keyword.operator.arrow.cs",
+        "punctuation.accessor.pointer.cs",
+        "keyword.operator.bitwise.shift.cs",
+        "keyword.operator.assignment.compound.bitwise.cs",
+        "keyword.operator.relational.ts",
+        "storage.type.function.arrow.ts",
+        "keyword.operator.bitwise.shift.ts",
+        "keyword.operator.assignment.compound.bitwise.ts",
+        "keyword.operator.relational.tsx",
+        "storage.type.function.arrow.tsx",
+        "keyword.operator.bitwise.shift.tsx",
+        "keyword.operator.assignment.compound.bitwise.tsx"
+      ],
+      "extension": "markdown-basics"
+    },
+    {
+      "language": "markdown-math",
+      "scopeName": "text.html.markdown.math",
+      "path": "markdown-math/syntaxes/md-math.tmLanguage.json",
+      "extension": "markdown-math"
+    },
+    {
+      "scopeName": "markdown.math.block",
+      "path": "markdown-math/syntaxes/md-math-block.tmLanguage.json",
+      "embeddedLanguages": {
+        "meta.embedded.math.markdown": "latex"
+      },
+      "injectTo": [
+        "text.html.markdown"
+      ],
+      "extension": "markdown-math"
+    },
+    {
+      "scopeName": "markdown.math.inline",
+      "path": "markdown-math/syntaxes/md-math-inline.tmLanguage.json",
+      "embeddedLanguages": {
+        "meta.embedded.math.markdown": "latex",
+        "punctuation.definition.math.end.markdown": "latex"
+      },
+      "injectTo": [
+        "text.html.markdown"
+      ],
+      "extension": "markdown-math"
+    },
+    {
+      "scopeName": "markdown.math.codeblock",
+      "path": "markdown-math/syntaxes/md-math-fence.tmLanguage.json",
+      "embeddedLanguages": {
+        "meta.embedded.math.markdown": "latex"
+      },
+      "injectTo": [
+        "text.html.markdown"
+      ],
+      "extension": "markdown-math"
+    },
+    {
+      "language": "objective-c",
+      "scopeName": "source.objc",
+      "path": "objective-c/syntaxes/objective-c.tmLanguage.json",
+      "extension": "objective-c"
+    },
+    {
+      "language": "objective-cpp",
+      "scopeName": "source.objcpp",
+      "path": "objective-c/syntaxes/objective-c++.tmLanguage.json",
+      "extension": "objective-c"
+    },
+    {
+      "language": "perl",
+      "scopeName": "source.perl",
+      "path": "perl/syntaxes/perl.tmLanguage.json",
+      "unbalancedBracketScopes": [
+        "variable.other.predefined.perl"
+      ],
+      "extension": "perl"
+    },
+    {
+      "language": "raku",
+      "scopeName": "source.perl.6",
+      "path": "perl/syntaxes/perl6.tmLanguage.json",
+      "extension": "perl"
+    },
+    {
+      "language": "php",
+      "scopeName": "source.php",
+      "path": "php/syntaxes/php.tmLanguage.json",
+      "extension": "php"
+    },
+    {
+      "language": "php",
+      "scopeName": "text.html.php",
+      "path": "php/syntaxes/html.tmLanguage.json",
+      "embeddedLanguages": {
+        "text.html": "html",
+        "source.php": "php",
+        "source.sql": "sql",
+        "text.xml": "xml",
+        "source.js": "javascript",
+        "source.json": "json",
+        "source.css": "css"
+      },
+      "extension": "php"
+    },
+    {
+      "language": "powershell",
+      "scopeName": "source.powershell",
+      "path": "powershell/syntaxes/powershell.tmLanguage.json",
+      "extension": "powershell"
+    },
+    {
+      "language": "prompt",
+      "scopeName": "text.html.markdown.prompt",
+      "path": "prompt-basics/syntaxes/prompt.tmLanguage.json",
+      "unbalancedBracketScopes": [
+        "markup.underline.link.markdown",
+        "punctuation.definition.list.begin.markdown"
+      ],
+      "extension": "prompt-basics"
+    },
+    {
+      "language": "instructions",
+      "scopeName": "text.html.markdown.prompt",
+      "path": "prompt-basics/syntaxes/prompt.tmLanguage.json",
+      "unbalancedBracketScopes": [
+        "markup.underline.link.markdown",
+        "punctuation.definition.list.begin.markdown"
+      ],
+      "extension": "prompt-basics"
+    },
+    {
+      "language": "chatagent",
+      "scopeName": "text.html.markdown.prompt",
+      "path": "prompt-basics/syntaxes/prompt.tmLanguage.json",
+      "unbalancedBracketScopes": [
+        "markup.underline.link.markdown",
+        "punctuation.definition.list.begin.markdown"
+      ],
+      "extension": "prompt-basics"
+    },
+    {
+      "language": "skill",
+      "scopeName": "text.html.markdown.prompt",
+      "path": "prompt-basics/syntaxes/prompt.tmLanguage.json",
+      "unbalancedBracketScopes": [
+        "markup.underline.link.markdown",
+        "punctuation.definition.list.begin.markdown"
+      ],
+      "extension": "prompt-basics"
+    },
+    {
+      "language": "jade",
+      "scopeName": "text.pug",
+      "path": "pug/syntaxes/pug.tmLanguage.json",
+      "extension": "pug"
+    },
+    {
+      "language": "python",
+      "scopeName": "source.python",
+      "path": "python/syntaxes/MagicPython.tmLanguage.json",
+      "extension": "python"
+    },
+    {
+      "scopeName": "source.regexp.python",
+      "path": "python/syntaxes/MagicRegExp.tmLanguage.json",
+      "extension": "python"
+    },
+    {
+      "language": "r",
+      "scopeName": "source.r",
+      "path": "r/syntaxes/r.tmLanguage.json",
+      "extension": "r"
+    },
+    {
+      "language": "razor",
+      "scopeName": "text.html.cshtml",
+      "path": "razor/syntaxes/cshtml.tmLanguage.json",
+      "embeddedLanguages": {
+        "section.embedded.source.cshtml": "csharp",
+        "source.css": "css",
+        "source.js": "javascript"
+      },
+      "extension": "razor"
+    },
+    {
+      "language": "restructuredtext",
+      "scopeName": "source.rst",
+      "path": "restructuredtext/syntaxes/rst.tmLanguage.json",
+      "extension": "restructuredtext"
+    },
+    {
+      "language": "ruby",
+      "scopeName": "source.ruby",
+      "path": "ruby/syntaxes/ruby.tmLanguage.json",
+      "extension": "ruby"
+    },
+    {
+      "language": "rust",
+      "scopeName": "source.rust",
+      "path": "rust/syntaxes/rust.tmLanguage.json",
+      "extension": "rust"
+    },
+    {
+      "language": "scss",
+      "scopeName": "source.css.scss",
+      "path": "scss/syntaxes/scss.tmLanguage.json",
+      "extension": "scss"
+    },
+    {
+      "scopeName": "source.sassdoc",
+      "path": "scss/syntaxes/sassdoc.tmLanguage.json",
+      "extension": "scss"
+    },
+    {
+      "language": "search-result",
+      "scopeName": "text.searchResult",
+      "path": "search-result/syntaxes/searchResult.tmLanguage.json",
+      "extension": "search-result"
+    },
+    {
+      "language": "shaderlab",
+      "scopeName": "source.shaderlab",
+      "path": "shaderlab/syntaxes/shaderlab.tmLanguage.json",
+      "extension": "shaderlab"
+    },
+    {
+      "language": "shellscript",
+      "scopeName": "source.shell",
+      "path": "shellscript/syntaxes/shell-unix-bash.tmLanguage.json",
+      "balancedBracketScopes": [
+        "*"
+      ],
+      "unbalancedBracketScopes": [
+        "meta.scope.case-pattern.shell"
+      ],
+      "extension": "shellscript"
+    },
+    {
+      "language": "sql",
+      "scopeName": "source.sql",
+      "path": "sql/syntaxes/sql.tmLanguage.json",
+      "extension": "sql"
+    },
+    {
+      "language": "swift",
+      "scopeName": "source.swift",
+      "path": "swift/syntaxes/swift.tmLanguage.json",
+      "extension": "swift"
+    },
+    {
+      "language": "typescript",
+      "scopeName": "source.ts",
+      "path": "typescript-basics/syntaxes/TypeScript.tmLanguage.json",
+      "tokenTypes": {
+        "punctuation.definition.template-expression": "other",
+        "entity.name.type.instance.jsdoc": "other",
+        "entity.name.function.tagged-template": "other",
+        "meta.import string.quoted": "other",
+        "variable.other.jsdoc": "other"
+      },
+      "unbalancedBracketScopes": [
+        "keyword.operator.relational",
+        "storage.type.function.arrow",
+        "keyword.operator.bitwise.shift",
+        "meta.brace.angle",
+        "punctuation.definition.tag",
+        "keyword.operator.assignment.compound.bitwise.ts"
+      ],
+      "extension": "typescript-basics"
+    },
+    {
+      "language": "typescriptreact",
+      "scopeName": "source.tsx",
+      "path": "typescript-basics/syntaxes/TypeScriptReact.tmLanguage.json",
+      "embeddedLanguages": {
+        "meta.tag.tsx": "jsx-tags",
+        "meta.tag.without-attributes.tsx": "jsx-tags",
+        "meta.tag.attributes.tsx": "typescriptreact",
+        "meta.embedded.expression.tsx": "typescriptreact"
+      },
+      "tokenTypes": {
+        "punctuation.definition.template-expression": "other",
+        "entity.name.type.instance.jsdoc": "other",
+        "entity.name.function.tagged-template": "other",
+        "meta.import string.quoted": "other",
+        "variable.other.jsdoc": "other"
+      },
+      "unbalancedBracketScopes": [
+        "keyword.operator.relational",
+        "storage.type.function.arrow",
+        "keyword.operator.bitwise.shift",
+        "punctuation.definition.tag",
+        "keyword.operator.assignment.compound.bitwise.ts"
+      ],
+      "extension": "typescript-basics"
+    },
+    {
+      "scopeName": "documentation.injection.ts",
+      "path": "typescript-basics/syntaxes/jsdoc.ts.injection.tmLanguage.json",
+      "injectTo": [
+        "source.ts",
+        "source.tsx"
+      ],
+      "extension": "typescript-basics"
+    },
+    {
+      "scopeName": "documentation.injection.js.jsx",
+      "path": "typescript-basics/syntaxes/jsdoc.js.injection.tmLanguage.json",
+      "injectTo": [
+        "source.js",
+        "source.js.jsx"
+      ],
+      "extension": "typescript-basics"
+    },
+    {
+      "language": "vb",
+      "scopeName": "source.asp.vb.net",
+      "path": "vb/syntaxes/asp-vb-net.tmLanguage.json",
+      "extension": "vb"
+    },
+    {
+      "language": "xml",
+      "scopeName": "text.xml",
+      "path": "xml/syntaxes/xml.tmLanguage.json",
+      "extension": "xml"
+    },
+    {
+      "language": "xsl",
+      "scopeName": "text.xml.xsl",
+      "path": "xml/syntaxes/xsl.tmLanguage.json",
+      "extension": "xml"
+    },
+    {
+      "language": "dockercompose",
+      "scopeName": "source.yaml",
+      "path": "yaml/syntaxes/yaml.tmLanguage.json",
+      "extension": "yaml"
+    },
+    {
+      "scopeName": "source.yaml.1.3",
+      "path": "yaml/syntaxes/yaml-1.3.tmLanguage.json",
+      "extension": "yaml"
+    },
+    {
+      "scopeName": "source.yaml.1.2",
+      "path": "yaml/syntaxes/yaml-1.2.tmLanguage.json",
+      "extension": "yaml"
+    },
+    {
+      "scopeName": "source.yaml.1.1",
+      "path": "yaml/syntaxes/yaml-1.1.tmLanguage.json",
+      "extension": "yaml"
+    },
+    {
+      "scopeName": "source.yaml.1.0",
+      "path": "yaml/syntaxes/yaml-1.0.tmLanguage.json",
+      "extension": "yaml"
+    },
+    {
+      "scopeName": "source.yaml.embedded",
+      "path": "yaml/syntaxes/yaml-embedded.tmLanguage.json",
+      "extension": "yaml"
+    },
+    {
+      "language": "yaml",
+      "scopeName": "source.yaml",
+      "path": "yaml/syntaxes/yaml.tmLanguage.json",
+      "unbalancedBracketScopes": [
+        "invalid.illegal",
+        "meta.scalar.yaml",
+        "storage.type.tag.shorthand.yaml",
+        "keyword.control.flow"
+      ],
+      "extension": "yaml"
+    }
+  ],
+  "files": {
+    "bat/language-configuration.json": "4192576dc7bd834bda3bffdcba7da8f0390203fe640d9b37522c1a10d222205e",
+    "bat/syntaxes/batchfile.tmLanguage.json": "33660a9b5e6a9188d64dcfdf122fd6422dfb40ec3141f628aee9adce17e65961",
+    "clojure/language-configuration.json": "431f0f2c638b7c81e151900873b2714618172cfcb804d87049452e2e69f0f16b",
+    "clojure/syntaxes/clojure.tmLanguage.json": "0ba6a4b3e022af127547006692ccc3bc97ee3f291550233eec229dc614d94595",
+    "coffeescript/language-configuration.json": "9018a39dabb484f6bad29a76c01f2658da985277e992fcad3d5ae11e50f45fc2",
+    "coffeescript/syntaxes/coffeescript.tmLanguage.json": "097c4da7143a2e710a92128ac275df9855c53b529c7902d9ebae69eba9abfeef",
+    "cpp/language-configuration.json": "932f33e3f6cd95f28bc4d8ecf633977529a1b19060e11763caf51eec40fe82ae",
+    "cpp/syntaxes/c.tmLanguage.json": "9d0a305bc6595526ffc0680eccbf23a12512ded99a632d9f1deab3ce81b62957",
+    "cpp/syntaxes/cpp.embedded.macro.tmLanguage.json": "54d0a4de51e0ae23c85cb4545f042f16599b31da1e45956dcaebe45277409486",
+    "cpp/syntaxes/cpp.tmLanguage.json": "f4b615b0e8be281a3354ae9934bbf9b178328e7e7b37d254cb2122b847cb473c",
+    "cpp/syntaxes/platform.tmLanguage.json": "9e73e3ecf009c6243615c83dbfbd041da1d5a8c049739d1c9ae11f95f2c56c3b",
+    "cpp/syntaxes/cuda-cpp.tmLanguage.json": "4dae61eeef3cebd9d1cc44fdc6123e786156be1cbfbd5b19230c9054e85902f0",
+    "csharp/language-configuration.json": "ee6c48fcecc08c89189bde625039aeb75fb7f9d3f03ecfd4af89309c15ba1124",
+    "csharp/syntaxes/csharp.tmLanguage.json": "5fb8e321eb9a961d6fe66178bf9b3d91f79eccf4aef81533bec6722f53c54910",
+    "css/language-configuration.json": "686f45db5da8135ebf5872d3f1f2ef6112693f4cbc123fa94a0d8cf3ad5f0d20",
+    "css/syntaxes/css.tmLanguage.json": "55a3e184f702da6a5a64dc4d7ce82ab298a1bae8d35e2924483941eb223d54b1",
+    "dart/language-configuration.json": "7ccd2e5e4ff7a29b0d2897067cd5c66d0a404892886c162bd5af81234aed3a2e",
+    "dart/syntaxes/dart.tmLanguage.json": "7d60cd01da1c706fcf68918f2c74a85bf587bf1931ff98e407bce9058c6d0546",
+    "diff/language-configuration.json": "c6f567c346902039a391e120b6c52390a90d88fc235a63abb685cd841093b2c7",
+    "diff/syntaxes/diff.tmLanguage.json": "49bdfd8b4ee8f32da38e110e1b49b50d74fb644235bee7847ef60996c7337929",
+    "docker/language-configuration.json": "46d552df9fd0b3114510a5c1b6f1797eb1bdc80ef5697be96944bc0d97444157",
+    "docker/syntaxes/docker.tmLanguage.json": "4702cc4b636c67fb31627a19f77d7e8b33f8655aced4aef8764eba626257421d",
+    "dotenv/language-configuration.json": "dac4ca99f02bf1ad95a2c54225dad6e1c5d089e589184b22134b2fb1c60d6135",
+    "dotenv/syntaxes/dotenv.tmLanguage.json": "c708436528e3613018be82a3d979fde53537c6f8bdf3c9153b3caaa750123279",
+    "fsharp/language-configuration.json": "44c78e042f5fe9190c79124b577b733957f48809133899d38b7edc1173712570",
+    "fsharp/syntaxes/fsharp.tmLanguage.json": "620b4497f2805d31dc68b8e8d40efa1bcd3f4082c8464117e27c0cb77059ec12",
+    "git-base/languages/git-commit.language-configuration.json": "10c17a7c62d360a0f97bce821e263e809ed4b755ccfbca1c955b9a9c0d0b1e1c",
+    "git-base/languages/git-rebase.language-configuration.json": "10c17a7c62d360a0f97bce821e263e809ed4b755ccfbca1c955b9a9c0d0b1e1c",
+    "git-base/languages/ignore.language-configuration.json": "915b3d7157273ffbd870f6259a7777361cdcd12aa9469918f8aae83f14505142",
+    "git-base/syntaxes/git-commit.tmLanguage.json": "ab22b2dab5076daf6a8f990f02bdf6a9b9db99bb647c0d8bbcf15e3eb31f1005",
+    "git-base/syntaxes/git-rebase.tmLanguage.json": "3c45cc21be0af9a599fb25b35207db9e2a438a84eaa17e54812875235a2266f0",
+    "git-base/syntaxes/ignore.tmLanguage.json": "1a3ed223e92899c46954118389f941dd2567bf8f8cfdb99e591e4ed74079f3aa",
+    "go/language-configuration.json": "ca804e575bd47ec0981e7e30c0d027d3ecfa3e1a4b3cad567d21768cd0aed5a7",
+    "go/syntaxes/go.tmLanguage.json": "bd69348f63e984ea1d8e1f8641270356b08e7d027842e2fda0f3794ee0cc84cc",
+    "groovy/language-configuration.json": "8eaa65956db87797b3ca70660f0f0db683db5a3a1e7f84b44d9941bc21861848",
+    "groovy/syntaxes/groovy.tmLanguage.json": "7e61dc6646a8e931d838d0fc62fc3408749f21aeeb989431b87d49c51b559b5f",
+    "handlebars/language-configuration.json": "b4c514c6fc5152b8f2b093c996927503859335beacf8daad377722bf49bfe1bd",
+    "handlebars/syntaxes/Handlebars.tmLanguage.json": "e8062a3efb745e5832443aafaf90bb67f81be44982b1c485bba9e20e8bc98ab9",
+    "hlsl/language-configuration.json": "28799d8ca46a660481b60636e15d106bf980932bb0456238fe5a9fe9b705c564",
+    "hlsl/syntaxes/hlsl.tmLanguage.json": "8b122d67bdae6bbd1c581dbe123e9e83f3413062c8fc744712d0429ce6c30a2c",
+    "html/language-configuration.json": "336c958578a278677275e86b453e57a65af20b384ffe4fbd05509cf4f49af9b5",
+    "html/syntaxes/html.tmLanguage.json": "80dedf4fb27e88889ac8fb72763954a6d2660502c686f4415208d8c8d00352cd",
+    "html/syntaxes/html-derivative.tmLanguage.json": "0d6495edf9edfb25ae89ef43d64c4b6ee2bbb2468179001c7c9574c789a1ed77",
+    "ini/ini.language-configuration.json": "97e22c7d0bcceae80ad970d014dd0412d9fdc44d451ad6918fe5058b17db7973",
+    "ini/properties.language-configuration.json": "004b952449d92603da2bc342de8dd47e821d4c0b41dc83421f5b7de92df009a7",
+    "ini/syntaxes/ini.tmLanguage.json": "a46613bd993739695cb62be04d23c5d779754bce9fda8a6ead61ecd4616f95fd",
+    "java/language-configuration.json": "36e8cad32d299787f0d4cd28d902fc0e7496c835c31f3141e6d143029d618892",
+    "java/syntaxes/java.tmLanguage.json": "d9aa80381e174f56cc78760f1d8ec94473b5e3509c98715a6fc8fc3b47cbabad",
+    "javascript/javascript-language-configuration.json": "5d64c3902b9bdb6c88ea19d538192e9a6bbbcec2358e0c652774c9ffbb123c23",
+    "javascript/tags-language-configuration.json": "fe91d6ab8f5887867c5696241a3155ecb50e4ae6606c30e6fee9a5b92202c226",
+    "javascript/syntaxes/JavaScriptReact.tmLanguage.json": "dd29ed97c74d9be896c76c1e8ba51534ca29b253ab50b2abb575f321cb2ac635",
+    "javascript/syntaxes/JavaScript.tmLanguage.json": "db6f17f15bc4f5e860a3b8fa6055a69720a53df845c8d5121cdc4f128c16291f",
+    "javascript/syntaxes/Regular Expressions (JavaScript).tmLanguage": "00108c41e49aa8312f0e94e1da961580d79c92b64eab0d608f9071d1081718ef",
+    "json/language-configuration.json": "0963af900927e3398cc4e40a853b4091d23361ef2d3f89f8f663c8219a2fc8ca",
+    "json/syntaxes/JSON.tmLanguage.json": "d7238f1cc9033993b9816b0945cab4bb8ea108de0399663c551f28f913e94c70",
+    "json/syntaxes/JSONC.tmLanguage.json": "9f927bb3aa53e66efc3cace9d2fa1185822b2adfa3f4a9299e7c078f136e1ee2",
+    "json/syntaxes/JSONL.tmLanguage.json": "43993c393f6141af3cbc8c1e8b2fdcf2f7f88fc7e63415ac5f36ab6bb05ba103",
+    "json/syntaxes/snippets.tmLanguage.json": "0fc1af278857af70f8f97ac959a8245b0834c2b0ad898d2c0324103f7f519685",
+    "julia/language-configuration.json": "e36fb03abfc9f83a9cda1c2ec41c015be5da67e08687c8cc71f41e1f6dc3913a",
+    "julia/syntaxes/julia.tmLanguage.json": "3bee1fdae1c51dc419e55bb1a60f82c2df9cbea0d8d96000b4f9cf5e63b8cda2",
+    "latex/latex-language-configuration.json": "843492638337b0af1612843e5d9a027e18d397ce501631db8f77831c1441e518",
+    "latex/latex-cpp-embedded-language-configuration.json": "d53a579b419ce37b584d0ad5212378f0194c40620f19d67dc81b194b1eeac798",
+    "latex/markdown-latex-combined-language-configuration.json": "19a1249a25764d7b0875f395c8d7d3346f5f40b29ae94c9e6ead0f9bedbbed37",
+    "latex/syntaxes/TeX.tmLanguage.json": "99b5d4b9caee4125fb462ede49ed68733eee2cbb21c8fcb768afd9d07d5c6452",
+    "latex/syntaxes/LaTeX.tmLanguage.json": "5f754aeffac9756fc0e99ffe01a5aa4c9f8a87f743069a68b85ff78a7b29fdba",
+    "latex/syntaxes/Bibtex.tmLanguage.json": "842fc61e06259016339e2117301600592972df48a8e105424f1d172f19cf3f02",
+    "latex/syntaxes/markdown-latex-combined.tmLanguage.json": "3d096cd9160c9744a9596c11a4eb77b3d15f7b5fb948ea0aa9c1e910e35f3d1c",
+    "latex/syntaxes/cpp-grammar-bailout.tmLanguage.json": "bfbc71bc04bee1c3b979919e2cc036abbddac6e9e7431475f425855d4ea80a7c",
+    "less/language-configuration.json": "16155c43d25fdd0adc795a9acf2d8dd0f1614fa47324e3c7c76bfd96a7077308",
+    "less/syntaxes/less.tmLanguage.json": "7fe291c887e1bd51cef76efec09b03acdf62e2f28dae1260f358240372c16de9",
+    "log/syntaxes/log.tmLanguage.json": "5907c06f8e04920d88cb787a9fff5a82905b01fa2db69fbd5b62caec5c28c889",
+    "lua/language-configuration.json": "886fa100d936863c9efbfa1f04385346e0ac07fe0a3b4c80e0e21a262211f014",
+    "lua/syntaxes/lua.tmLanguage.json": "df7f02454e0a284bf803453fb1d003fa48b219475d1d801346d6745da56b0641",
+    "make/language-configuration.json": "8ac660169f1d44efc7448ac312eeca15aea2baa586ea6aea708ff8313b35a4cf",
+    "make/syntaxes/make.tmLanguage.json": "09c59caddf7731489e43c03f3aaa117785618753dd37f53c023590c531f12379",
+    "markdown-basics/language-configuration.json": "e67e6b6f5820466a647f33c41467b4c472707feb74009be96d19cb198360f3c8",
+    "markdown-basics/syntaxes/markdown.tmLanguage.json": "ff4c245072aa0628b298481de17a1c8026b1587410bbb8ab74f3c29cc0f19b9e",
+    "markdown-math/syntaxes/md-math.tmLanguage.json": "5ee8e0c43738602fc6ebf1e3cec1e542ba163fdfe538ef7d63afaad691dd2ec9",
+    "markdown-math/syntaxes/md-math-block.tmLanguage.json": "d920f686c8a0b34cd10b2c061035a350f17f6847afa565a90bfdbd320fd2ecd3",
+    "markdown-math/syntaxes/md-math-inline.tmLanguage.json": "da093c2166366976ed0433fada5e0763900243e2f4d864cdc56790f81b6aaa1e",
+    "markdown-math/syntaxes/md-math-fence.tmLanguage.json": "af645bc670fa53d80ba7dbae5577a27dc77a6bbb119841ad50d52407e1f2fb86",
+    "objective-c/language-configuration.json": "8eaa65956db87797b3ca70660f0f0db683db5a3a1e7f84b44d9941bc21861848",
+    "objective-c/syntaxes/objective-c.tmLanguage.json": "6b65c883fb844ec6a5f9b9b6d82778189b613002d8d52d86ccd7e005c8e2bb6f",
+    "objective-c/syntaxes/objective-c++.tmLanguage.json": "c0d37e0275a1d9ef3b16c46ebbe1387f60f98ef8db868307660b7696c1680941",
+    "perl/perl.language-configuration.json": "97c537d85a20276e60d21ff2fa23ca5966105b9fb8ed9dcc2fe5935e718d7611",
+    "perl/perl6.language-configuration.json": "0bbef22404726cc0c85e81589a98dc9dfe6aae8e29e0f85263c94920546a4947",
+    "perl/syntaxes/perl.tmLanguage.json": "a58440e3d71c3af267ca0fae803d4c9c09e32398848e445486e1fe89f2c65d5c",
+    "perl/syntaxes/perl6.tmLanguage.json": "29e4e23b69f780cfd2213424c56d5e09bea9f16f7b1fa348a68b6f9286684d38",
+    "php/language-configuration.json": "1af320109beafeb17278cc833f607c6972227262686e54ae3f17b1d07660b837",
+    "php/syntaxes/php.tmLanguage.json": "3cb4bd58ec0362d0ae5611740d69de75e6755f85b27dcdcf1c02f8637c23f24c",
+    "php/syntaxes/html.tmLanguage.json": "4eec00e50017cd82b3e2473ed9f774a9be6b1bb2de11371a0bf2785c3ae8b4f1",
+    "powershell/language-configuration.json": "4e649e764e1c02cf20ae73ca6750e48ca5ed505f5b1c948c12b67395e740e310",
+    "powershell/syntaxes/powershell.tmLanguage.json": "86a0d7bdc6b8c66528a34d27d977f8c6d4a9ff7f48a351430cee8356c9601244",
+    "prompt-basics/language-configuration.json": "e67e6b6f5820466a647f33c41467b4c472707feb74009be96d19cb198360f3c8",
+    "prompt-basics/syntaxes/prompt.tmLanguage.json": "be756e8792823908a7d5c55f2d1802bf4be0140fc8956749518ddfb2983f98cd",
+    "pug/language-configuration.json": "e20fa1d8b42599add05f16f96c61244dcd1c855105121aea6b1be43b818c9765",
+    "pug/syntaxes/pug.tmLanguage.json": "4f8be868584155102e3fcda3a2e643865db08f37e5534bd70db6e5dee257af99",
+    "python/language-configuration.json": "141f93a99e92b9d399cbe4e18f36757fc6bcb94df765607b57b149c1749fda28",
+    "python/syntaxes/MagicPython.tmLanguage.json": "ca981430eb3df004f4955bb7cba51ad06c4d8408d168c81eec7059d7d9aec5c8",
+    "python/syntaxes/MagicRegExp.tmLanguage.json": "d44f8811521bd35ea6bb9f7049b9e8a2cb6a04c514dcb9ec369633ab2cb139d1",
+    "r/language-configuration.json": "5d67a6dfcdd309ac74331eccff2e9fc68d240204cce145bd91de0de1a4e364b5",
+    "r/syntaxes/r.tmLanguage.json": "aeb268a3246e041b2ff92784140df75a24ccec19d8eacbe9f4d7dca05455ce84",
+    "razor/language-configuration.json": "3c1456e9ff859c09bc411095214372be2d7d4dcf9695f7e9a4e48574aee90e34",
+    "razor/syntaxes/cshtml.tmLanguage.json": "051dd8e80b3abd2d02002594422ca94cbc605d8d4e73333bd70954119c708f79",
+    "restructuredtext/language-configuration.json": "dcf9dd4dd66496364c684f572f59267d2179bbc3e5bb4562b065b739bfea66b8",
+    "restructuredtext/syntaxes/rst.tmLanguage.json": "9ec7e7ec40cb50d7a543c16bd948c44898cae0aabbf19eadb39504201faacc69",
+    "ruby/language-configuration.json": "30f3c8dc44a933af7c1d196b31e802a09d99f5e9a066686a3d37abaf8f42294d",
+    "ruby/syntaxes/ruby.tmLanguage.json": "050632ddb85d98e2fa9db029951334575e26f6fcca2083675398f6a241605f98",
+    "rust/language-configuration.json": "543f4d958163e2ec7ca52a1d201bbad3e92fcf35d605505f17905436664a011e",
+    "rust/syntaxes/rust.tmLanguage.json": "176375d076f8f6b81091cd8aaba1d3fb1f786a7a980863ee454dc475f75347b0",
+    "scss/language-configuration.json": "331e9831399a151d4b56a742da77f883d61c0cbf1c9a9a6dc4d670346f294feb",
+    "scss/syntaxes/scss.tmLanguage.json": "8f2824a80a7c6fd558fc538ec52d0a7a42a4d7ecb7ddf20d79f0d1f00fa6602b",
+    "scss/syntaxes/sassdoc.tmLanguage.json": "e733d9c2ca02f250ffa5501732f3a1117d2f59d88ae8efaa7c471587fb7237b3",
+    "search-result/syntaxes/searchResult.tmLanguage.json": "4c56269d2fe44e18d41a43912f5d1c0bd5577ca1f889f917fa7d72e06508450c",
+    "shaderlab/language-configuration.json": "6995e05b8f2b03bf6e064c13f34b0499d7fe6d8f1689f751c6d51c57e052c5bb",
+    "shaderlab/syntaxes/shaderlab.tmLanguage.json": "56faa4d5de6eda070036118e52bcbee38a3777a175406501fab1d8ea7339ec8e",
+    "shellscript/language-configuration.json": "9f63a3a15dc868a047a77618e0974e03ffb8126afb783236edbf10e45d4d8ba0",
+    "shellscript/syntaxes/shell-unix-bash.tmLanguage.json": "838a597b9bbc29bcfc89ca0190118550ae57517ec3e4b4baa1f8500edcf601d1",
+    "sql/language-configuration.json": "00caec01e03983601349a3675172a52762a15d67d859a6c93cf4621023a97126",
+    "sql/syntaxes/sql.tmLanguage.json": "284a00c971983e532aa0abd40cc0fa2e4c62f783014f022747a7800e8244f963",
+    "swift/language-configuration.json": "9bda4ba38c9d4b0ee3ef0acbc8f9fa85639d37a3b9bd1226868dfa5558146594",
+    "swift/syntaxes/swift.tmLanguage.json": "acd12f33c06092e1ccff5d44bee2b59f288d941bd94747e7178305d3a140e91b",
+    "typescript-basics/language-configuration.json": "6ef03aca8ca0e3173482eefeea958b88cbd7df09077fb5c8ec0689d1c6970794",
+    "typescript-basics/syntaxes/TypeScript.tmLanguage.json": "4e92e0d7de560217d6c8d3236d85e6e17a5d77825b15729a230c761743122661",
+    "typescript-basics/syntaxes/TypeScriptReact.tmLanguage.json": "532fb887df3117e9f4eaf5d3ea1e850114fb6899fe3d3ddabedb153bec08b32a",
+    "typescript-basics/syntaxes/jsdoc.ts.injection.tmLanguage.json": "526076af53f330358ae3f5293a7779ac0dbd19d5ef27b71effd94faeef4f1249",
+    "typescript-basics/syntaxes/jsdoc.js.injection.tmLanguage.json": "c11fde5c9bb2d9b6bd6faaad51f398b127438a93b3047641a270552a760e76b6",
+    "vb/language-configuration.json": "7c7ef5561bdb06bb66a5ede6cc2fc81ec40507115109c5511d218b611e8344cb",
+    "vb/syntaxes/asp-vb-net.tmLanguage.json": "d507207ef0bbdca536e9f9b2d3e4185bbcd4cd8819c96e1f941141925a0ad7dc",
+    "xml/xml.language-configuration.json": "4eff263233626bc3e82388f891bfebe86704e2462afdd063daeba23abcc1d904",
+    "xml/xsl.language-configuration.json": "1b26132965348feea3dfc61a8d2d6b4774762967ee92d02208642f428c84fef0",
+    "xml/syntaxes/xml.tmLanguage.json": "bb51c7b202f20254772c88f86889e0dbcdc734e045b950fe25c0a23b591203d7",
+    "xml/syntaxes/xsl.tmLanguage.json": "3b766c5273bd8ef7acb85c2cfd227692c0f75b35d262584d7559c9a543219b12",
+    "yaml/language-configuration.json": "306c8f6951dddc6214ff80766123a0315fc63773a0bd2909423968fa712b4a26",
+    "yaml/syntaxes/yaml.tmLanguage.json": "17f25b037d082408b3ac7af5bb53e94125cc1a47857a75da451d6ea4ac0602df",
+    "yaml/syntaxes/yaml-1.3.tmLanguage.json": "4d2eb8e4139b82a610e4f02a0f663ebbb183d4d5e97b3f098a5a844f4efcf6b0",
+    "yaml/syntaxes/yaml-1.2.tmLanguage.json": "1e62af3f7ccccce7ed45b4ee4f3d8461b7e9c3bee42d40b0057934ba6dd62f80",
+    "yaml/syntaxes/yaml-1.1.tmLanguage.json": "577102ecafb5a6fe88b766ceed020c2cc32aa16f82556ae36385f23f7b834963",
+    "yaml/syntaxes/yaml-1.0.tmLanguage.json": "6e521c226b702f17fca01ee380479e77350ac754fc4bc127d997ab52c140bd1e",
+    "yaml/syntaxes/yaml-embedded.tmLanguage.json": "b63b60dfef3237d9c51c7dfd2a488735ecc8e22fdb1a0e8fa8b34d2f77bf873e"
+  }
+}

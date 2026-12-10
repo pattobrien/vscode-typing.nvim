@@ -1,0 +1,3584 @@
+[
+  {
+    "id": "ts-autoclose-paren",
+    "lang": "typescript",
+    "note": "auto-close ( at end of line",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "("
+    ],
+    "after": {
+      "lines": [
+        "const a = ()"
+      ],
+      "cursor": [
+        0,
+        11
+      ]
+    }
+  },
+  {
+    "id": "ts-autoclose-bracket",
+    "lang": "typescript",
+    "note": "auto-close [ at end of line",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "["
+    ],
+    "after": {
+      "lines": [
+        "const a = []"
+      ],
+      "cursor": [
+        0,
+        11
+      ]
+    }
+  },
+  {
+    "id": "ts-autoclose-brace",
+    "lang": "typescript",
+    "note": "auto-close { at end of line",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "{"
+    ],
+    "after": {
+      "lines": [
+        "const a = {}"
+      ],
+      "cursor": [
+        0,
+        11
+      ]
+    }
+  },
+  {
+    "id": "ts-autoclose-squote",
+    "lang": "typescript",
+    "note": "auto-close ' at end of line",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "const a = ''"
+      ],
+      "cursor": [
+        0,
+        11
+      ]
+    }
+  },
+  {
+    "id": "ts-autoclose-dquote",
+    "lang": "typescript",
+    "note": "auto-close \" at end of line",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "const a = \"\""
+      ],
+      "cursor": [
+        0,
+        11
+      ]
+    }
+  },
+  {
+    "id": "ts-autoclose-backtick",
+    "lang": "typescript",
+    "note": "auto-close ` at end of line",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "`"
+    ],
+    "after": {
+      "lines": [
+        "const a = ``"
+      ],
+      "cursor": [
+        0,
+        11
+      ]
+    }
+  },
+  {
+    "id": "ts-autoclose-template-dollar-brace",
+    "lang": "typescript",
+    "note": "${ inside a template string closes with }",
+    "before": {
+      "lines": [
+        "const a = `x`"
+      ],
+      "cursor": [
+        0,
+        12
+      ]
+    },
+    "keys": [
+      "$",
+      "{"
+    ],
+    "after": {
+      "lines": [
+        "const a = `x${}`"
+      ],
+      "cursor": [
+        0,
+        14
+      ]
+    }
+  },
+  {
+    "id": "ts-autoclose-jsdoc",
+    "lang": "typescript",
+    "note": "/** auto-closes with */",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "/",
+      "*",
+      "*"
+    ],
+    "after": {
+      "lines": [
+        "/** */"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ts-autoclose-before-semicolon",
+    "lang": "typescript",
+    "note": "closes when next char is ; (in autoCloseBefore)",
+    "before": {
+      "lines": [
+        "foo;"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    },
+    "keys": [
+      "("
+    ],
+    "after": {
+      "lines": [
+        "foo();"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    }
+  },
+  {
+    "id": "ts-autoclose-before-close-paren",
+    "lang": "typescript",
+    "note": "closes when next char is )",
+    "before": {
+      "lines": [
+        "foo()"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "["
+    ],
+    "after": {
+      "lines": [
+        "foo([])"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    }
+  },
+  {
+    "id": "ts-autoclose-before-space",
+    "lang": "typescript",
+    "note": "closes when next char is space",
+    "before": {
+      "lines": [
+        "a b"
+      ],
+      "cursor": [
+        0,
+        1
+      ]
+    },
+    "keys": [
+      "("
+    ],
+    "after": {
+      "lines": [
+        "a() b"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-no-autoclose-before-word",
+    "lang": "typescript",
+    "note": "no close when next char is a word char",
+    "before": {
+      "lines": [
+        "foo"
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "("
+    ],
+    "after": {
+      "lines": [
+        "(foo"
+      ],
+      "cursor": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "ts-no-autoclose-brace-before-word",
+    "lang": "typescript",
+    "note": "no close { before word char",
+    "before": {
+      "lines": [
+        "bar"
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "{"
+    ],
+    "after": {
+      "lines": [
+        "{bar"
+      ],
+      "cursor": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "ts-no-autoclose-dquote-before-word",
+    "lang": "typescript",
+    "note": "no close \" before word char",
+    "before": {
+      "lines": [
+        "bar"
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "\"bar"
+      ],
+      "cursor": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "ts-no-autoclose-squote-after-word",
+    "lang": "typescript",
+    "note": "quote typed right after a word char does not close",
+    "before": {
+      "lines": [
+        "const a = abc"
+      ],
+      "cursor": [
+        0,
+        13
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "const a = abc'"
+      ],
+      "cursor": [
+        0,
+        14
+      ]
+    }
+  },
+  {
+    "id": "ts-no-autoclose-dquote-after-word",
+    "lang": "typescript",
+    "note": "dquote typed after word char does not close",
+    "before": {
+      "lines": [
+        "const a = abc"
+      ],
+      "cursor": [
+        0,
+        13
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "const a = abc\""
+      ],
+      "cursor": [
+        0,
+        14
+      ]
+    }
+  },
+  {
+    "id": "ts-no-autoclose-backtick-after-word",
+    "lang": "typescript",
+    "note": "backtick typed after word char (tagged template)",
+    "before": {
+      "lines": [
+        "const a = html"
+      ],
+      "cursor": [
+        0,
+        14
+      ]
+    },
+    "keys": [
+      "`"
+    ],
+    "after": {
+      "lines": [
+        "const a = html``"
+      ],
+      "cursor": [
+        0,
+        15
+      ]
+    }
+  },
+  {
+    "id": "ts-squote-after-space-closes",
+    "lang": "typescript",
+    "note": "quote after a space does close",
+    "before": {
+      "lines": [
+        "const a = abc "
+      ],
+      "cursor": [
+        0,
+        14
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "const a = abc ''"
+      ],
+      "cursor": [
+        0,
+        15
+      ]
+    }
+  },
+  {
+    "id": "ts-no-autoclose-squote-in-string",
+    "lang": "typescript",
+    "note": "' inside an unterminated \" string does not close (notIn string)",
+    "before": {
+      "lines": [
+        "const a = \"abc "
+      ],
+      "cursor": [
+        0,
+        15
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "const a = \"abc '"
+      ],
+      "cursor": [
+        0,
+        16
+      ]
+    }
+  },
+  {
+    "id": "ts-no-autoclose-dquote-in-string",
+    "lang": "typescript",
+    "note": "\" inside an unterminated ' string does not close",
+    "before": {
+      "lines": [
+        "const a = 'abc "
+      ],
+      "cursor": [
+        0,
+        15
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "const a = 'abc \""
+      ],
+      "cursor": [
+        0,
+        16
+      ]
+    }
+  },
+  {
+    "id": "ts-no-autoclose-backtick-in-string",
+    "lang": "typescript",
+    "note": "` inside a string does not close",
+    "before": {
+      "lines": [
+        "const a = \"abc "
+      ],
+      "cursor": [
+        0,
+        15
+      ]
+    },
+    "keys": [
+      "`"
+    ],
+    "after": {
+      "lines": [
+        "const a = \"abc `"
+      ],
+      "cursor": [
+        0,
+        16
+      ]
+    }
+  },
+  {
+    "id": "ts-paren-in-string-closes",
+    "lang": "typescript",
+    "note": "( has no notIn so closes inside a string",
+    "before": {
+      "lines": [
+        "const a = \"abc "
+      ],
+      "cursor": [
+        0,
+        15
+      ]
+    },
+    "keys": [
+      "("
+    ],
+    "after": {
+      "lines": [
+        "const a = \"abc ()"
+      ],
+      "cursor": [
+        0,
+        16
+      ]
+    }
+  },
+  {
+    "id": "ts-no-autoclose-squote-in-line-comment",
+    "lang": "typescript",
+    "note": "' in // comment does not close",
+    "before": {
+      "lines": [
+        "// it "
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "// it '"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    }
+  },
+  {
+    "id": "ts-dquote-in-line-comment-closes",
+    "lang": "typescript",
+    "note": "\" notIn is only string, so it closes in a comment",
+    "before": {
+      "lines": [
+        "// say "
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "// say \"\""
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    }
+  },
+  {
+    "id": "ts-no-autoclose-backtick-in-line-comment",
+    "lang": "typescript",
+    "note": "` in // comment does not close",
+    "before": {
+      "lines": [
+        "// run "
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "`"
+    ],
+    "after": {
+      "lines": [
+        "// run `"
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    }
+  },
+  {
+    "id": "ts-paren-in-line-comment-closes",
+    "lang": "typescript",
+    "note": "( closes inside a comment",
+    "before": {
+      "lines": [
+        "// see "
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "("
+    ],
+    "after": {
+      "lines": [
+        "// see ()"
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    }
+  },
+  {
+    "id": "ts-no-autoclose-squote-in-block-comment",
+    "lang": "typescript",
+    "note": "' in /* */ does not close",
+    "before": {
+      "lines": [
+        "/* it  */"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "/* it ' */"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    }
+  },
+  {
+    "id": "ts-no-autoclose-squote-in-jsdoc",
+    "lang": "typescript",
+    "note": "' in a JSDoc line does not close",
+    "before": {
+      "lines": [
+        "/**",
+        " * it ",
+        " */"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "/**",
+        " * it '",
+        " */"
+      ],
+      "cursor": [
+        1,
+        7
+      ]
+    }
+  },
+  {
+    "id": "ts-squote-after-line-comment-ends",
+    "lang": "typescript",
+    "note": "' on the line after a comment closes",
+    "before": {
+      "lines": [
+        "// note",
+        "const a = "
+      ],
+      "cursor": [
+        1,
+        10
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "// note",
+        "const a = ''"
+      ],
+      "cursor": [
+        1,
+        11
+      ]
+    }
+  },
+  {
+    "id": "ts-overtype-paren",
+    "lang": "typescript",
+    "note": "typing ) over an auto-inserted ) overtypes it",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "(",
+      ")"
+    ],
+    "after": {
+      "lines": [
+        "const a = ()"
+      ],
+      "cursor": [
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "ts-overtype-bracket",
+    "lang": "typescript",
+    "note": "overtype ]",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "[",
+      "]"
+    ],
+    "after": {
+      "lines": [
+        "const a = []"
+      ],
+      "cursor": [
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "ts-overtype-brace",
+    "lang": "typescript",
+    "note": "overtype }",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "{",
+      "}"
+    ],
+    "after": {
+      "lines": [
+        "const a = {}"
+      ],
+      "cursor": [
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "ts-overtype-squote",
+    "lang": "typescript",
+    "note": "overtype '",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "'",
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "const a = ''"
+      ],
+      "cursor": [
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "ts-overtype-dquote",
+    "lang": "typescript",
+    "note": "overtype \"",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "\"",
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "const a = \"\""
+      ],
+      "cursor": [
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "ts-overtype-backtick",
+    "lang": "typescript",
+    "note": "overtype `",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "`",
+      "`"
+    ],
+    "after": {
+      "lines": [
+        "const a = ``"
+      ],
+      "cursor": [
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "ts-overtype-after-content",
+    "lang": "typescript",
+    "note": "overtype ) after typing inside the pair",
+    "before": {
+      "lines": [
+        "foo"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    },
+    "keys": [
+      "(",
+      "x",
+      ")"
+    ],
+    "after": {
+      "lines": [
+        "foo(x)"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    }
+  },
+  {
+    "id": "ts-overtype-quote-after-content",
+    "lang": "typescript",
+    "note": "overtype \" after typing a word inside",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "\"",
+      "h",
+      "i",
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "const a = \"hi\""
+      ],
+      "cursor": [
+        0,
+        14
+      ]
+    }
+  },
+  {
+    "id": "ts-overtype-nested",
+    "lang": "typescript",
+    "note": "nested pairs then overtype both",
+    "before": {
+      "lines": [
+        "f"
+      ],
+      "cursor": [
+        0,
+        1
+      ]
+    },
+    "keys": [
+      "(",
+      "[",
+      "]",
+      ")"
+    ],
+    "after": {
+      "lines": [
+        "f([])"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    }
+  },
+  {
+    "id": "ts-no-overtype-user-paren",
+    "lang": "typescript",
+    "note": ") typed before a pre-existing ) inserts a new one (autoClosingOvertype auto)",
+    "before": {
+      "lines": [
+        "foo()"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      ")"
+    ],
+    "after": {
+      "lines": [
+        "foo())"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    }
+  },
+  {
+    "id": "ts-no-overtype-user-bracket",
+    "lang": "typescript",
+    "note": "] typed before a pre-existing ] inserts",
+    "before": {
+      "lines": [
+        "a[]"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    },
+    "keys": [
+      "]"
+    ],
+    "after": {
+      "lines": [
+        "a[]]"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ts-no-overtype-user-dquote",
+    "lang": "typescript",
+    "note": "\" before a pre-existing closing quote",
+    "before": {
+      "lines": [
+        "const a = \"\""
+      ],
+      "cursor": [
+        0,
+        11
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "const a = \"\"\""
+      ],
+      "cursor": [
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "ts-no-overtype-after-cursor-left-pair",
+    "lang": "typescript",
+    "note": "pair whose closer was typed by the user on an earlier line",
+    "before": {
+      "lines": [
+        "const a = (",
+        ")"
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    },
+    "keys": [
+      ")"
+    ],
+    "after": {
+      "lines": [
+        "const a = (",
+        "))"
+      ],
+      "cursor": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "ts-bs-deletes-paren-pair",
+    "lang": "typescript",
+    "note": "Backspace between auto-inserted () deletes both",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "(",
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    }
+  },
+  {
+    "id": "ts-bs-deletes-bracket-pair",
+    "lang": "typescript",
+    "note": "Backspace deletes [] pair",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "[",
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    }
+  },
+  {
+    "id": "ts-bs-deletes-brace-pair",
+    "lang": "typescript",
+    "note": "Backspace deletes {} pair",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "{",
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    }
+  },
+  {
+    "id": "ts-bs-deletes-squote-pair",
+    "lang": "typescript",
+    "note": "Backspace deletes '' pair",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "'",
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    }
+  },
+  {
+    "id": "ts-bs-deletes-dquote-pair",
+    "lang": "typescript",
+    "note": "Backspace deletes \"\" pair",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "\"",
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    }
+  },
+  {
+    "id": "ts-bs-user-pair-only-left",
+    "lang": "typescript",
+    "note": "Backspace between a user-typed () deletes only ( (autoClosingDelete auto)",
+    "before": {
+      "lines": [
+        "foo()"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "foo)"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ts-bs-after-content-in-pair",
+    "lang": "typescript",
+    "note": "Backspace of content inside a pair, then again deletes the pair",
+    "before": {
+      "lines": [
+        "f"
+      ],
+      "cursor": [
+        0,
+        1
+      ]
+    },
+    "keys": [
+      "(",
+      "x",
+      "<BS>",
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "f"
+      ],
+      "cursor": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "ts-bs-indentation-tabstop",
+    "lang": "typescript",
+    "note": "Backspace in whitespace-only indentation goes to previous tab stop",
+    "before": {
+      "lines": [
+        "    "
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "  "
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-bs-indentation-before-code",
+    "lang": "typescript",
+    "note": "Backspace inside leading indentation before code",
+    "before": {
+      "lines": [
+        "    foo"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "  foo"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-bs-join-lines",
+    "lang": "typescript",
+    "note": "Backspace at column 0 joins with the previous line",
+    "before": {
+      "lines": [
+        "foo",
+        "bar"
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "foobar"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-between-braces",
+    "lang": "typescript",
+    "note": "Enter between {} splits into three lines",
+    "before": {
+      "lines": [
+        "function f() {}"
+      ],
+      "cursor": [
+        0,
+        14
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "function f() {",
+        "  ",
+        "}"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-between-parens",
+    "lang": "typescript",
+    "note": "Enter between ()",
+    "before": {
+      "lines": [
+        "foo()"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "foo(",
+        "  ",
+        ")"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-between-brackets",
+    "lang": "typescript",
+    "note": "Enter between []",
+    "before": {
+      "lines": [
+        "const a = []"
+      ],
+      "cursor": [
+        0,
+        11
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "const a = [",
+        "  ",
+        "]"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-between-braces-indented",
+    "lang": "typescript",
+    "note": "Enter between {} on an indented line",
+    "before": {
+      "lines": [
+        "  if (x) {}"
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "  if (x) {",
+        "    ",
+        "  }"
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-after-brace",
+    "lang": "typescript",
+    "note": "Enter after { indents",
+    "before": {
+      "lines": [
+        "function f() {"
+      ],
+      "cursor": [
+        0,
+        14
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "function f() {",
+        "  "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-after-brace-indented",
+    "lang": "typescript",
+    "note": "Enter after { on an indented line",
+    "before": {
+      "lines": [
+        "  if (x) {"
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "  if (x) {",
+        "    "
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-after-paren",
+    "lang": "typescript",
+    "note": "Enter after ( indents",
+    "before": {
+      "lines": [
+        "foo("
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "foo(",
+        "  "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-keeps-indent",
+    "lang": "typescript",
+    "note": "Enter after a plain statement keeps indentation",
+    "before": {
+      "lines": [
+        "  foo();"
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "  foo();",
+        "  "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-mid-line",
+    "lang": "typescript",
+    "note": "Enter in the middle of a statement",
+    "before": {
+      "lines": [
+        "  foo(); bar();"
+      ],
+      "cursor": [
+        0,
+        9
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "  foo(); ",
+        "  bar();"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-type-brace-enter",
+    "lang": "typescript",
+    "note": "type { then Enter",
+    "before": {
+      "lines": [
+        "function f() "
+      ],
+      "cursor": [
+        0,
+        13
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "function f() {",
+        "  ",
+        "}"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-type-brace-enter-type",
+    "lang": "typescript",
+    "note": "type {, Enter, a statement",
+    "before": {
+      "lines": [
+        "function f() "
+      ],
+      "cursor": [
+        0,
+        13
+      ]
+    },
+    "keys": [
+      "{",
+      "<Enter>",
+      "r",
+      "e",
+      "t",
+      "u",
+      "r",
+      "n",
+      " ",
+      "1",
+      ";"
+    ],
+    "after": {
+      "lines": [
+        "function f() {",
+        "  return 1;",
+        "}"
+      ],
+      "cursor": [
+        1,
+        11
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-twice-trims-auto-whitespace",
+    "lang": "typescript",
+    "note": "second Enter trims the auto-inserted whitespace of the blank line",
+    "before": {
+      "lines": [
+        "function f() {"
+      ],
+      "cursor": [
+        0,
+        14
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "function f() {",
+        "",
+        "  "
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-jsdoc-open",
+    "lang": "typescript",
+    "note": "Enter after /** continues with *",
+    "before": {
+      "lines": [
+        "/**"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "/**",
+        " * "
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-jsdoc-between",
+    "lang": "typescript",
+    "note": "Enter between /** and */",
+    "before": {
+      "lines": [
+        "/** */"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "/**",
+        " * ",
+        " */"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ts-type-jsdoc-enter",
+    "lang": "typescript",
+    "note": "type /** (auto-closed) then Enter",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "/",
+      "*",
+      "*",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "/**",
+        " * ",
+        " */"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-jsdoc-middle-line",
+    "lang": "typescript",
+    "note": "Enter on a  * line continues the comment",
+    "before": {
+      "lines": [
+        "/**",
+        " * foo",
+        " */"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "/**",
+        " * foo",
+        " * ",
+        " */"
+      ],
+      "cursor": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-jsdoc-indented",
+    "lang": "typescript",
+    "note": "Enter in an indented JSDoc line",
+    "before": {
+      "lines": [
+        "  /**",
+        "   * foo",
+        "   */"
+      ],
+      "cursor": [
+        1,
+        8
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "  /**",
+        "   * foo",
+        "   * ",
+        "   */"
+      ],
+      "cursor": [
+        2,
+        5
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-after-jsdoc-close",
+    "lang": "typescript",
+    "note": "Enter after */ removes the extra space",
+    "before": {
+      "lines": [
+        "/**",
+        " * foo",
+        " */"
+      ],
+      "cursor": [
+        2,
+        3
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "/**",
+        " * foo",
+        " */",
+        ""
+      ],
+      "cursor": [
+        3,
+        0
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-after-single-line-jsdoc",
+    "lang": "typescript",
+    "note": "Enter after a one-line /** x */",
+    "before": {
+      "lines": [
+        "  /** x */"
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "  /** x */",
+        "  "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-line-comment-continue",
+    "lang": "typescript",
+    "note": "Enter in the middle of a // comment continues it",
+    "before": {
+      "lines": [
+        "// hello world"
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "// hello",
+        "//  world"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-line-comment-end",
+    "lang": "typescript",
+    "note": "Enter at end of a // comment does not continue",
+    "before": {
+      "lines": [
+        "// hello world"
+      ],
+      "cursor": [
+        0,
+        14
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "// hello world",
+        ""
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-trailing-comment-mid",
+    "lang": "typescript",
+    "note": "Enter inside a trailing // comment continues it",
+    "before": {
+      "lines": [
+        "foo(); // a b"
+      ],
+      "cursor": [
+        0,
+        11
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "foo(); // a",
+        "//  b"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-after-case",
+    "lang": "typescript",
+    "note": "Enter after case x: indents",
+    "before": {
+      "lines": [
+        "switch (x) {",
+        "  case 1:"
+      ],
+      "cursor": [
+        1,
+        9
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "switch (x) {",
+        "  case 1:",
+        "    "
+      ],
+      "cursor": [
+        2,
+        4
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-after-default",
+    "lang": "typescript",
+    "note": "Enter after default: indents",
+    "before": {
+      "lines": [
+        "switch (x) {",
+        "  default:"
+      ],
+      "cursor": [
+        1,
+        10
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "switch (x) {",
+        "  default:",
+        "    "
+      ],
+      "cursor": [
+        2,
+        4
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-after-if",
+    "lang": "typescript",
+    "note": "Enter after if (x) without brace indents next line",
+    "before": {
+      "lines": [
+        "if (x)"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "if (x)",
+        "  "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-after-else",
+    "lang": "typescript",
+    "note": "Enter after else without brace indents",
+    "before": {
+      "lines": [
+        "else"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "else",
+        "  "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-after-for",
+    "lang": "typescript",
+    "note": "Enter after for (...) without brace",
+    "before": {
+      "lines": [
+        "  for (const a of b)"
+      ],
+      "cursor": [
+        0,
+        20
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "  for (const a of b)",
+        "    "
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "ts-enter-after-arrow",
+    "lang": "typescript",
+    "note": "Enter after => indents",
+    "before": {
+      "lines": [
+        "const f = () =>"
+      ],
+      "cursor": [
+        0,
+        15
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "const f = () =>",
+        "  "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-if-single-line-body-then-enter",
+    "lang": "typescript",
+    "note": "body of braceless if, then Enter outdents",
+    "before": {
+      "lines": [
+        "if (x)",
+        "  foo();"
+      ],
+      "cursor": [
+        1,
+        8
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "if (x)",
+        "  foo();",
+        ""
+      ],
+      "cursor": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "ts-type-if-body-enter",
+    "lang": "typescript",
+    "note": "type braceless if, its body, Enter",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "i",
+      "f",
+      " ",
+      "(",
+      "x",
+      ")",
+      "<Enter>",
+      "f",
+      "o",
+      "o",
+      "(",
+      ")",
+      ";",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "if (x)",
+        "  foo();",
+        ""
+      ],
+      "cursor": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "ts-outdent-close-brace",
+    "lang": "typescript",
+    "note": "typing } on an indented blank line outdents",
+    "before": {
+      "lines": [
+        "function f() {",
+        "  foo();",
+        "  "
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    },
+    "keys": [
+      "}"
+    ],
+    "after": {
+      "lines": [
+        "function f() {",
+        "  foo();",
+        "}"
+      ],
+      "cursor": [
+        2,
+        1
+      ]
+    }
+  },
+  {
+    "id": "ts-outdent-close-bracket",
+    "lang": "typescript",
+    "note": "typing ] on an indented blank line outdents",
+    "before": {
+      "lines": [
+        "const a = [",
+        "  1,",
+        "  "
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    },
+    "keys": [
+      "]"
+    ],
+    "after": {
+      "lines": [
+        "const a = [",
+        "  1,",
+        "]"
+      ],
+      "cursor": [
+        2,
+        1
+      ]
+    }
+  },
+  {
+    "id": "ts-outdent-close-paren",
+    "lang": "typescript",
+    "note": "typing ) on an indented blank line outdents",
+    "before": {
+      "lines": [
+        "foo(",
+        "  a,",
+        "  "
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    },
+    "keys": [
+      ")"
+    ],
+    "after": {
+      "lines": [
+        "foo(",
+        "  a,",
+        ")"
+      ],
+      "cursor": [
+        2,
+        1
+      ]
+    }
+  },
+  {
+    "id": "ts-outdent-nested",
+    "lang": "typescript",
+    "note": "typing } at deeper indentation outdents to matching {",
+    "before": {
+      "lines": [
+        "class A {",
+        "  m() {",
+        "    x();",
+        "    "
+      ],
+      "cursor": [
+        3,
+        4
+      ]
+    },
+    "keys": [
+      "}"
+    ],
+    "after": {
+      "lines": [
+        "class A {",
+        "  m() {",
+        "    x();",
+        "  }"
+      ],
+      "cursor": [
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ts-outdent-after-enter",
+    "lang": "typescript",
+    "note": "Enter after a statement, then } outdents",
+    "before": {
+      "lines": [
+        "function f() {",
+        "  foo();"
+      ],
+      "cursor": [
+        1,
+        8
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "}"
+    ],
+    "after": {
+      "lines": [
+        "function f() {",
+        "  foo();",
+        "}"
+      ],
+      "cursor": [
+        2,
+        1
+      ]
+    }
+  },
+  {
+    "id": "ts-tab-empty-line",
+    "lang": "typescript",
+    "note": "Tab on an empty line inserts indentSize spaces",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "  "
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-tab-mid-word",
+    "lang": "typescript",
+    "note": "Tab mid-text inserts spaces to the next tab stop",
+    "before": {
+      "lines": [
+        "abc"
+      ],
+      "cursor": [
+        0,
+        1
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "a bc"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-tab-blank-line-in-block",
+    "lang": "typescript",
+    "note": "Tab on a blank line inside a block jumps to the expected indent",
+    "before": {
+      "lines": [
+        "function f() {",
+        "",
+        "}"
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "function f() {",
+        "  ",
+        "}"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-tab-before-text",
+    "lang": "typescript",
+    "note": "Tab at column 0 before text",
+    "before": {
+      "lines": [
+        "foo"
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "  foo"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ts-type-word-then-paren",
+    "lang": "typescript",
+    "note": "call: type a name, (, ), ;",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "f",
+      "o",
+      "o",
+      "(",
+      ")",
+      ";"
+    ],
+    "after": {
+      "lines": [
+        "foo();"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    }
+  },
+  {
+    "id": "ts-type-string-full",
+    "lang": "typescript",
+    "note": "type a full quoted string including the closing quote",
+    "before": {
+      "lines": [
+        "const a = "
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "'",
+      "h",
+      "i",
+      "'",
+      ";"
+    ],
+    "after": {
+      "lines": [
+        "const a = 'hi';"
+      ],
+      "cursor": [
+        0,
+        15
+      ]
+    }
+  },
+  {
+    "id": "ts-angle-no-autoclose",
+    "lang": "typescript",
+    "note": "< is not an auto-closing pair in TS",
+    "before": {
+      "lines": [
+        "const a: Array"
+      ],
+      "cursor": [
+        0,
+        14
+      ]
+    },
+    "keys": [
+      "<"
+    ],
+    "after": {
+      "lines": [
+        "const a: Array<"
+      ],
+      "cursor": [
+        0,
+        15
+      ]
+    }
+  },
+  {
+    "id": "ts-quote-in-template-expression",
+    "lang": "typescript",
+    "note": "' inside ${} of a template closes",
+    "before": {
+      "lines": [
+        "const a = `${}`"
+      ],
+      "cursor": [
+        0,
+        13
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "const a = `${''}`"
+      ],
+      "cursor": [
+        0,
+        14
+      ]
+    }
+  },
+  {
+    "id": "tsx-autoclose-brace-in-jsx",
+    "lang": "typescriptreact",
+    "note": "{ inside JSX children closes",
+    "before": {
+      "lines": [
+        "const a = <div></div>;"
+      ],
+      "cursor": [
+        0,
+        15
+      ]
+    },
+    "keys": [
+      "{"
+    ],
+    "after": {
+      "lines": [
+        "const a = <div>{</div>;"
+      ],
+      "cursor": [
+        0,
+        16
+      ]
+    }
+  },
+  {
+    "id": "tsx-autoclose-dquote-attr",
+    "lang": "typescriptreact",
+    "note": "\" in a JSX attribute position (jsx-tags scope)",
+    "before": {
+      "lines": [
+        "const a = <div class=></div>;"
+      ],
+      "cursor": [
+        0,
+        21
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "const a = <div class=\"\"></div>;"
+      ],
+      "cursor": [
+        0,
+        22
+      ]
+    }
+  },
+  {
+    "id": "tsx-enter-between-tags",
+    "lang": "typescriptreact",
+    "note": "Enter between <div> and </div>",
+    "before": {
+      "lines": [
+        "const a = <div></div>;"
+      ],
+      "cursor": [
+        0,
+        15
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "const a = <div>",
+        "  ",
+        "</div>;"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "tsx-squote-in-jsx-text",
+    "lang": "typescriptreact",
+    "note": "' typed in JSX text",
+    "before": {
+      "lines": [
+        "const a = <p>it</p>;"
+      ],
+      "cursor": [
+        0,
+        15
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "const a = <p>it'</p>;"
+      ],
+      "cursor": [
+        0,
+        16
+      ]
+    }
+  },
+  {
+    "id": "json-autoclose-brace",
+    "lang": "json",
+    "note": "{ closes",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "{"
+    ],
+    "after": {
+      "lines": [
+        "{}"
+      ],
+      "cursor": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "json-autoclose-bracket",
+    "lang": "json",
+    "note": "[ closes",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "["
+    ],
+    "after": {
+      "lines": [
+        "[]"
+      ],
+      "cursor": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "json-autoclose-dquote",
+    "lang": "json",
+    "note": "\" closes",
+    "before": {
+      "lines": [
+        "{"
+      ],
+      "cursor": [
+        0,
+        1
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "{\"\""
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "json-no-autoclose-brace-in-string",
+    "lang": "json",
+    "note": "{ notIn string",
+    "before": {
+      "lines": [
+        "{\"a\": \"x "
+      ],
+      "cursor": [
+        0,
+        9
+      ]
+    },
+    "keys": [
+      "{"
+    ],
+    "after": {
+      "lines": [
+        "{\"a\": \"x {"
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    }
+  },
+  {
+    "id": "json-enter-between-braces",
+    "lang": "json",
+    "note": "Enter between {}",
+    "before": {
+      "lines": [
+        "{}"
+      ],
+      "cursor": [
+        0,
+        1
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "{",
+        "  ",
+        "}"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "json-enter-between-brackets-nested",
+    "lang": "json",
+    "note": "Enter between [] as a value",
+    "before": {
+      "lines": [
+        "{",
+        "  \"a\": []",
+        "}"
+      ],
+      "cursor": [
+        1,
+        8
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "{",
+        "  \"a\": [",
+        "    ",
+        "  ]",
+        "}"
+      ],
+      "cursor": [
+        2,
+        4
+      ]
+    }
+  },
+  {
+    "id": "json-enter-after-comma",
+    "lang": "json",
+    "note": "Enter after a property keeps indent",
+    "before": {
+      "lines": [
+        "{",
+        "  \"a\": 1,",
+        "}"
+      ],
+      "cursor": [
+        1,
+        9
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "{",
+        "  \"a\": 1,",
+        "  ",
+        "}"
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "json-type-key-value",
+    "lang": "json",
+    "note": "type a key with overtyped quotes",
+    "before": {
+      "lines": [
+        "{",
+        "  ",
+        "}"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    },
+    "keys": [
+      "\"",
+      "a",
+      "\"",
+      ":",
+      " ",
+      "\"",
+      "b",
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "{",
+        "  \"a\": \"b\"",
+        "}"
+      ],
+      "cursor": [
+        1,
+        10
+      ]
+    }
+  },
+  {
+    "id": "json-outdent-close-brace",
+    "lang": "json",
+    "note": "} on an indented blank line outdents",
+    "before": {
+      "lines": [
+        "{",
+        "  \"a\": 1,",
+        "  "
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    },
+    "keys": [
+      "}"
+    ],
+    "after": {
+      "lines": [
+        "{",
+        "  \"a\": 1,",
+        "}"
+      ],
+      "cursor": [
+        2,
+        1
+      ]
+    }
+  },
+  {
+    "id": "json-bs-pair",
+    "lang": "json",
+    "note": "Backspace deletes auto-closed \"\"",
+    "before": {
+      "lines": [
+        "{",
+        "  "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    },
+    "keys": [
+      "\"",
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "{",
+        "  "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "yaml-enter-after-key",
+    "lang": "yaml",
+    "note": "Enter after key: indents",
+    "before": {
+      "lines": [
+        "root:"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "root:",
+        "  "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "yaml-enter-after-nested-key",
+    "lang": "yaml",
+    "note": "Enter after an indented key:",
+    "before": {
+      "lines": [
+        "root:",
+        "  child:"
+      ],
+      "cursor": [
+        1,
+        8
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "root:",
+        "  child:",
+        "    "
+      ],
+      "cursor": [
+        2,
+        4
+      ]
+    }
+  },
+  {
+    "id": "yaml-enter-after-scalar",
+    "lang": "yaml",
+    "note": "Enter after key: value keeps indent",
+    "before": {
+      "lines": [
+        "root:",
+        "  a: 1"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "root:",
+        "  a: 1",
+        "  "
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "yaml-enter-after-list-item",
+    "lang": "yaml",
+    "note": "Enter after a - item",
+    "before": {
+      "lines": [
+        "items:",
+        "  - one"
+      ],
+      "cursor": [
+        1,
+        7
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "items:",
+        "  - one",
+        "  "
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "yaml-enter-after-dash",
+    "lang": "yaml",
+    "note": "Enter after a bare dash",
+    "before": {
+      "lines": [
+        "items:",
+        "  -"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "items:",
+        "  -",
+        "    "
+      ],
+      "cursor": [
+        2,
+        4
+      ]
+    }
+  },
+  {
+    "id": "yaml-autoclose-dquote",
+    "lang": "yaml",
+    "note": "\" closes",
+    "before": {
+      "lines": [
+        "a: "
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "a: \"\""
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    }
+  },
+  {
+    "id": "yaml-autoclose-bracket",
+    "lang": "yaml",
+    "note": "[ closes",
+    "before": {
+      "lines": [
+        "a: "
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    },
+    "keys": [
+      "["
+    ],
+    "after": {
+      "lines": [
+        "a: []"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    }
+  },
+  {
+    "id": "yaml-squote-in-comment",
+    "lang": "yaml",
+    "note": "' in a # comment (yaml pairs have no notIn)",
+    "before": {
+      "lines": [
+        "# it "
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "# it ''"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    }
+  },
+  {
+    "id": "yaml-outdent-brace",
+    "lang": "yaml",
+    "note": "} on its own indented line outdents",
+    "before": {
+      "lines": [
+        "a: {",
+        "  b: 1,",
+        "  "
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    },
+    "keys": [
+      "}"
+    ],
+    "after": {
+      "lines": [
+        "a: {",
+        "  b: 1,",
+        "}"
+      ],
+      "cursor": [
+        2,
+        1
+      ]
+    }
+  },
+  {
+    "id": "md-autoclose-paren",
+    "lang": "markdown",
+    "note": "( closes",
+    "before": {
+      "lines": [
+        "see "
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "("
+    ],
+    "after": {
+      "lines": [
+        "see ()"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    }
+  },
+  {
+    "id": "md-autoclose-bracket",
+    "lang": "markdown",
+    "note": "[ closes",
+    "before": {
+      "lines": [
+        "see "
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "["
+    ],
+    "after": {
+      "lines": [
+        "see []"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    }
+  },
+  {
+    "id": "md-no-autoclose-squote",
+    "lang": "markdown",
+    "note": "' is not a markdown pair",
+    "before": {
+      "lines": [
+        "it "
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "it '"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    }
+  },
+  {
+    "id": "md-no-autoclose-backtick",
+    "lang": "markdown",
+    "note": "` is not a markdown pair",
+    "before": {
+      "lines": [
+        "use "
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "`"
+    ],
+    "after": {
+      "lines": [
+        "use `"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    }
+  },
+  {
+    "id": "md-autoclose-angle",
+    "lang": "markdown",
+    "note": "< closes in markdown",
+    "before": {
+      "lines": [
+        "see "
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "<"
+    ],
+    "after": {
+      "lines": [
+        "see <>"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    }
+  },
+  {
+    "id": "md-link-overtype",
+    "lang": "markdown",
+    "note": "type a link with overtyped brackets",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "[",
+      "a",
+      "]",
+      "(",
+      "b",
+      ")"
+    ],
+    "after": {
+      "lines": [
+        "[a](b)"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    }
+  },
+  {
+    "id": "md-enter-list-item",
+    "lang": "markdown",
+    "note": "Enter after a list item (no list continuation in core rules)",
+    "before": {
+      "lines": [
+        "- item"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- item",
+        "- "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "md-enter-indented-list-item",
+    "lang": "markdown",
+    "note": "Enter after an indented list item keeps indent",
+    "before": {
+      "lines": [
+        "- a",
+        "  - b"
+      ],
+      "cursor": [
+        1,
+        5
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        "  - b",
+        "  - "
+      ],
+      "cursor": [
+        2,
+        4
+      ]
+    }
+  },
+  {
+    "id": "md-ts-fence-squote-closes",
+    "lang": "markdown",
+    "note": "' inside a ```ts fence: auto-close pairs come from the model language (markdown), so no close",
+    "before": {
+      "lines": [
+        "```ts",
+        "const a = ",
+        "```"
+      ],
+      "cursor": [
+        1,
+        10
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "```ts",
+        "const a = '",
+        "```"
+      ],
+      "cursor": [
+        1,
+        11
+      ]
+    }
+  },
+  {
+    "id": "md-ts-fence-enter-brace",
+    "lang": "markdown",
+    "note": "Enter after { inside a ```ts fence uses the embedded TypeScript indent/onEnter rules",
+    "before": {
+      "lines": [
+        "```ts",
+        "function f() {",
+        "```"
+      ],
+      "cursor": [
+        1,
+        14
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "```ts",
+        "function f() {",
+        "  ",
+        "```"
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "md-ts-fence-jsdoc-enter",
+    "lang": "markdown",
+    "note": "Enter after /** inside a ```ts fence",
+    "before": {
+      "lines": [
+        "```ts",
+        "/**",
+        "```"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "```ts",
+        "/**",
+        " * ",
+        "```"
+      ],
+      "cursor": [
+        2,
+        3
+      ]
+    }
+  }
+]

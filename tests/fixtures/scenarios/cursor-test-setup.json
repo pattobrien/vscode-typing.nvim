@@ -1,0 +1,458 @@
+{
+  "languages": [
+    {
+      "languageId": "indentRulesLanguage",
+      "configuration": {
+        "indentationRules": {
+          "decreaseIndentPattern": {
+            "source": "^\\s*((?!\\S.*\\/[*]).*[*]\\/\\s*)?[})\\]]|^\\s*(case\\b.*|default):\\s*(\\/\\/.*|\\/[*].*[*]\\/\\s*)?$",
+            "flags": ""
+          },
+          "increaseIndentPattern": {
+            "source": "^((?!\\/\\/).)*(\\{[^}\"'`]*|\\([^)\"']*|\\[[^\\]\"']*|^\\s*(\\{\\}|\\(\\)|\\[\\]|(case\\b.*|default):))\\s*(\\/\\/.*|\\/[*].*[*]\\/\\s*)?$",
+            "flags": ""
+          },
+          "indentNextLinePattern": {
+            "source": "^\\s*(for|while|if|else)\\b(?!.*[;{}]\\s*(\\/\\/.*|\\/[*].*[*]\\/\\s*)?$)",
+            "flags": ""
+          },
+          "unIndentedLinePattern": {
+            "source": "^(?!.*([;{}]|\\S:)\\s*(\\/\\/.*|\\/[*].*[*]\\/\\s*)?$)(?!.*(\\{[^}\"']*|\\([^)\"']*|\\[[^\\]\"']*|^\\s*(\\{\\}|\\(\\)|\\[\\]|(case\\b.*|default):))\\s*(\\/\\/.*|\\/[*].*[*]\\/\\s*)?$)(?!^\\s*((?!\\S.*\\/[*]).*[*]\\/\\s*)?[})\\]]|^\\s*(case\\b.*|default):\\s*(\\/\\/.*|\\/[*].*[*]\\/\\s*)?$)(?!^\\s*(for|while|if|else)\\b(?!.*[;{}]\\s*(\\/\\/.*|\\/[*].*[*]\\/\\s*)?$))",
+            "flags": ""
+          }
+        }
+      }
+    },
+    {
+      "languageId": "autoClosingLanguage",
+      "configuration": {
+        "comments": {
+          "blockComment": [
+            "/*",
+            "*/"
+          ]
+        },
+        "autoClosingPairs": [
+          {
+            "open": "{",
+            "close": "}"
+          },
+          {
+            "open": "[",
+            "close": "]"
+          },
+          {
+            "open": "(",
+            "close": ")"
+          },
+          {
+            "open": "'",
+            "close": "'",
+            "notIn": [
+              "string",
+              "comment"
+            ]
+          },
+          {
+            "open": "\"",
+            "close": "\"",
+            "notIn": [
+              "string"
+            ]
+          },
+          {
+            "open": "`",
+            "close": "`",
+            "notIn": [
+              "string",
+              "comment"
+            ]
+          },
+          {
+            "open": "/**",
+            "close": " */",
+            "notIn": [
+              "string"
+            ]
+          },
+          {
+            "open": "begin",
+            "close": "end",
+            "notIn": [
+              "string"
+            ]
+          }
+        ],
+        "__electricCharacterSupport": {
+          "docComment": {
+            "open": "/**",
+            "close": " */"
+          }
+        }
+      }
+    },
+    {
+      "languageId": "indentRulesMode",
+      "configuration": {
+        "brackets": [
+          [
+            "{",
+            "}"
+          ],
+          [
+            "[",
+            "]"
+          ],
+          [
+            "(",
+            ")"
+          ]
+        ],
+        "indentationRules": {
+          "increaseIndentPattern": {
+            "source": "({+(?=([^\"]*\"[^\"]*\")*[^\"}]*$))|(\\[+(?=([^\"]*\"[^\"]*\")*[^\"\\]]*$))",
+            "flags": ""
+          },
+          "decreaseIndentPattern": {
+            "source": "^\\s*[}\\]],?\\s*$",
+            "flags": ""
+          }
+        }
+      }
+    },
+    {
+      "languageId": "myElectricMode",
+      "configuration": {
+        "autoClosingPairs": [
+          {
+            "open": "{",
+            "close": "}"
+          },
+          {
+            "open": "[",
+            "close": "]"
+          },
+          {
+            "open": "(",
+            "close": ")"
+          },
+          {
+            "open": "'",
+            "close": "'",
+            "notIn": [
+              "string",
+              "comment"
+            ]
+          },
+          {
+            "open": "\"",
+            "close": "\"",
+            "notIn": [
+              "string"
+            ]
+          },
+          {
+            "open": "B\"",
+            "close": "\"",
+            "notIn": [
+              "string",
+              "comment"
+            ]
+          },
+          {
+            "open": "`",
+            "close": "`",
+            "notIn": [
+              "string",
+              "comment"
+            ]
+          },
+          {
+            "open": "/**",
+            "close": " */",
+            "notIn": [
+              "string"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "languageId": "autoClosingBeforeText",
+      "configuration": {
+        "autoClosingPairs": [
+          {
+            "open": "begin",
+            "close": "end",
+            "beforeText": {
+              "source": "(?:^|\\s)begin$",
+              "flags": "g"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "languageId": "autoClosingLanguageTokenized",
+      "configuration": {
+        "comments": {
+          "blockComment": [
+            "/*",
+            "*/"
+          ]
+        },
+        "autoClosingPairs": [
+          {
+            "open": "{",
+            "close": "}"
+          },
+          {
+            "open": "[",
+            "close": "]"
+          },
+          {
+            "open": "(",
+            "close": ")"
+          },
+          {
+            "open": "'",
+            "close": "'",
+            "notIn": [
+              "string",
+              "comment"
+            ]
+          },
+          {
+            "open": "\"",
+            "close": "\"",
+            "notIn": [
+              "string"
+            ]
+          },
+          {
+            "open": "`",
+            "close": "`",
+            "notIn": [
+              "string",
+              "comment"
+            ]
+          },
+          {
+            "open": "/**",
+            "close": " */",
+            "notIn": [
+              "string"
+            ]
+          },
+          {
+            "open": "begin",
+            "close": "end",
+            "notIn": [
+              "string"
+            ]
+          }
+        ],
+        "__electricCharacterSupport": {
+          "docComment": {
+            "open": "/**",
+            "close": " */"
+          }
+        }
+      },
+      "tokens": [
+        {
+          "text": "const t2 = `something ${t1}",
+          "spans": [
+            [
+              0,
+              "other",
+              "autoClosingLanguageTokenized"
+            ],
+            [
+              11,
+              "string",
+              "autoClosingLanguageTokenized"
+            ],
+            [
+              22,
+              "other",
+              "autoClosingLanguageTokenized"
+            ]
+          ]
+        },
+        {
+          "text": "const t2 = `something ${t1}0",
+          "spans": [
+            [
+              0,
+              "other",
+              "autoClosingLanguageTokenized"
+            ],
+            [
+              11,
+              "string",
+              "autoClosingLanguageTokenized"
+            ],
+            [
+              22,
+              "other",
+              "autoClosingLanguageTokenized"
+            ],
+            [
+              27,
+              "string",
+              "autoClosingLanguageTokenized"
+            ]
+          ]
+        },
+        {
+          "text": "const t2 = `something ${t1}`",
+          "spans": [
+            [
+              0,
+              "other",
+              "autoClosingLanguageTokenized"
+            ],
+            [
+              11,
+              "string",
+              "autoClosingLanguageTokenized"
+            ],
+            [
+              22,
+              "other",
+              "autoClosingLanguageTokenized"
+            ],
+            [
+              27,
+              "string",
+              "autoClosingLanguageTokenized"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "modelOptions": {
+    "Enter honors increaseIndentPattern": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": false
+    },
+    "Type honors decreaseIndentPattern": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "Enter honors unIndentedLinePattern": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": false
+    },
+    "Enter honors indentNextLinePattern": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": false
+    },
+    "Enter honors indentNextLinePattern 2": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": false
+    },
+    "Enter honors intential indent": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "onEnter works if there are no indentation rules": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": false
+    },
+    "typing in json": {
+      "tabSize": 2,
+      "indentSize": 2,
+      "insertSpaces": true
+    },
+    "Backspace removes whitespaces with tab size": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "issue #61070: backtick (`) should auto-close after a word character": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "issue #132912: quotes should not auto-close if they are closing a string": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "autoClosingPairs - open parens: default": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "autoClosingPairs - quote": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "autoClosingPairs - multi-character autoclose": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "autoClosingPairs - beforeText (single-cursor parts)": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "issue #55314: Do not auto-close when ending with open": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "issue #27937: Trying to add an item to the front of a list is cumbersome": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "issue #25658 - Do not auto-close single/double quotes after word characters": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "issue #37315 - overtypes only those characters that it inserted": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "issue #37315 - stops overtyping once cursor leaves area": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "issue #37315 - it overtypes only once": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "issue #37315 - it can remember multiple auto-closed instances": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "issue #118270 - auto closing deletes only those characters that it inserted": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    },
+    "issue #78527 - does not close quote on odd count": {
+      "tabSize": 4,
+      "indentSize": 4,
+      "insertSpaces": true
+    }
+  }
+}

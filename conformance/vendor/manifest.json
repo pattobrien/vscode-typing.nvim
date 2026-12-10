@@ -1,0 +1,3137 @@
+{
+	"repository": "microsoft/vscode",
+	"tag": "1.150.0",
+	"commit": "c1c08d4bc39acf595a956a93846b9cd257d466af",
+	"files": [
+		{
+			"path": "LICENSE.txt",
+			"sha256": "9480271317925265e806a9a196aaa33410a962fa9d4d1e248a4a5187bc8c9df9",
+			"gitBlob": "0ac28ee234d232ac0691f39cebf95bf6b2a763a5"
+		},
+		{
+			"path": "extensions/bat/language-configuration.json",
+			"sha256": "4192576dc7bd834bda3bffdcba7da8f0390203fe640d9b37522c1a10d222205e",
+			"gitBlob": "1bf5de59ce72c7ca116f1ff045fd31fee03a6c34"
+		},
+		{
+			"path": "extensions/clojure/language-configuration.json",
+			"sha256": "431f0f2c638b7c81e151900873b2714618172cfcb804d87049452e2e69f0f16b",
+			"gitBlob": "f6ab4a2682e459dcced143aef7114727dc0fb8c6"
+		},
+		{
+			"path": "extensions/coffeescript/language-configuration.json",
+			"sha256": "9018a39dabb484f6bad29a76c01f2658da985277e992fcad3d5ae11e50f45fc2",
+			"gitBlob": "c2b8662039d61091aa19099a1b65d7eeead554ac"
+		},
+		{
+			"path": "extensions/cpp/language-configuration.json",
+			"sha256": "932f33e3f6cd95f28bc4d8ecf633977529a1b19060e11763caf51eec40fe82ae",
+			"gitBlob": "aa2817220b7f5b779a055cb21db14a4c25f34505"
+		},
+		{
+			"path": "extensions/csharp/language-configuration.json",
+			"sha256": "ee6c48fcecc08c89189bde625039aeb75fb7f9d3f03ecfd4af89309c15ba1124",
+			"gitBlob": "b67f617853e4dece8039b4b84b48b35d9c8a0819"
+		},
+		{
+			"path": "extensions/css/language-configuration.json",
+			"sha256": "686f45db5da8135ebf5872d3f1f2ef6112693f4cbc123fa94a0d8cf3ad5f0d20",
+			"gitBlob": "bcafdebac21964502dd1fd3d199fa913b9a45715"
+		},
+		{
+			"path": "extensions/dart/language-configuration.json",
+			"sha256": "7ccd2e5e4ff7a29b0d2897067cd5c66d0a404892886c162bd5af81234aed3a2e",
+			"gitBlob": "9d44a40ee84b9421e45a9b2a8c6533f4927b3ae0"
+		},
+		{
+			"path": "extensions/diff/language-configuration.json",
+			"sha256": "c6f567c346902039a391e120b6c52390a90d88fc235a63abb685cd841093b2c7",
+			"gitBlob": "395aff60535952cf261e0a4de173897ae9641e97"
+		},
+		{
+			"path": "extensions/docker/language-configuration.json",
+			"sha256": "46d552df9fd0b3114510a5c1b6f1797eb1bdc80ef5697be96944bc0d97444157",
+			"gitBlob": "08a483ad5cecf74f57d2150f4885bca87c0517fc"
+		},
+		{
+			"path": "extensions/dotenv/language-configuration.json",
+			"sha256": "dac4ca99f02bf1ad95a2c54225dad6e1c5d089e589184b22134b2fb1c60d6135",
+			"gitBlob": "77e01182dddaa202ddae40db3aff7ec9bd1bda65"
+		},
+		{
+			"path": "extensions/fsharp/language-configuration.json",
+			"sha256": "44c78e042f5fe9190c79124b577b733957f48809133899d38b7edc1173712570",
+			"gitBlob": "f67fb3b77fe9eb96832cbe8eb7cc576ea7341317"
+		},
+		{
+			"path": "extensions/git-base/languages/git-commit.language-configuration.json",
+			"sha256": "10c17a7c62d360a0f97bce821e263e809ed4b755ccfbca1c955b9a9c0d0b1e1c",
+			"gitBlob": "6ee9f77f0b406d5ae62d41456fa746dffe268946"
+		},
+		{
+			"path": "extensions/git-base/languages/git-rebase.language-configuration.json",
+			"sha256": "10c17a7c62d360a0f97bce821e263e809ed4b755ccfbca1c955b9a9c0d0b1e1c",
+			"gitBlob": "6ee9f77f0b406d5ae62d41456fa746dffe268946"
+		},
+		{
+			"path": "extensions/git-base/languages/ignore.language-configuration.json",
+			"sha256": "915b3d7157273ffbd870f6259a7777361cdcd12aa9469918f8aae83f14505142",
+			"gitBlob": "03e8ed3611c455cfb9625e730318b3a16c4692ba"
+		},
+		{
+			"path": "extensions/go/language-configuration.json",
+			"sha256": "ca804e575bd47ec0981e7e30c0d027d3ecfa3e1a4b3cad567d21768cd0aed5a7",
+			"gitBlob": "a8c116e5debaf35a72a26a6d8fcd3d45a40408cc"
+		},
+		{
+			"path": "extensions/groovy/language-configuration.json",
+			"sha256": "8eaa65956db87797b3ca70660f0f0db683db5a3a1e7f84b44d9941bc21861848",
+			"gitBlob": "48e99eae858ab8b5b8beb78dc547ecd0a985b1f2"
+		},
+		{
+			"path": "extensions/handlebars/language-configuration.json",
+			"sha256": "b4c514c6fc5152b8f2b093c996927503859335beacf8daad377722bf49bfe1bd",
+			"gitBlob": "e132410dd296b5449b3adeaaa1f250feafe8f903"
+		},
+		{
+			"path": "extensions/hlsl/language-configuration.json",
+			"sha256": "28799d8ca46a660481b60636e15d106bf980932bb0456238fe5a9fe9b705c564",
+			"gitBlob": "8d91e91a89e4028501fc6f58a0d1835cd9271d33"
+		},
+		{
+			"path": "extensions/html/language-configuration.json",
+			"sha256": "336c958578a278677275e86b453e57a65af20b384ffe4fbd05509cf4f49af9b5",
+			"gitBlob": "687b83e46ab95c086fb951bb295bf2f9bc2ce154"
+		},
+		{
+			"path": "extensions/ini/ini.language-configuration.json",
+			"sha256": "97e22c7d0bcceae80ad970d014dd0412d9fdc44d451ad6918fe5058b17db7973",
+			"gitBlob": "c688aee426d696c6a632d43860367ae62b34de4e"
+		},
+		{
+			"path": "extensions/ini/properties.language-configuration.json",
+			"sha256": "004b952449d92603da2bc342de8dd47e821d4c0b41dc83421f5b7de92df009a7",
+			"gitBlob": "7dd2e4ebe2e81d32a3a50acc7656b4e3c49d10f8"
+		},
+		{
+			"path": "extensions/java/language-configuration.json",
+			"sha256": "36e8cad32d299787f0d4cd28d902fc0e7496c835c31f3141e6d143029d618892",
+			"gitBlob": "1fcab0369a0e04970c9dc1cae68e22ebc1ac3bbd"
+		},
+		{
+			"path": "extensions/javascript/javascript-language-configuration.json",
+			"sha256": "5d64c3902b9bdb6c88ea19d538192e9a6bbbcec2358e0c652774c9ffbb123c23",
+			"gitBlob": "ba8b9fe9c579b19617f13ef0bce3ebbacd980f15"
+		},
+		{
+			"path": "extensions/javascript/tags-language-configuration.json",
+			"sha256": "fe91d6ab8f5887867c5696241a3155ecb50e4ae6606c30e6fee9a5b92202c226",
+			"gitBlob": "19a33281b42dc2dc300674d7583a75035125d62e"
+		},
+		{
+			"path": "extensions/json/language-configuration.json",
+			"sha256": "0963af900927e3398cc4e40a853b4091d23361ef2d3f89f8f663c8219a2fc8ca",
+			"gitBlob": "b569cc4447cd0f55123a921db1fb4de6d231c7de"
+		},
+		{
+			"path": "extensions/julia/language-configuration.json",
+			"sha256": "e36fb03abfc9f83a9cda1c2ec41c015be5da67e08687c8cc71f41e1f6dc3913a",
+			"gitBlob": "1fa88a486da6a6914398cc602b8891753eec08d7"
+		},
+		{
+			"path": "extensions/latex/latex-cpp-embedded-language-configuration.json",
+			"sha256": "d53a579b419ce37b584d0ad5212378f0194c40620f19d67dc81b194b1eeac798",
+			"gitBlob": "e46d411e2a1d571200558257ce655859723dcecd"
+		},
+		{
+			"path": "extensions/latex/latex-language-configuration.json",
+			"sha256": "843492638337b0af1612843e5d9a027e18d397ce501631db8f77831c1441e518",
+			"gitBlob": "fed5f11618fa7b6b54c9bdc49413804c810494bc"
+		},
+		{
+			"path": "extensions/latex/markdown-latex-combined-language-configuration.json",
+			"sha256": "19a1249a25764d7b0875f395c8d7d3346f5f40b29ae94c9e6ead0f9bedbbed37",
+			"gitBlob": "233b059a0d866ab9af6606da9eb863b6f3c2b9dd"
+		},
+		{
+			"path": "extensions/less/language-configuration.json",
+			"sha256": "16155c43d25fdd0adc795a9acf2d8dd0f1614fa47324e3c7c76bfd96a7077308",
+			"gitBlob": "2b1f037272871aee8b77209d093b590e94f6658d"
+		},
+		{
+			"path": "extensions/lua/language-configuration.json",
+			"sha256": "886fa100d936863c9efbfa1f04385346e0ac07fe0a3b4c80e0e21a262211f014",
+			"gitBlob": "2a22af22719b642dd73170ed95629af26c70aede"
+		},
+		{
+			"path": "extensions/make/language-configuration.json",
+			"sha256": "8ac660169f1d44efc7448ac312eeca15aea2baa586ea6aea708ff8313b35a4cf",
+			"gitBlob": "05881278a62fe188a16f84352ebe2a0dc79fca54"
+		},
+		{
+			"path": "extensions/markdown-basics/language-configuration.json",
+			"sha256": "e67e6b6f5820466a647f33c41467b4c472707feb74009be96d19cb198360f3c8",
+			"gitBlob": "b53f595c23ff857e47e6fdb3b4e11ab37de480b9"
+		},
+		{
+			"path": "extensions/objective-c/language-configuration.json",
+			"sha256": "8eaa65956db87797b3ca70660f0f0db683db5a3a1e7f84b44d9941bc21861848",
+			"gitBlob": "48e99eae858ab8b5b8beb78dc547ecd0a985b1f2"
+		},
+		{
+			"path": "extensions/perl/perl.language-configuration.json",
+			"sha256": "97c537d85a20276e60d21ff2fa23ca5966105b9fb8ed9dcc2fe5935e718d7611",
+			"gitBlob": "4d18f1fbaa48536d43a4346d2d04b826c2638dc1"
+		},
+		{
+			"path": "extensions/perl/perl6.language-configuration.json",
+			"sha256": "0bbef22404726cc0c85e81589a98dc9dfe6aae8e29e0f85263c94920546a4947",
+			"gitBlob": "be52105cbdf14504747583cf1f28781beb433016"
+		},
+		{
+			"path": "extensions/php/language-configuration.json",
+			"sha256": "1af320109beafeb17278cc833f607c6972227262686e54ae3f17b1d07660b837",
+			"gitBlob": "0f6e06dda7cbb184b6e6e790432177802425d0a4"
+		},
+		{
+			"path": "extensions/powershell/language-configuration.json",
+			"sha256": "4e649e764e1c02cf20ae73ca6750e48ca5ed505f5b1c948c12b67395e740e310",
+			"gitBlob": "719b5f81b525893140dd7cf35bab75a5260bd228"
+		},
+		{
+			"path": "extensions/prompt-basics/language-configuration.json",
+			"sha256": "e67e6b6f5820466a647f33c41467b4c472707feb74009be96d19cb198360f3c8",
+			"gitBlob": "b53f595c23ff857e47e6fdb3b4e11ab37de480b9"
+		},
+		{
+			"path": "extensions/pug/language-configuration.json",
+			"sha256": "e20fa1d8b42599add05f16f96c61244dcd1c855105121aea6b1be43b818c9765",
+			"gitBlob": "98a2b77ca27d3c881489f2bf830e490ecbdf10c6"
+		},
+		{
+			"path": "extensions/python/language-configuration.json",
+			"sha256": "141f93a99e92b9d399cbe4e18f36757fc6bcb94df765607b57b149c1749fda28",
+			"gitBlob": "8e3f541412fae6207ac12da1e7e1ca155ee87a0f"
+		},
+		{
+			"path": "extensions/r/language-configuration.json",
+			"sha256": "5d67a6dfcdd309ac74331eccff2e9fc68d240204cce145bd91de0de1a4e364b5",
+			"gitBlob": "3a2e2f34f5ffce4cad6f566e7c9b7bfe32bed07c"
+		},
+		{
+			"path": "extensions/razor/language-configuration.json",
+			"sha256": "3c1456e9ff859c09bc411095214372be2d7d4dcf9695f7e9a4e48574aee90e34",
+			"gitBlob": "55c5321e9a426516afce8e9f0493e9e6d6fd2aa4"
+		},
+		{
+			"path": "extensions/restructuredtext/language-configuration.json",
+			"sha256": "dcf9dd4dd66496364c684f572f59267d2179bbc3e5bb4562b065b739bfea66b8",
+			"gitBlob": "d98c8c34c12644499fe6281a3ef73e8a4aaa551b"
+		},
+		{
+			"path": "extensions/ruby/language-configuration.json",
+			"sha256": "30f3c8dc44a933af7c1d196b31e802a09d99f5e9a066686a3d37abaf8f42294d",
+			"gitBlob": "1f63ce8e480fefe334ea13ea23bc524b4e956471"
+		},
+		{
+			"path": "extensions/rust/language-configuration.json",
+			"sha256": "543f4d958163e2ec7ca52a1d201bbad3e92fcf35d605505f17905436664a011e",
+			"gitBlob": "299a25c82bfc10f2fdf663909cacb5b0351fbd97"
+		},
+		{
+			"path": "extensions/scss/language-configuration.json",
+			"sha256": "331e9831399a151d4b56a742da77f883d61c0cbf1c9a9a6dc4d670346f294feb",
+			"gitBlob": "1eebb0711553746424fcd1f7d896581e3948efcf"
+		},
+		{
+			"path": "extensions/shaderlab/language-configuration.json",
+			"sha256": "6995e05b8f2b03bf6e064c13f34b0499d7fe6d8f1689f751c6d51c57e052c5bb",
+			"gitBlob": "6af823767264615846b2ee6df986d52a1993e220"
+		},
+		{
+			"path": "extensions/shellscript/language-configuration.json",
+			"sha256": "9f63a3a15dc868a047a77618e0974e03ffb8126afb783236edbf10e45d4d8ba0",
+			"gitBlob": "33e76cf30bde117920987b4b730322cd65528220"
+		},
+		{
+			"path": "extensions/sql/language-configuration.json",
+			"sha256": "00caec01e03983601349a3675172a52762a15d67d859a6c93cf4621023a97126",
+			"gitBlob": "7911ff4f6c8f8d1c34ee4e42dc82aa8ec5e6e87e"
+		},
+		{
+			"path": "extensions/swift/language-configuration.json",
+			"sha256": "9bda4ba38c9d4b0ee3ef0acbc8f9fa85639d37a3b9bd1226868dfa5558146594",
+			"gitBlob": "d7df16ca4d4f89d905b36ddec44c460dfc479a33"
+		},
+		{
+			"path": "extensions/typescript-basics/language-configuration.json",
+			"sha256": "6ef03aca8ca0e3173482eefeea958b88cbd7df09077fb5c8ec0689d1c6970794",
+			"gitBlob": "0205341b6360cd6db4e80006e6529e7c6edfb92e"
+		},
+		{
+			"path": "extensions/vb/language-configuration.json",
+			"sha256": "7c7ef5561bdb06bb66a5ede6cc2fc81ec40507115109c5511d218b611e8344cb",
+			"gitBlob": "2fefe78dbe7091d3fe78797c0cdedbb0ec028b66"
+		},
+		{
+			"path": "extensions/xml/xml.language-configuration.json",
+			"sha256": "4eff263233626bc3e82388f891bfebe86704e2462afdd063daeba23abcc1d904",
+			"gitBlob": "86b63a930bf66ac668740baa4074f80ed657be8b"
+		},
+		{
+			"path": "extensions/xml/xsl.language-configuration.json",
+			"sha256": "1b26132965348feea3dfc61a8d2d6b4774762967ee92d02208642f428c84fef0",
+			"gitBlob": "63c5c75d5c788a43634d11e623c85afee6807ca3"
+		},
+		{
+			"path": "extensions/yaml/language-configuration.json",
+			"sha256": "306c8f6951dddc6214ff80766123a0315fc63773a0bd2909423968fa712b4a26",
+			"gitBlob": "16dc5a02e860ba7bf46d896b6187b14fe5597c3a"
+		},
+		{
+			"path": "src/vs/amdX.ts",
+			"sha256": "3a8aa4ee197d4b0014fd40d14ffd08ae0e11c6331f7bdfa4c93b67f1ee4deb44",
+			"gitBlob": "d11b9ffe79a3e2a25237991b055922bce6036ed1"
+		},
+		{
+			"path": "src/vs/base/browser/browser.ts",
+			"sha256": "8d3381ec956b09af992ca7a0889e7e9d34ddba2d8832878caf148f12630d1dd1",
+			"gitBlob": "643a599b89a0172b9734bb0c955eb50305d6baf7"
+		},
+		{
+			"path": "src/vs/base/browser/canIUse.ts",
+			"sha256": "c686e21f655ac66fed5598b7b3bd216d34a44806ad50f250052c4f47b321758f",
+			"gitBlob": "d7c129abb2757ef6920de452e88321d6a2f518b2"
+		},
+		{
+			"path": "src/vs/base/browser/cssValue.ts",
+			"sha256": "079241970029edfd1cfc257eaf85bbdd07dafb34fbdc1d619997493327456c16",
+			"gitBlob": "84cee8522ae9db2c7d4773e4a60ca6f7f9e695e2"
+		},
+		{
+			"path": "src/vs/base/browser/dnd.ts",
+			"sha256": "7f963c8d10a1969d4ef6795884d0a3de40361bb489c0f2e29ecebe1bd80256ba",
+			"gitBlob": "e874143dc51e46d522943d00606d635a135ea481"
+		},
+		{
+			"path": "src/vs/base/browser/dom.ts",
+			"sha256": "8fc9e80e9109714dde32a4b3147e12f6b00e3bbd6073cd5162225dcc2fbd4f28",
+			"gitBlob": "b046e0442869a87b512b85a60fdbca6c66e7f95b"
+		},
+		{
+			"path": "src/vs/base/browser/domStylesheets.ts",
+			"sha256": "7419032aaf4a92e47d017cdcf656c4b1bef9bc11bb6662d4a1cc01842d8f05dc",
+			"gitBlob": "72fa42df1a6a537fb1138c0729eef3531209b36b"
+		},
+		{
+			"path": "src/vs/base/browser/event.ts",
+			"sha256": "e4cdde1517f01fcc5561eddb36f2a2de4a48c4b61f481ae6536cee3f398ed775",
+			"gitBlob": "17a29c0dcc7a880080bec63a05a2b3bf8a295367"
+		},
+		{
+			"path": "src/vs/base/browser/fastDomNode.ts",
+			"sha256": "356cefee4ff31666d61e78ac9cd7fc297504e66121fbe5aacf79eb639a87bed4",
+			"gitBlob": "218a68c4fec2c0d59142f85a3e9cfc0b9f25e411"
+		},
+		{
+			"path": "src/vs/base/browser/fonts.ts",
+			"sha256": "b2977b0c523eaf0bcdbcf23375323c35c6a7594810a242a63febab5231b6025a",
+			"gitBlob": "33f6a7af7b3b05cb7229fcf1c23c15792ee71869"
+		},
+		{
+			"path": "src/vs/base/browser/globalPointerMoveMonitor.ts",
+			"sha256": "b605496cf09d8414215405a2a4ae78b05edb312af62bbde60ec1aa57868ee900",
+			"gitBlob": "fe6abbebfe4c9ef3568d57001ec62c444189418c"
+		},
+		{
+			"path": "src/vs/base/browser/iframe.ts",
+			"sha256": "f5b589a741cd7a0bf76a828a5087494e4851bc368c4b4525f1751f45bcdc5586",
+			"gitBlob": "e8522e03115ea8f2278a30c72256cbb5d6a6951e"
+		},
+		{
+			"path": "src/vs/base/browser/keyboardEvent.ts",
+			"sha256": "de406cec092905ecf8273aa22c3fde46d121e9732222bf6b216ce97e78529860",
+			"gitBlob": "d08b6fdc7675fece205406ba2b762e92dc25cbef"
+		},
+		{
+			"path": "src/vs/base/browser/mouseEvent.ts",
+			"sha256": "eb2233821644cab55e6f4334f8b3e2c6f43fdd1d858aa06c4a5256fe4d31876f",
+			"gitBlob": "d5b24941ad934b055561942db43ff3cb1e086aa6"
+		},
+		{
+			"path": "src/vs/base/browser/performance.ts",
+			"sha256": "66601d74fc40fc57711341e7adaed11d17b93704117ce62e506f4a10695e5f4e",
+			"gitBlob": "abe81fdbea6f9c394499803fa22d39dc3f50af92"
+		},
+		{
+			"path": "src/vs/base/browser/pixelRatio.ts",
+			"sha256": "e0fc58608c28471bed3fbe4eec34fe5943d4611f86913cc66f9231ffb5b46331",
+			"gitBlob": "b9b0dbad145d1403a30e9105e631690a44d735db"
+		},
+		{
+			"path": "src/vs/base/browser/touch.ts",
+			"sha256": "be8810bc679d6e6f19bc2cb720e0fcc051c4a3972b43e8772978cbab85e726c0",
+			"gitBlob": "8e857e292df7ef9b5bad64eda1587dbe8a125713"
+		},
+		{
+			"path": "src/vs/base/browser/trustedTypes.ts",
+			"sha256": "1f3a8ebef18f1770b4d6ba29b1647ca4cba07fc4fa6bdceeb4010da9439d5209",
+			"gitBlob": "310ce79f0f917c4084a19de04e6fe8cbfc27b0af"
+		},
+		{
+			"path": "src/vs/base/browser/ui/aria/aria.ts",
+			"sha256": "bea3c43aad4b897f792cde17423a317fb0288d4a40da2e08e909048b17cde659",
+			"gitBlob": "f4f9ef9688aad0c44b547ba28bc6c29781d2a980"
+		},
+		{
+			"path": "src/vs/base/browser/ui/mouseCursor/mouseCursor.ts",
+			"sha256": "ea05d34df59ca76ce1dde5ef6833e0dc83e0078399647e0d59cde88128aaffc6",
+			"gitBlob": "c4fdd0306977b24e1276530346531622564f327d"
+		},
+		{
+			"path": "src/vs/base/browser/ui/scrollbar/abstractScrollbar.ts",
+			"sha256": "ebda30a7147fdbcdb75e48f6ec7931c0045dd08089fefa7dba9816bc0683863e",
+			"gitBlob": "5009694903980293b6f46dc7d3d66b23147f3259"
+		},
+		{
+			"path": "src/vs/base/browser/ui/scrollbar/horizontalScrollbar.ts",
+			"sha256": "a3997391015784b5339ac6b2487d85bc9faa3ced8224e2db7853b779234c82b4",
+			"gitBlob": "4593bb72b7f2cecb5ba4cb301071ce0d5f2b262d"
+		},
+		{
+			"path": "src/vs/base/browser/ui/scrollbar/scrollableElement.ts",
+			"sha256": "06d29cb056dc47f4670de534abb7d59ba97b7bb4d8042c9a4012f237792e163c",
+			"gitBlob": "0a0cc1f8adbb7d631056890f3eb605edb13e1315"
+		},
+		{
+			"path": "src/vs/base/browser/ui/scrollbar/scrollbarArrow.ts",
+			"sha256": "d1c21b5cc76f03d082615427f36fee49fc089aa975d7c186b66dc9d6beb6beb9",
+			"gitBlob": "6e0f103b21e766dcd8506ae11a1d6b88b8207ff8"
+		},
+		{
+			"path": "src/vs/base/browser/ui/scrollbar/scrollbarState.ts",
+			"sha256": "f3cc8772ec057b3b55be2b69f1e502bbb43b9886c102d94fe107ca9fe6c29608",
+			"gitBlob": "9a4f4e2cbbdcceaf775722cfa1ccae1792c9177c"
+		},
+		{
+			"path": "src/vs/base/browser/ui/scrollbar/scrollbarVisibilityController.ts",
+			"sha256": "0ab0846077e264b46644e1501961bf4d1a4224b9e7e0d3a15eb6c6fbd3cfbea0",
+			"gitBlob": "90a8c0bb8d22a1328957d31c1e11dbc8592b289d"
+		},
+		{
+			"path": "src/vs/base/browser/ui/scrollbar/verticalScrollbar.ts",
+			"sha256": "5966700274650d26504066a33870ac02cfca71b73c6fc205262824dca5a66f0a",
+			"gitBlob": "7a0e2fb3e58507e1c79ca23c2f8cfc4e430c348a"
+		},
+		{
+			"path": "src/vs/base/browser/ui/widget.ts",
+			"sha256": "19724519fd46421c934f981f6334a8b2d8c78090900cc5c5a31eaf7038762fea",
+			"gitBlob": "b27b3ca9794ef7f4fbbd0891040746e7ccfd08cc"
+		},
+		{
+			"path": "src/vs/base/browser/window.ts",
+			"sha256": "8003fc60f1f022d1ae4abfa8773385399ab5a7413dccbffb825f1c0c8bdef13b",
+			"gitBlob": "ab920e18349ace49c32f92eb5d0c946abfbfe366"
+		},
+		{
+			"path": "src/vs/base/common/actions.ts",
+			"sha256": "8f3658723e115461ced3912dec08ed0d7420ec7a441e8e4c31376cb3790723c3",
+			"gitBlob": "d92381de164cf360533ff491568c36cad3a36514"
+		},
+		{
+			"path": "src/vs/base/common/arrays.ts",
+			"sha256": "7ad3feb79756145a6384587eb195b4928230de6646709176b28a09ffacc6b180",
+			"gitBlob": "61e91c77248cd5eceda14a7916d7ef9421634256"
+		},
+		{
+			"path": "src/vs/base/common/arraysFind.ts",
+			"sha256": "b170eb4ef83d61dabeb8aaa3355b006a95f575c6e5a9bba3176ac67f8b446a8b",
+			"gitBlob": "8ed34987f633d6f1e4bf59deda5f18aec5938df4"
+		},
+		{
+			"path": "src/vs/base/common/assert.ts",
+			"sha256": "16b9d0b4b5abe860fa90388d9db8202bc157efab7104acb5964e58dc25c020ad",
+			"gitBlob": "0deac25a6da687fee0560421b087b1eae748b73e"
+		},
+		{
+			"path": "src/vs/base/common/async.ts",
+			"sha256": "d67876043091bdcc1e0769b50b864c20b8dcd2588ec33108d685e394ca5c70e3",
+			"gitBlob": "e388dc26b84f38085247f13d7671c7624603584b"
+		},
+		{
+			"path": "src/vs/base/common/buffer.ts",
+			"sha256": "6bc3db5fb8b89d9a5779b07564476c30fb064f5c5bea5ae6e0d60b0a5095cd36",
+			"gitBlob": "5a62520fc2cb3a455d2863b1f660722932c1e95d"
+		},
+		{
+			"path": "src/vs/base/common/cache.ts",
+			"sha256": "42019b6f65cb6d0d10a74b8d74e5aa3e7099dc018044337ef826f8d76f925591",
+			"gitBlob": "2e4e17c62951c77e4f1da146ac307a476392576c"
+		},
+		{
+			"path": "src/vs/base/common/cancellation.ts",
+			"sha256": "8c5e94b1875a53f9ff11ccd9190b6640b6afe88aad24a602a98384996fdee76e",
+			"gitBlob": "50dc3869fcea6c5c4200e91084fa96d9e84cf220"
+		},
+		{
+			"path": "src/vs/base/common/charCode.ts",
+			"sha256": "ddb45e08c0f66a253a52ca5eaafc705687ceda45229ce5c9a1aa64d0fb34e510",
+			"gitBlob": "de0a25badecd2a7694c303feddcfa555f8a46dab"
+		},
+		{
+			"path": "src/vs/base/common/codicons.ts",
+			"sha256": "7942c5722ecc4ed241dec03e3f2b008ecb30a52736c1644a55f8627a43a45809",
+			"gitBlob": "e73173e2d5e128e7bc4c0bc6a47c40f658bd7551"
+		},
+		{
+			"path": "src/vs/base/common/codiconsLibrary.ts",
+			"sha256": "477b35b5c0a3352d26a97d4d38f9811b51e6825afded2157e64e6cb3f6038798",
+			"gitBlob": "7ed6d70d702ba424ea71f04042c34b1480b099e5"
+		},
+		{
+			"path": "src/vs/base/common/codiconsUtil.ts",
+			"sha256": "b2b8f53a786fc6f5bc1c7b80e37b1738a8d2fbd53d995d5961dc2e7856893e46",
+			"gitBlob": "74177b0e760afd615bd13270b0cea2fa8816fd54"
+		},
+		{
+			"path": "src/vs/base/common/collections.ts",
+			"sha256": "643a53c117abaa383e2a3d047589d5b79a826c280df1974cdd64be4d8f7835a9",
+			"gitBlob": "de1b28914548a9e77d5abbc40ebc2de275fc34c9"
+		},
+		{
+			"path": "src/vs/base/common/color.ts",
+			"sha256": "0ad6fec820a7d0ef88345d32bec01d1049ab63d7c6ef2ac7592e4486fe475214",
+			"gitBlob": "9c8575d166b94d7ce0b4816d5f8c5edffc42f39c"
+		},
+		{
+			"path": "src/vs/base/common/dataTransfer.ts",
+			"sha256": "bcc2084803ea380566b22a59826dad983f7197b405d2133be32e5779de037d22",
+			"gitBlob": "9f504a20c5aa0fc30b8a296bf92ea00385255c83"
+		},
+		{
+			"path": "src/vs/base/common/date.ts",
+			"sha256": "06d944e213c2cb4af61f08bca0a58bc3622be3149b0eec40c47c71a58091725b",
+			"gitBlob": "aa92026fe5672f39fd0d2c125a5459ebd6d5779f"
+		},
+		{
+			"path": "src/vs/base/common/decorators.ts",
+			"sha256": "966ab56fac588cfc8248a1548958f26f98b55d9221c8c675992dbd77f5663da9",
+			"gitBlob": "74d2e56f51e1297e3ba77e08572db9f7e8ebe69b"
+		},
+		{
+			"path": "src/vs/base/common/decorators/cancelPreviousCalls.ts",
+			"sha256": "651e601166c89f65a3b0287a239faf97a75b4b28ef4c71378ae36f5aceca21ab",
+			"gitBlob": "50a4ca8d81950d97baa502c8bdc05773ea46c89c"
+		},
+		{
+			"path": "src/vs/base/common/diff/diff.ts",
+			"sha256": "c838f827ae27187359fbf9df4cbed7f1159e59ff3db6336476a32189fdce6fb2",
+			"gitBlob": "da26c898494a6994c96aae99300aabe41af8f19b"
+		},
+		{
+			"path": "src/vs/base/common/diff/diffChange.ts",
+			"sha256": "9efcc35d063dc81f2d269515d9f3d5bf80e7b67df36a6ea5ab0e81b9b516fdf4",
+			"gitBlob": "bd97dc8bb312a795d7991ffd707fe0fb80bd12f3"
+		},
+		{
+			"path": "src/vs/base/common/equals.ts",
+			"sha256": "62a7350742a35570062837d8ef3df1889d4faf48dd66b614162e6418aa36414c",
+			"gitBlob": "495d43d066b3361379d3fe9ea646a84bee2fe1b1"
+		},
+		{
+			"path": "src/vs/base/common/errorMessage.ts",
+			"sha256": "3e58670d934bded7e7d65938e6f2a7a67f5c183c7c36dd15bdfa3fd294047326",
+			"gitBlob": "ae7f89adfa8b756b1087609df13e7b22c58eb157"
+		},
+		{
+			"path": "src/vs/base/common/errors.ts",
+			"sha256": "4771945225f0689ea9feef5fcf148dc493791edaf8693d5e11b057ce4a8d0b6e",
+			"gitBlob": "35bb755608e5e9b2983a5d6de61364f8da0573ea"
+		},
+		{
+			"path": "src/vs/base/common/event.ts",
+			"sha256": "08fa522ce650388aabb19cbb659aebb8f6c079072625987a74dde0944df56270",
+			"gitBlob": "6b5bff4d9c15812ba8937dd6ac131e18453fa418"
+		},
+		{
+			"path": "src/vs/base/common/extpath.ts",
+			"sha256": "0c8ee50b4d29423eb2d400850a6dc156fc9a6da0db0d4859e606c2bd38e1dbc3",
+			"gitBlob": "44477dcb606ac532eaa1334ad61bbd219e02979e"
+		},
+		{
+			"path": "src/vs/base/common/functional.ts",
+			"sha256": "976c27e04b82913ad0e068cce30d74212c2c86a86f866038156b6fd9dca27610",
+			"gitBlob": "d580cf37f18c6a31c6d63ab35f14db6d70551e6f"
+		},
+		{
+			"path": "src/vs/base/common/glob.ts",
+			"sha256": "a9de7ad7c5481f977d8d5747e9a934c4865e27c0408a9b4192306662de6c7e61",
+			"gitBlob": "8dbf6af2c2b1ba4f14062dac5f1b8732809da045"
+		},
+		{
+			"path": "src/vs/base/common/hash.ts",
+			"sha256": "0c8da1f43d38436f169081a60e1d0aef0c69537f3ad8a9f27eb0fefc4feb4894",
+			"gitBlob": "71a8b9a17b90021bbba51836e032bd6a21fc0df0"
+		},
+		{
+			"path": "src/vs/base/common/ime.ts",
+			"sha256": "24ebfcae6e2a7c2c7368a33ac6651da92efa01fdacbbc5aedab370e670e49a9a",
+			"gitBlob": "cbb4a44f9a6fd45bf3d26b425fc89fd37a88ce35"
+		},
+		{
+			"path": "src/vs/base/common/iterator.ts",
+			"sha256": "a787d959a2904785ea351dba98bffdcd37fcb367c0eb97f065277add1ce86aa6",
+			"gitBlob": "1e8c84d9af9e08d9e380ad82fb4fc7f5df6fd493"
+		},
+		{
+			"path": "src/vs/base/common/json.ts",
+			"sha256": "2d1329fe86d697372603d256d174d5c87b7e96034e12626a1833511f949fbca1",
+			"gitBlob": "11743e4bcbdb5f42daae2afeb397cd0353ea6442"
+		},
+		{
+			"path": "src/vs/base/common/jsonSchema.ts",
+			"sha256": "3eacf786166333409384859a0fb5533898066b0a2e1799b6f85caf63c6f844d8",
+			"gitBlob": "64374d8d8c11cf619ac17da350a70b4c8549ffe9"
+		},
+		{
+			"path": "src/vs/base/common/keyCodes.ts",
+			"sha256": "a09d213ce804cc43d2ef5b07d23af486e8add148e106d406c49c7ecf7e94fdd7",
+			"gitBlob": "c81e62f98f7ff85fe9a0b14ccfcfff5d0bc6008a"
+		},
+		{
+			"path": "src/vs/base/common/keybindingLabels.ts",
+			"sha256": "47ca50a2fa0d1c11c0d09bffb7818092991ce2e6ea014f93b171a04b43a128db",
+			"gitBlob": "8f62b221709061865ceaf968baf9162837c83a8f"
+		},
+		{
+			"path": "src/vs/base/common/keybindings.ts",
+			"sha256": "583d1edc38790a70d4d882641c1973e681f864b11eb3879c2d0a8eecc7730f94",
+			"gitBlob": "394bf3e5d08134839fd36a812d479412d1187dc2"
+		},
+		{
+			"path": "src/vs/base/common/lazy.ts",
+			"sha256": "c24572ac4d39148c814f914e69c9fc40a7ce66836ef9eda65f80ce47f2357893",
+			"gitBlob": "07ba0ab6db4780ddc303d907550ae817695a64e6"
+		},
+		{
+			"path": "src/vs/base/common/lifecycle.ts",
+			"sha256": "3ce8457a9317bf4b5008a22ddd9fe43a6d68b3069d57f8ec7549d3188e80d424",
+			"gitBlob": "dabf33ab89948ff94ace272dd596c8f3a898361f"
+		},
+		{
+			"path": "src/vs/base/common/linkedList.ts",
+			"sha256": "fc6120f8be8fb3198daf3c214eedd777001a608a6721642ce7f7e888fd9c0df1",
+			"gitBlob": "b436c611717b15d89154d7f059e00164dc98ec37"
+		},
+		{
+			"path": "src/vs/base/common/map.ts",
+			"sha256": "e66532ec19cf6accd524c9c64357942c4c5da7964bd295a7627b2bc867fb5c5a",
+			"gitBlob": "be5f24240bbdffe6e894028ff7092086c2d26d92"
+		},
+		{
+			"path": "src/vs/base/common/marshalling.ts",
+			"sha256": "5f853ab37f0c9a4793ade19ec2c5a4232ca8aa3707be497b7fbda492d0b327d2",
+			"gitBlob": "678e047c1b7ba07ca5224f4295ed4db197462560"
+		},
+		{
+			"path": "src/vs/base/common/marshallingIds.ts",
+			"sha256": "3048bf85eed631d42e32ef8684a64019bcc5befe9e7eb94de445fd4c66cb9acd",
+			"gitBlob": "730fbd615330e041bcbddca1886c02cde25bf9b7"
+		},
+		{
+			"path": "src/vs/base/common/mime.ts",
+			"sha256": "e5352c11046bc88be7c4c5a0a3e399b4544c02d744126545adae560bb5f27000",
+			"gitBlob": "1c635c59de95693125932c80cf3fd9b2d9df4902"
+		},
+		{
+			"path": "src/vs/base/common/network.ts",
+			"sha256": "98ac1923ff7db4688396dee893b548209a0a21d8df7fb4993bdbe13384ca21ae",
+			"gitBlob": "feddd7314cbc8ceeac75e1cdc7353bc684c249a2"
+		},
+		{
+			"path": "src/vs/base/common/numbers.ts",
+			"sha256": "2598d701b60fe02af4e6c9b44c2d71cd084ebcf3a2097b4ce7e30b56daef7fe7",
+			"gitBlob": "423eee869140f4dcff8efd6ce2a2d30a1f30c4f9"
+		},
+		{
+			"path": "src/vs/base/common/objects.ts",
+			"sha256": "d6d06ab750684053f9ab2d8bf6aca508604cc57fe893f92bdeece9c764580103",
+			"gitBlob": "51462ee268cc764c3479f0f9bfce00c4abe4aef4"
+		},
+		{
+			"path": "src/vs/base/common/observable.ts",
+			"sha256": "2789ae708aa659732c5f7aa2ff2d6d6ca36e913ad07d321cb16525a9418fc6ec",
+			"gitBlob": "86ac5971a277983945586868dc1a2a05a6ac9e8f"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/base.ts",
+			"sha256": "2b33a3a37115c2baa7260e95c48b1575b06404d94f8b8a410f457deea0e2e7af",
+			"gitBlob": "a46509d97a356b84d6aaf4903cf087afcb4e82cc"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/changeTracker.ts",
+			"sha256": "c84d7cdaba852e9cdc1da2ea7e397b7fd38b13239b1dcb41ffdfddef0372f3ec",
+			"gitBlob": "11ee5d7edf992f939de7c5f7f952a40ab3058ffa"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/commonFacade/cancellation.ts",
+			"sha256": "953efad5e35be59e9bde653a3321203acddd426985501bd228298d0dd3747aad",
+			"gitBlob": "f39699f57652611c20e1fc715a03f3fcfddca800"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/commonFacade/deps.ts",
+			"sha256": "8676718612b9c9ecccd0b701c4afdecc56a290785821621df31a504d06deaa1d",
+			"gitBlob": "44e8a84d79e897e5bf5ed5098aefc22dd4067370"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/debugLocation.ts",
+			"sha256": "9997049ec028cb4b16823b047e687e0a036a926909afa31b05a0a62a46f921da",
+			"gitBlob": "a0e0d07676fec787fd3b1fed9c0bcb7fe5ca5962"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/debugName.ts",
+			"sha256": "c189ccb5af926454e6544da951f62c86a2ebd323b72d7012ac4644696487ff63",
+			"gitBlob": "a6ce5b71450f699c28b8445fb634b4ece61f9fd3"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/experimental/utils.ts",
+			"sha256": "8ab49ef66bac79bc9d95f855eda8a789f7c4de2d35fc3618e2fcc9bcc12fadf7",
+			"gitBlob": "a9038ac0946c0865bb25c0106d99ae23844afd4d"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/index.ts",
+			"sha256": "8390e720a73bfe7e4273d95138ac78235b9a34a306433ae5fda7a05a2912f959",
+			"gitBlob": "0115e59d4180ea416b11c77ca354a1a9683aac77"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/logging/consoleObservableLogger.ts",
+			"sha256": "2ec2319507dc77ca0e64669a4f7a16676356d1407b58fcd4164b7924b7f06ac7",
+			"gitBlob": "68692622eca14aab24b2c02c4446a685243bfc7e"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/logging/debugGetDependencyGraph.ts",
+			"sha256": "38569729ed77f3f9cab9fafa1b3ebce7997c6ce48f32394b06cfb02563309f6d",
+			"gitBlob": "9a13ba8840f48aba55d7d183af33d7838634a841"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/logging/debugger/debuggerRpc.ts",
+			"sha256": "3a2b1bb3a1109c2049cf75eb40a4b3b3840fb25a2b26cff199cbff29496afe52",
+			"gitBlob": "332be8e6c4a53c4695dc2618a0a9d8075305c012"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/logging/debugger/devToolsLogger.ts",
+			"sha256": "e98831cfdaf1b138aa7a90b39976070a2ce0955f8f87afb1e784044999d52d05",
+			"gitBlob": "daf96eaaacc77efdcfc1b9b78f51f95f19519985"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/logging/debugger/rpc.ts",
+			"sha256": "ee59fcd74e6a13e70d7e91318cbd5dcd77f362396bda6a1fc2ea0b6e8e1ebe90",
+			"gitBlob": "dfc262c3ec3f8f6dd6b92c82da200347e5bc2a06"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/logging/debugger/utils.ts",
+			"sha256": "dcd6d1fca50c3239144d45a5d053e1293769a98a6ed44da7e09d84088c922cb3",
+			"gitBlob": "cae5e26845b36becd6d18157a85fd04e8ff4ac2d"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/logging/logging.ts",
+			"sha256": "145ed349d1b498418d17a71baeb44d07740fa0f2512060ff1c4b81b599d8efc7",
+			"gitBlob": "c5314b1769bb02dffc60f9345ab18264a87b7d32"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/map.ts",
+			"sha256": "fbfc7c6a54414bbdbf9f85755006d1c0fb6e8260b99e0e1c66514759bd2689fd",
+			"gitBlob": "5ff0b13cf20296966e9f16b75069af8aa2b7b6f2"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/observables/baseObservable.ts",
+			"sha256": "52abe21ddc6a3cdc117a83d1b581fefa23d901365f51a676add325c1947e0d25",
+			"gitBlob": "4903e1a6e5723086ad558ece0950d3e630597bcb"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/observables/constObservable.ts",
+			"sha256": "1418d6cb4b9227b7062a36ff454b2595d090ded5d9c6f59497c2bff4c7803586",
+			"gitBlob": "8c3ce73c8ed61db4906fa08469d377eb8d667845"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/observables/derived.ts",
+			"sha256": "526d7f71676220361b2072879f97efdaa5dc834f73815d6008beeccdbbea7d61",
+			"gitBlob": "bb8f9ce5578b3f7d169b99bedbe5e0ddd1797d80"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/observables/derivedImpl.ts",
+			"sha256": "35042039fe1675d6b3f61f65beecd5fb803249ef16eb6b9e9f05e29af0d8123f",
+			"gitBlob": "d7414fa2038cc6866e1a6cfed6dc3f0883d7ff54"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/observables/lazyObservableValue.ts",
+			"sha256": "24e3acca8dbf3be09ad943fe98bdd837219f380bd2579f6b2cf61d4b59c07ffd",
+			"gitBlob": "631fd2bcd40d7178705d8b9b52d290b7f4848019"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/observables/observableFromEvent.ts",
+			"sha256": "15788b83574263c136a22866ca970602c67eaaa9dbb738cceafd3244074ee907",
+			"gitBlob": "a2ce3c85dcd9361f0441f5c1d0957638566dc8ae"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/observables/observableSignal.ts",
+			"sha256": "e5a506e8f6eb95806b028bf88404574f70a71e9b4981cdf83c1bf1dde33bccb4",
+			"gitBlob": "9b9691a892235b85b7caed736be2e163353e82e0"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/observables/observableSignalFromEvent.ts",
+			"sha256": "038a0c075663a4df41a0afe6574506f4ac1d2a4ac79614174f6a3c4411233cf8",
+			"gitBlob": "b8741b890c316b022cb4c5d813a0f65d8e77fb7c"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/observables/observableValue.ts",
+			"sha256": "7fc6638016f296c6de3b60f401c70c89baa4d15da2558c1f75c3901f195c80f9",
+			"gitBlob": "09604986e034196662577cb708fac9fc3d114a96"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/observables/observableValueOpts.ts",
+			"sha256": "5c6663467cebd5b6dee1b5e8d1b6897d6ec6b24ed8c17436285f9877d338e47a",
+			"gitBlob": "8a49348d067bcf2efe86b885629e24c7fc5ee1f7"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/reactions/autorun.ts",
+			"sha256": "972460abcfa8460d34a85cd775002eb13ca65cdbfdf8c122f648b6bd59e7d283",
+			"gitBlob": "4eda0285b2e67ddb640e7118007c3a9f4af24cc9"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/reactions/autorunImpl.ts",
+			"sha256": "fee3dd32f467a8af34e8d44cd6513718efd47e4de651c01059840b0624e5eee5",
+			"gitBlob": "046bccfa54b0ad933de735e4dc4f9cf53b507de8"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/set.ts",
+			"sha256": "0629f0810a0f7cb3423afb25a144488017e9a0b7f5b1d4b35f0c20507853635e",
+			"gitBlob": "8396f7e822b693773475dfb99178a1bf35119030"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/transaction.ts",
+			"sha256": "329d852ced6fbe47c88f2d12c78b5c2f2fd8b369af519425052b196c7cf61010",
+			"gitBlob": "e9533e9462a6de26bc4970ab5742538b0ed4f019"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/utils/promise.ts",
+			"sha256": "2b3d043ad4bb02a4020186a302cac62b6e51aee02701ca0215980798ef8d9369",
+			"gitBlob": "965105b97e261537ba001395c6e6b6e32033b023"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/utils/runOnChange.ts",
+			"sha256": "452e367a8a604698f397f149cbf4796f16027211ac4d9cd08789c6cbb09e1d20",
+			"gitBlob": "1c20b7647fba327d20cc4adbf115d68950027cf7"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/utils/utils.ts",
+			"sha256": "23e46299905cb847512a78b25b1e9ffd88f5ddaa6bc7936625ca383f5ba838cf",
+			"gitBlob": "97943d1b18a1b2b3c354e69c8f8b7a8664202e4b"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/utils/utilsCancellation.ts",
+			"sha256": "fd6c21f155cbb9414052a2bdc70d3450924f034cf11e0b5f49657885e5ec8dee",
+			"gitBlob": "4ff45a23f22cc28c69a740ac2f7dbd61b82911a2"
+		},
+		{
+			"path": "src/vs/base/common/observableInternal/utils/valueWithChangeEvent.ts",
+			"sha256": "754910861dbaa88fe0ea553e652049ce55ce1193a359b6bdd68903544cbd550e",
+			"gitBlob": "d1ee7b4d718f81c2db867bf4e03e9523c20b209d"
+		},
+		{
+			"path": "src/vs/base/common/path.ts",
+			"sha256": "3ee9852efa3c404fbb5b8015b9633f5b17b38b9ed619cfbbc38a89d2169dbacf",
+			"gitBlob": "c61fa5831cfe837e4934298c01b594567dbeecf8"
+		},
+		{
+			"path": "src/vs/base/common/performance.ts",
+			"sha256": "6553044d87308e75de33b7e59b8d438211cb35621f308ac9b0e3601038061c01",
+			"gitBlob": "418ae1a415794d4a3709cab410918574b576558b"
+		},
+		{
+			"path": "src/vs/base/common/platform.ts",
+			"sha256": "c56bff3a1f52227eafed8e81a498c238b28bc430d11219e5ab06eaeeaa696c39",
+			"gitBlob": "11f3b1a3763d256e963d159da17443691972382d"
+		},
+		{
+			"path": "src/vs/base/common/process.ts",
+			"sha256": "c72b499f137a9f52134cd816db076f02712b7ee279f2957b53740639f80d9083",
+			"gitBlob": "b5ac53c0c0715c34765ee1e1af259a6079100280"
+		},
+		{
+			"path": "src/vs/base/common/resources.ts",
+			"sha256": "7c548035bb9a8049f9ed9fa9238271a4efc8320503c175f607473b3f7c5684a1",
+			"gitBlob": "01e2cb905d4c09133f52d76a3e326dc7a1edcebe"
+		},
+		{
+			"path": "src/vs/base/common/scrollable.ts",
+			"sha256": "d4a854a492bc686758c9dfe46599648099e81768d8bbcd1f54ba99917525277b",
+			"gitBlob": "5fe2c189a5ec8a3c91bc152545a3f5dcae373986"
+		},
+		{
+			"path": "src/vs/base/common/severity.ts",
+			"sha256": "2debdd3dd67bfcc350d33b441f08877af5e9f58ace838619f19abdfb23764d72",
+			"gitBlob": "d56cd728134b0df11e9df008a08e29c8b96ed6c4"
+		},
+		{
+			"path": "src/vs/base/common/stopwatch.ts",
+			"sha256": "e56bb28c1a532616d5e85ff3576d2cfaa57d0a42f8382999e6e13859869bfae8",
+			"gitBlob": "6b62b72aea9676170cb5933d72a125770b351ebc"
+		},
+		{
+			"path": "src/vs/base/common/stream.ts",
+			"sha256": "85d62100a2eea468dc23b35ea16439f2a383b618878a24b1352e302fb15773e9",
+			"gitBlob": "ebc0ef5d23b373ad75c876950046e788eaa2c591"
+		},
+		{
+			"path": "src/vs/base/common/strings.ts",
+			"sha256": "acb3e1c043ff130bc0da8009cf44be7789f5f6b25d3e7b22fd1be6ec94ae75e0",
+			"gitBlob": "dcea39c22178981c22bb19c0fd752e239b1bcad5"
+		},
+		{
+			"path": "src/vs/base/common/symbols.ts",
+			"sha256": "bf83fa91c9eac09fd8f8da74111f12784978ff154d00c48f11c8bcce04f348d2",
+			"gitBlob": "9aa8e5bb049ccaf02bbdb2795b4403752150320c"
+		},
+		{
+			"path": "src/vs/base/common/ternarySearchTree.ts",
+			"sha256": "00a3d559f421ed6a77547b7435a202197e16ad39ac63c9a8e26703d18916c2bd",
+			"gitBlob": "d184ed1765e184ad8cdd0c0f9516521bee0550f8"
+		},
+		{
+			"path": "src/vs/base/common/themables.ts",
+			"sha256": "b0ca99912396a08c83efd070fd8ddfadc37e7debf798d1c87f36fcaa077de183",
+			"gitBlob": "dcc1369e5932df0c4206e8f0628c8b5386df11b3"
+		},
+		{
+			"path": "src/vs/base/common/types.ts",
+			"sha256": "0a17b8d00093ff63b8387508fcacfe82dfb1838ddcc44bd8315eabfd48c32076",
+			"gitBlob": "154d8199690a162dfc37895125348e5a64b7d848"
+		},
+		{
+			"path": "src/vs/base/common/uint.ts",
+			"sha256": "0b1102ade974b21bd46bd789027c2dd7959366202e9b87287b13be0a8cf3b05a",
+			"gitBlob": "347af57eec20d0dbaf6380784408a32dca65a327"
+		},
+		{
+			"path": "src/vs/base/common/uri.ts",
+			"sha256": "f96f1751f4b98ab10f32ea918a6b674716359564f3e41d93fdfad593201e7efa",
+			"gitBlob": "c527b4f07d70c31727cd53e6e0a2e6c8edd2047f"
+		},
+		{
+			"path": "src/vs/base/common/uuid.ts",
+			"sha256": "99dc9f90c4c015697ee0ca04664d644990a3c7dfad59e147dde3e6ea5afefa67",
+			"gitBlob": "6174efbc99b09bcbfda851f0195a6b10f14d63dc"
+		},
+		{
+			"path": "src/vs/base/common/worker/webWorker.ts",
+			"sha256": "9c3d1bfb7f132c3ab93624c75b62b98443b24ad2f4e0a659bac1004d13082bc0",
+			"gitBlob": "0ad11b838aad9fed6798e0803da18e16bf1070db"
+		},
+		{
+			"path": "src/vs/base/parts/storage/common/storage.ts",
+			"sha256": "57241f57e6410de1dd0388994f284ddc1446a3420e7f015442cdc25a0e36012d",
+			"gitBlob": "68a46e2f7166b2f97510f08e7e5e89a5cb8d8fcd"
+		},
+		{
+			"path": "src/vs/base/test/common/mock.ts",
+			"sha256": "56759b96ef7f3a5bc9001eeba6213506b42f6dea828786604002cf83689fa296",
+			"gitBlob": "0e7ba6901af8771de95553d3a5b026b1b309e1fe"
+		},
+		{
+			"path": "src/vs/base/test/common/utils.ts",
+			"sha256": "4cbc0886274c97a793e1ac003c721fd1107b8fdb160621064ec951819467c245",
+			"gitBlob": "d07c2a595a619b82e32b820f72ba4f65cacc3d35"
+		},
+		{
+			"path": "src/vs/editor/browser/config/charWidthReader.ts",
+			"sha256": "57848172b20da83933312953b7f7cbd8cc5de1c31fe7d355cbd60ddfe13baf14",
+			"gitBlob": "98846a73d0b0969a3495b3d460eb02ae316e1b0e"
+		},
+		{
+			"path": "src/vs/editor/browser/config/domFontInfo.ts",
+			"sha256": "30ae4a5a95fe7bf3384421c4e7d7fa80f28dc94b671a289868867b977bbd2fbc",
+			"gitBlob": "7c235cb9282f9b90c8e1ed8f112e983f5979d6aa"
+		},
+		{
+			"path": "src/vs/editor/browser/config/editorConfiguration.ts",
+			"sha256": "43373b1f53b2108b7bc4b47b2152aef949116523f90e401353e6841a72a5fbed",
+			"gitBlob": "baeaef293aaed7f5526e9a62580eee75ab12ef26"
+		},
+		{
+			"path": "src/vs/editor/browser/config/elementSizeObserver.ts",
+			"sha256": "f18fcf3f17e194920ca6ac22bf669b6536f4fa0def87625ce81901c948ce7fbd",
+			"gitBlob": "c1f886e2c35f93dbd03886fbc5f40c1917867362"
+		},
+		{
+			"path": "src/vs/editor/browser/config/fontMeasurements.ts",
+			"sha256": "942dea70add59aa4587ea03c0eda86a2fa833ce9506f7afb6324b3fb354ce8ad",
+			"gitBlob": "4e9a4b6c71687368bd11d111391dcced493e635e"
+		},
+		{
+			"path": "src/vs/editor/browser/config/migrateOptions.ts",
+			"sha256": "9e3341a56e40127f083cc527bf7a5937f911f18704cab74f33bee6cf479fa800",
+			"gitBlob": "5ecd03e14a0d6044707eb818d68744de90e92a38"
+		},
+		{
+			"path": "src/vs/editor/browser/config/tabFocus.ts",
+			"sha256": "a6a3e7a3c53511b6dd6a518c66f35b6ae3309fe132956cc0fbc651580d5d48bb",
+			"gitBlob": "4cf0b2372483077c33704d638d395b4ddf9c51cc"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/dragScrolling.ts",
+			"sha256": "9946da2376833584810854089c82b63fdb2306d7a6d040148298526951cfbb76",
+			"gitBlob": "bb035d766ce41a1a0c341eb3426cc31e827e2812"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/editContext/clipboardUtils.ts",
+			"sha256": "6271258245ed85050da75d95ac0417371d312ff22cd1e80c06e397f2941c375d",
+			"gitBlob": "f9117e9321613b86533456b5f4473a375e7ed222"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/editContext/editContext.ts",
+			"sha256": "0c663cc3bc3159eeef2edfc23465150295e8bd03fe7e7ea3a64d82cba13cc1ce",
+			"gitBlob": "c5e677252f9b5840d9a68573546a692da538463e"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/editContext/native/editContextFactory.ts",
+			"sha256": "11f1ccdbf4259cc9152cc34d9fac5abb11fa9671cbef2bcb3f4b952266652895",
+			"gitBlob": "51d258c9e13666c5b6f51b18b546951b7244ddf1"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/editContext/native/nativeEditContext.ts",
+			"sha256": "8f647a6638100912ac0ca4d301939363dd135f06be56cb7067fe66083b7b6666",
+			"gitBlob": "e21a49de08c8e5ff7cbccddec462efe6248bbc2c"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/editContext/native/nativeEditContextRegistry.ts",
+			"sha256": "27a122f3bd387e7faeaf1d526a2bbfeec9c2975964abab2a6d6d977d923e4f52",
+			"gitBlob": "eda352881250576a72f456502cca41468054a174"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/editContext/native/nativeEditContextUtils.ts",
+			"sha256": "3b15b3c220460c6307e49619235be79e43d76da32fe7d4932ed2c0212a710358",
+			"gitBlob": "22c563c291c4be67fbc82788eba938ac7e47ca16"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/editContext/native/screenReaderContentRich.ts",
+			"sha256": "a9cf3e338a040f49a177cfef3b85befbc60e69f749377c7be5809905696223ed",
+			"gitBlob": "b3293a851e84535038692a4162c8ad17ce700bc1"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/editContext/native/screenReaderContentSimple.ts",
+			"sha256": "93199f886beaa9fb6253e98b9c20bbf0f3958b85636a3582b2268ac9a37bba02",
+			"gitBlob": "fbbc616f87779653f343999d846ab579f09a154d"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/editContext/native/screenReaderSupport.ts",
+			"sha256": "c1b40b5fe1ceb92fe777f4c8ed6f02c97be9d11217be772c8fef31af9ba5c11e",
+			"gitBlob": "7192833f2ae488d88f271aff62282c065ef500d0"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/editContext/screenReaderUtils.ts",
+			"sha256": "59e870a05eba894677e48b04e9c1d003c845c5b9efe7918997815f2e60827562",
+			"gitBlob": "dcb036e5a72968c744d0938ee4800dddb358e815"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/editContext/textArea/textAreaEditContext.ts",
+			"sha256": "32ea20c6d3186eb4f8018c730e519466073b217ab74988f3386f59e8d58c3fe5",
+			"gitBlob": "52b0cd750aaa6560c96f68398b8eced4c5a6d539"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/editContext/textArea/textAreaEditContextInput.ts",
+			"sha256": "02fb84ec32e8592d1e28df5ba3cf02fd1b0e2b1bcb23a3aefd8d7e34620ed80f",
+			"gitBlob": "4f07b33a253bab83c3e45aaf18085ebecd9a224d"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/editContext/textArea/textAreaEditContextRegistry.ts",
+			"sha256": "887dcc73b38584e88b520f008e079e8bc2e139cb834b9c51a9bc163da2e4ac14",
+			"gitBlob": "d52b4ee8f582e1021045fa47cebc4ac678f458d5"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/editContext/textArea/textAreaEditContextState.ts",
+			"sha256": "a85a48531dbd9485880269bf8a82032c3d0f2c0a1f6a6e118d9de3089ae59909",
+			"gitBlob": "9556337f01ac21caa49d022f6765e3497d9d4646"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/mouseHandler.ts",
+			"sha256": "5d7821d971c675ec10acdd9f01e9ac02af0be9dffe34f55dfc066d992edf45a1",
+			"gitBlob": "f22072454c77a33bbcba5c767ee3eb009a81f78e"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/mouseTarget.ts",
+			"sha256": "e0ea3af1862fa1d25ac259c17734b4b6cf482b0c47596c618e0d1fbb05979607",
+			"gitBlob": "6e2dd212bc56364107c110ebc9b558c49f0a5de2"
+		},
+		{
+			"path": "src/vs/editor/browser/controller/pointerHandler.ts",
+			"sha256": "1988c425c6136dd969623ee498eaae6d26e333b088f6b40ee8fa43bd35b395bf",
+			"gitBlob": "4eb4ca92b395fb86602d53c09d5e9fd093fa86f3"
+		},
+		{
+			"path": "src/vs/editor/browser/coreCommands.ts",
+			"sha256": "68f22613a117e8782e18800c04d9623d207e3272626cdd34936efeba90d62c78",
+			"gitBlob": "9331eea48ffc736c5a548f787e194be943589cb6"
+		},
+		{
+			"path": "src/vs/editor/browser/dataTransfer.ts",
+			"sha256": "5b2dec6486b841eae7bae97c3e153adc60b6b0515c4c2ee92fa7845f4376c246",
+			"gitBlob": "10f1b3e0b9a66e89c807ac013606ceb77607d7ea"
+		},
+		{
+			"path": "src/vs/editor/browser/editorBrowser.ts",
+			"sha256": "6e826cbdb1a10c30dc747c40bcc99831d7be00032540fa98d5166e719fc7b150",
+			"gitBlob": "5164f2654ed19101ec2925bf3db6b1b567130186"
+		},
+		{
+			"path": "src/vs/editor/browser/editorDom.ts",
+			"sha256": "360a831f31253f57a8ba523631771f2ede5a3027498c44bca6d8739096c850af",
+			"gitBlob": "4077e9cadc5a562f7ba8cdba02404f1f6014a35e"
+		},
+		{
+			"path": "src/vs/editor/browser/editorExtensions.ts",
+			"sha256": "16dd965e131283e37f0fbe6a431825c8f6d8f0de8f9e182ff2dfd02c16af9136",
+			"gitBlob": "d5961dd4f1e5c461d6c3b61bd41fa81721c16093"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/atlas/atlas.ts",
+			"sha256": "a20e8cb0df07edee70f64c13d86b91c2c5d48436eec63ee7cf759bb51aeedfab",
+			"gitBlob": "7ef9da7d5f55c234f6fc3c980c66fa2bc2cfb22c"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/atlas/textureAtlas.ts",
+			"sha256": "b7f34a37f150bf9b2ab83977ecbc25098fef806c9cc76e7fc299d34cec02a759",
+			"gitBlob": "13127f80e87734858b45d16bb17ddfdcdce79b0e"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/atlas/textureAtlasPage.ts",
+			"sha256": "a483aaa44f9314c44849d2f488ea7e3b7d4c43f8b08cfe7154bd34559d1533a2",
+			"gitBlob": "1548f772e88bd002aa01ff38093c2aea4bb44a6a"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/atlas/textureAtlasShelfAllocator.ts",
+			"sha256": "22d991ac4284d233cec139562dfe9cd96f822b3ae42ffbec0feb2adeb6f9373c",
+			"gitBlob": "c22491a5f1cf596488308fd8fc93194e9ff5e408"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/atlas/textureAtlasSlabAllocator.ts",
+			"sha256": "5930a0026f9fd81d0a8d92fc4337defc568030ca3071dd36a895741c8e8f2b4a",
+			"gitBlob": "e6340cac982da0b683a538f5b184d7e33934e205"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/bufferDirtyTracker.ts",
+			"sha256": "61f21bf6dec282aaf93053206999bad5588e49a45dfbb878f1c54fde01a73943",
+			"gitBlob": "58c9f8c39c25eee266ea694ae4d4090a31c36901"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/contentSegmenter.ts",
+			"sha256": "78b9d483e42c05f9d90bf7a6bb7aa737b9f664111aa9699c92b5febdbb16973d",
+			"gitBlob": "11675480a13c25d9c09627cb99b2d1aae300ece5"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/css/decorationCssRuleExtractor.ts",
+			"sha256": "b15d0a79b5cf4a1ff7250f539e4c1b0798d70b343edf398021bbde6a660e3f57",
+			"gitBlob": "fde2973503e39b0a698f39657e370fa63b9189c0"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/css/decorationStyleCache.ts",
+			"sha256": "756165be0ac6f9dbfae7be93ad76e61e8dea2382809fdb327ae05cf0e056beba",
+			"gitBlob": "9a2eea56e1ab3321d655669f3497fcdc6b09a068"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/gpu.ts",
+			"sha256": "ec238d2b7c61533f37a36516e6f16e9ce86d8a571e4b15c5ae157c748bef6ec0",
+			"gitBlob": "7284d275c7693d548e33eccaeed6613f8bb5b735"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/gpuDisposable.ts",
+			"sha256": "f7d502cf91543c6f0615392e9050af77d37065bacb5b4d13c4ad2643aa191f1e",
+			"gitBlob": "875525be3ee7beac2f752b8128a36e170dc0e64e"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/gpuUtils.ts",
+			"sha256": "5b8d54e0dc33728fe0f68d43cdd6b57707838f891d626612886bfb542317a668",
+			"gitBlob": "4647d8adc332993d644ceef2fb4bb8f9efb383a4"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/objectCollectionBuffer.ts",
+			"sha256": "b5e01b7c609ad8dc98e5aa2fd87ebbfdc62c0f3231dbe5eba5988ae74c38ed4f",
+			"gitBlob": "9a918e1abcbcfde13b4a306552dae3977ef516ae"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/raster/glyphRasterizer.ts",
+			"sha256": "de1242a040abde42aaf7bad34b960c85edf1a487591946598f923326a5ec1fcd",
+			"gitBlob": "0f56c94fd0b462071d2d849b79904c07d354aa65"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/rectangleRenderer.ts",
+			"sha256": "0e9f6b544615219ff8cee3d456f44da775bf8f6a52ae608c70bdc692e8858605",
+			"gitBlob": "09e68a80be8e2fd05bab0f9a587d55cdb0cc2219"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/rectangleRenderer.wgsl.ts",
+			"sha256": "c0a44eec283485a5947e66fe1d80b5c891fe9ce049f5ff99d27cec562be39dca",
+			"gitBlob": "44865c932a7a8f4afa84a7be30d7a88cf9bbcf0e"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/renderStrategy/baseRenderStrategy.ts",
+			"sha256": "60e2bea5bdaf9adb3cf1387661570b8be2a5536ffd90afeada1f80d6b32900d5",
+			"gitBlob": "b5d9fc895ccbbfa15032fa497756f43df3e0e647"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/renderStrategy/fullFileRenderStrategy.ts",
+			"sha256": "f4bd2a60245cb5f17813be13114186c4d8bfaff01640fcd2e30690a8bc1f8d7c",
+			"gitBlob": "e2b8cb5f92f1e8b6e59b9f3e0b34506ed70980bf"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/renderStrategy/fullFileRenderStrategy.wgsl.ts",
+			"sha256": "ccd10bf30a285b24501ec8a27c8198a521547c9c9fc6abd334385baaa2cc5643",
+			"gitBlob": "0e105241f11fcc4931416c552d80a22d2d4f4c65"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/renderStrategy/viewportRenderStrategy.ts",
+			"sha256": "50c3a051136b83b18e82a00254a5bc02451613a6a84aa777ece4590078a0c092",
+			"gitBlob": "bfb1eb6344927869eb442f03e312d0ea6892ef27"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/taskQueue.ts",
+			"sha256": "4818aa246ff4a3fc7abd3a7e16d809a0a41a2e482c4092ebbd9f5c099b30d3eb",
+			"gitBlob": "7d7e7318900ec2b519ed9e7fd819f7ae7011ad28"
+		},
+		{
+			"path": "src/vs/editor/browser/gpu/viewGpuContext.ts",
+			"sha256": "afcca9cdd8b5efd6d649b3e63af447cdb065f3392016e72a7a589ca10099caea",
+			"gitBlob": "dd6eaafba53ac54879a54a81c7f0e56631397528"
+		},
+		{
+			"path": "src/vs/editor/browser/services/abstractCodeEditorService.ts",
+			"sha256": "2892a3f801ea818c7b5efefb119d127dd522e40becf169ca0fec737e1d828394",
+			"gitBlob": "abb76fe6ebfb51e7e99c7e92b464ce9cf7392ffb"
+		},
+		{
+			"path": "src/vs/editor/browser/services/codeEditorService.ts",
+			"sha256": "7b717cb3f1194deba1331e92b992abf86c856bf4580ab3c8915bc145286f40bb",
+			"gitBlob": "570d91f6c2f0449d38300d698ad2fa216e7f4ac3"
+		},
+		{
+			"path": "src/vs/editor/browser/services/contribution.ts",
+			"sha256": "6fe2c811b8123be7f167bb24e8153150b7cb119198b9d231249bd8af326ee32d",
+			"gitBlob": "cce0e3719d7137e614ef977eff52ef70f6c64d2f"
+		},
+		{
+			"path": "src/vs/editor/browser/services/diffAlgorithmRollout.ts",
+			"sha256": "ac373c9946f0da89333571a090d57505d8b9a3f55f8b0a9913623d864e40a710",
+			"gitBlob": "9e1d10e53c1a44bb10814b47f872036995d8f2a1"
+		},
+		{
+			"path": "src/vs/editor/browser/services/editorWorkerService.ts",
+			"sha256": "ada2aa4a34575be9d5b5b9926bf180387823cead5c1597ef110c8b39140eabb1",
+			"gitBlob": "7e68b4825fd176900a9f27bda9bc07d9fadbef7a"
+		},
+		{
+			"path": "src/vs/editor/browser/services/inlineCompletionsService.ts",
+			"sha256": "b8266e5ab8c35b2725c5727c52b6b7026e40c54aca9421bbbd5449d272331501",
+			"gitBlob": "8e76044d6c09af77419a9894c2a5bf4e77c1f2f2"
+		},
+		{
+			"path": "src/vs/editor/browser/services/markerDecorations.ts",
+			"sha256": "c160fa781c17663be1fc5e226444687dbabebef3b1c0d68438be87fdb9e4891c",
+			"gitBlob": "cfdfd167fafb2825de7992ee3d8420ca4f12a522"
+		},
+		{
+			"path": "src/vs/editor/browser/triggerInlineEditCommandsRegistry.ts",
+			"sha256": "784988437da6414e48ed900593c2ff49fbacd4a600d3fbff592d4b8281c775e2",
+			"gitBlob": "21cd1c5fe1d29013555082c828cc9b4af0fb1ad3"
+		},
+		{
+			"path": "src/vs/editor/browser/view.ts",
+			"sha256": "189e97106f3bd9cc4e76be83404dc5af9b6a01691c15fe79b49df2709b0a8b4c",
+			"gitBlob": "2210217684acc380a500f28e8517a71f776a03c6"
+		},
+		{
+			"path": "src/vs/editor/browser/view/domLineBreaksComputer.ts",
+			"sha256": "2172a64c9dc974e339744160a67eeee5d524c1298c385a3dd77c5c6cb1783db6",
+			"gitBlob": "2f9776400d5f7e01f8608c22c282d27540a970ef"
+		},
+		{
+			"path": "src/vs/editor/browser/view/dynamicViewOverlay.ts",
+			"sha256": "334b8d784b161661c8377773d9fe7f801449a01c657a6a927c695a19e0f5265c",
+			"gitBlob": "048e76445fb20b70936cc8d77ac90c33b1a8b32c"
+		},
+		{
+			"path": "src/vs/editor/browser/view/renderingContext.ts",
+			"sha256": "b2f7d282edd2f9069d9fac9de9998150f25d35473dd8b7d1b03b9cd7360dc914",
+			"gitBlob": "d79fb2b3a08321039fa851efeae57ce3ba255c49"
+		},
+		{
+			"path": "src/vs/editor/browser/view/viewController.ts",
+			"sha256": "141c86256a0929f0fd1a8b466a6ee56d477fab4a5bca5063a8c55ee8d0d6a2fe",
+			"gitBlob": "230985bc17e02ab6231df2a07fc0c906f66008d1"
+		},
+		{
+			"path": "src/vs/editor/browser/view/viewLayer.ts",
+			"sha256": "8e8fc4f816931648bcae1ebb01cf8aa67d723311f2f78bd67b649c6ef74e92ca",
+			"gitBlob": "1a20b814445eef8db603ae8af678cd745f670242"
+		},
+		{
+			"path": "src/vs/editor/browser/view/viewOverlays.ts",
+			"sha256": "b3671e31e37b7dee548650b1b944d9dffde9e67d1223d6f36ed616378c2e300b",
+			"gitBlob": "e1394516b2c72d702440829ba86a0161da980b03"
+		},
+		{
+			"path": "src/vs/editor/browser/view/viewPart.ts",
+			"sha256": "920c845a3ce6016a36f2f4762e962d9fa22c31055d6a60e1639bba9f16cdc280",
+			"gitBlob": "1009c8e7ca0c446b8c5a8575abf3f4b4e0c76f07"
+		},
+		{
+			"path": "src/vs/editor/browser/view/viewUserInputEvents.ts",
+			"sha256": "aa967f421f753eac20555515e15ea89a235c9c4052afe9c8b0b541690d637c2f",
+			"gitBlob": "817af6a30fb6eb7d76d540aae7c3a67a964f221a"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/blockDecorations/blockDecorations.ts",
+			"sha256": "795543808d121a64a52ea106d8268ad0cf58747be43d46b4236b0eaec261e360",
+			"gitBlob": "7cd7ea0be4cd87774727a711f769715a320fdba0"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/contentWidgets/contentWidgets.ts",
+			"sha256": "fb95d0cae455ae44b0254f5b57dba380ffd2b612501059d3faeab2770d330103",
+			"gitBlob": "95773f20f412c7c98187af2b256950924fafe1d1"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/currentLineHighlight/currentLineHighlight.ts",
+			"sha256": "74e10848de7ea076230aef844110f7471326581178a4f56bab2792c9f5928596",
+			"gitBlob": "56143c6a32cee93855f2789a6c8329b93f709d1a"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/decorations/decorations.ts",
+			"sha256": "1fc2da67539b77d96135caca0a187796d6780d81764efac169995325613a4430",
+			"gitBlob": "802e7be2605e84c5c1cc7317f04324d9f8bb62fc"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/editorScrollbar/editorScrollbar.ts",
+			"sha256": "a1e42dc51f9f3d414e3efec87f1fb5ca2c7e4b89733914c3897daed32fdb832d",
+			"gitBlob": "816dc313885dc7ca232c1458cb07ed609846ec02"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/editorViewGpu/editorViewDecorations.ts",
+			"sha256": "cbc5650a00a5abf884d0453214915821ed426a5b093bacdfb4513f87729b143f",
+			"gitBlob": "09635e4a394a0102c2667a2c43dc51b9be7a223d"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/editorViewGpu/editorViewGpu.ts",
+			"sha256": "bb62278909fcd768ddbef7d24e8cb36a482a4f7fe8e5d4738a9f97f44126969a",
+			"gitBlob": "30dad1086d66977f2f47d4c0a617f0342a4c96bb"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/editorViewGpu/editorViewGuides.ts",
+			"sha256": "7e11f2845856d258e01f762418b79400d4637b3c07ab83792681bd7d57a6f10e",
+			"gitBlob": "ed39ca5a5d47764fd1e5367e1977f3159177c814"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/editorViewGpu/editorViewLineState.ts",
+			"sha256": "6ade93f811ee4edc8c5c965925f37864c9f45d677a90b81b279af3f09277839a",
+			"gitBlob": "bc15d721efefdec20104e1cc8ceea1d4c69ad14b"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/editorViewGpu/editorViewMinimap.ts",
+			"sha256": "abf896dc203df8e974100770aaf1d6edfd07cb0c35329b3950ff3459d25cf2f4",
+			"gitBlob": "7dbc832efbb3bcfd214249b242b280dea037ee9a"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/editorViewGpu/editorViewModelSync.ts",
+			"sha256": "98fbd5b3294c1c4ef23034ec6f19216b49be0ffe72f56609ce70319f638edbd6",
+			"gitBlob": "be42ad6426aa94a4a23d4fd395cdb7959421b0cf"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/editorViewGpu/editorViewOverviewRuler.ts",
+			"sha256": "2fa2b96cc44f882cff7577dfa58ade26508fb5b914dbfd28f273976bf3f89f6e",
+			"gitBlob": "f66c147172f0d4b303dd2b6c5d2f5d91331a086e"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/editorViewGpu/editorViewSurfaces.ts",
+			"sha256": "00877f7fd884ea4b1a1cb6031485b43c36eace88000ce63ffe1e28cc21fda365",
+			"gitBlob": "1fcdd9dae8882dc884d95ac846ff689ef9d39cfb"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/editorViewGpu/editorViewTextStyles.ts",
+			"sha256": "b43dd6861de0830f697d51c4ce93531882180cba3154263a4bdf5bc2df227ff5",
+			"gitBlob": "1002d211d46b8b1ace6c055e8f6830d97a650832"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/glyphMargin/glyphMargin.ts",
+			"sha256": "a437e5c77e308c5e8684f0d4db5715ce058485de26cc024ad15d5e66298652bc",
+			"gitBlob": "3d1243a848a68577d485082d6678df0cf2a667e7"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/gpuMark/gpuMark.ts",
+			"sha256": "00c87346cb4cc8a726c9019c1ddf428c83408c39929d1f3ebcefed20333d3e03",
+			"gitBlob": "733cd8e681a0cb4c4ed0ade5118ed33a5bae1480"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/indentGuides/indentGuides.ts",
+			"sha256": "448ae6478f56c13972ad29ad6f63cf84372a7af1953ee81c16352367f613d8c6",
+			"gitBlob": "a140386e6ca4780381b719f7a671f3987632e251"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/lineNumbers/lineNumbers.ts",
+			"sha256": "2c11ebb6d70a2a10011212008721b23edca2166a45a0da1a890bf38d5b11a139",
+			"gitBlob": "53ea5df223966f92e7d2ec8e6959677894926481"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/linesDecorations/linesDecorations.ts",
+			"sha256": "e5ada206f3ff572f396ee9396ffee756b56e432bbb333aabf2ba9354cc9ed13f",
+			"gitBlob": "2c1b1e495f0550d41b19e35f3b79f840cb3ed9a3"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/margin/margin.ts",
+			"sha256": "a9ef3fce2c283301a3379bdbca178a32325b29082ed8051752525ae48153a364",
+			"gitBlob": "2edbe484f7077be8a3003ae116ef43c701367151"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/marginDecorations/marginDecorations.ts",
+			"sha256": "3cd450bc3f17b6dd630c8592cde24f8c8ba8e9870e648545b95b762e8f74fc1e",
+			"gitBlob": "7b814dc89a5e43610a5133083350907da4d5232b"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/minimap/minimap.ts",
+			"sha256": "1790abfcee9abdfc59750af24840cf10f4d7af4b672f64a627eddb33801ffb94",
+			"gitBlob": "b9d8bc3f2d4ad1a30af9d986cead339aec84494e"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/minimap/minimapCharRenderer.ts",
+			"sha256": "05162e55285de0031d99122c734763fa5fd3901209b87c955052af4768d35f3a",
+			"gitBlob": "8f6f9fb1ae26102cf0428df3e4a614033cd49118"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/minimap/minimapCharRendererFactory.ts",
+			"sha256": "534c27267294ab3fbf3372a4bdc6fb14dbf89b30a245c4eed03fb18efef33272",
+			"gitBlob": "36846f1203b9c8052f8cfec74d38b97bb5b6c7be"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/minimap/minimapCharSheet.ts",
+			"sha256": "b879857381c13a9103f026c74327c146e930c7411a4fc5fa0f186f3a347f55ac",
+			"gitBlob": "cda6dc9e7ee56310f51e58b4e45828daae17d7aa"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/minimap/minimapDirtyRows.ts",
+			"sha256": "170bf02d7ca1d6f3b6bc628d9a1d9ad200fb379df9fda3c8608b834e278db341",
+			"gitBlob": "8a4782411e9252ee6c01799559af9f0031311978"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/minimap/minimapPreBaked.ts",
+			"sha256": "cd0b7dcbb7277ba3ede8467c3b8814dcc8b31888a4a5c2f204c8bdfb54b04858",
+			"gitBlob": "a9b5738be6defb59839b9a594f008db94fb1d029"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/overlayWidgets/overlayWidgets.ts",
+			"sha256": "aecfc70557534e9649bc328e0a63f981b8af2beaf901bd970eccaa7c0522fbd3",
+			"gitBlob": "4e919762ce4d3dcaec0ad3a76be41a22aa169bbd"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/overviewRuler/decorationsOverviewRuler.ts",
+			"sha256": "7052847763daaeeb08c87ba6b9322ec1292260a3ac5758ddc8236661c6e82388",
+			"gitBlob": "9a6da85e9281a8324a6d367c40b6b81eb4c879f9"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/overviewRuler/overviewRuler.ts",
+			"sha256": "ffa40316b051bd042edc1cd98bf538b79ff1ac268565b83e4656f48e73f2b4d2",
+			"gitBlob": "2c9deddd77c68cfc86902eb8ff6769aa18e957e0"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/rulers/rulers.ts",
+			"sha256": "e646e58e345c59dd6d3e0b79edfb9677c0d9c1f2c3bc2a7a4a430d696485f472",
+			"gitBlob": "cb67b702704ebe80f3849e725415ffc93e07a473"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/rulersGpu/rulersGpu.ts",
+			"sha256": "a63303b2df70589a26586f3b1367ab149b7037b0c9b66e1f9ce863db4b117aeb",
+			"gitBlob": "af0b20eb9a78d0fb3a1b29235b3b609fc14939ee"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/scrollDecoration/scrollDecoration.ts",
+			"sha256": "ff5c359956c25b0077ebd61e443cc85c39ee919611f20e31552d7f8142a2d99c",
+			"gitBlob": "a703acd26c2c0177f81ea8ebc36af04dc338aa41"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/selections/selections.ts",
+			"sha256": "4c36aaa9ac0e7deca07a2f66576809013df2d4b0d02f0ada8dda03da91804be6",
+			"gitBlob": "a882f80f4f1429610d719c96c1d761ec06e7db09"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/viewCursors/viewCursor.ts",
+			"sha256": "d7642c6f6910ff64f1deba089c14c26dceea17abd00eb30695a0695f5d0382a5",
+			"gitBlob": "f4e4f95e86cff6950e539cb4d3306567cf413e0d"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/viewCursors/viewCursors.ts",
+			"sha256": "b4f2e15e8600c3cf188b35bd3f99a0c8912046dd7d538f3dbb2a22fa6ffee1eb",
+			"gitBlob": "d3fd3861bb22013f1091b48b00bf4e8723e54f3d"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/viewLines/domReadingContext.ts",
+			"sha256": "4a11a0a5bc68b9e9f78ab8866030c3ae06db3316daa0119f2974592de60a5ff3",
+			"gitBlob": "c336dacbcf76da02223dea17e294222eb4cdff5f"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/viewLines/rangeUtil.ts",
+			"sha256": "9eb603fc9f3cc41cfb4a84424d083f88f904de34de2f81b03d5b85a0c8323c41",
+			"gitBlob": "50e3c4bfced2bfdd673ee6bfb985c741a46a54e1"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/viewLines/viewLine.ts",
+			"sha256": "4ccd8f26886a8858139ad8220597e77052461a12c7a3da43d24556e4189c0ff9",
+			"gitBlob": "01554dfcffd6c1d862b0bec0fcdcefff8aaf4e2f"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/viewLines/viewLineOptions.ts",
+			"sha256": "067c7ba3fe1a9cf2568a8e0d0a56293ffe4a37b47d0c29601acc6fe228d51c83",
+			"gitBlob": "a2bbdab9ae3f8424166986f9e3db6d62d4c58cfb"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/viewLines/viewLines.ts",
+			"sha256": "56cd01bc07e868a75431980a5d9d9d1b053f19921b19befd75d41d53e87294da",
+			"gitBlob": "10f3080482c4c9e380c55165bd4d7420f01e2b0a"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/viewLinesGpu/viewLinesGpu.ts",
+			"sha256": "19f14612cefbaf8c5c4e151ea686b895014984bf37b7812181751fb61b1e32f4",
+			"gitBlob": "052ec1a9e4f58cc9ea4714c6affc9363de339521"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/viewZones/viewZones.ts",
+			"sha256": "9cb62bb235e89f9432515ff1739987a776f2bbcf4f7819087f01373a7f0e2c77",
+			"gitBlob": "d26309116ce16207e621fb1f121f3ea10baf040e"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/whitespace/whitespace.ts",
+			"sha256": "855fa812f26a33164c2d1c080e52ec31d7c13ee35cbff7e2bf80d459ed892c49",
+			"gitBlob": "a6322d1b9b880a570a5695e7e86e005c25835e53"
+		},
+		{
+			"path": "src/vs/editor/browser/viewParts/wordWrapIndicator/wordWrapIndicator.ts",
+			"sha256": "191a3f4e7eec7d68dc93d16f6133bfce67e724a39fdfc878430007dd43e75c55",
+			"gitBlob": "eb67fe4a28445b84a196822d56c2a7e1905f6888"
+		},
+		{
+			"path": "src/vs/editor/browser/widget/codeEditor/codeEditorContributions.ts",
+			"sha256": "3cd98c20ffa0e0f691c38ecd30723240ee91536e2a542bde83e65c2d412ebb99",
+			"gitBlob": "93d8ed040f87ef0bb32a10e7f9c7c1ce1206b2e4"
+		},
+		{
+			"path": "src/vs/editor/browser/widget/codeEditor/codeEditorWidget.ts",
+			"sha256": "1e5743e098cb8bb0d968aa3b41b102b62b5ae31d1a653c3b83bcafaea174e5be",
+			"gitBlob": "d0c53334469428337207d32e7ff30c39b89c7039"
+		},
+		{
+			"path": "src/vs/editor/common/commands/columnSelectionPasteCommand.ts",
+			"sha256": "99fa1de692edac8052fb99ec5ca0eed84ecdd6a186876d6a88ec52c0f08425ec",
+			"gitBlob": "ac6b16c5e2bebe320fc994fd73bb93414532ca08"
+		},
+		{
+			"path": "src/vs/editor/common/commands/replaceCommand.ts",
+			"sha256": "d5cb017cfdedcebc01095dbdfe9bbddb0f5a5aabce16297e2b09c20a884ce4aa",
+			"gitBlob": "5836aadf7ff072e035e271a1b4a4f883ee7db3c9"
+		},
+		{
+			"path": "src/vs/editor/common/commands/shiftCommand.ts",
+			"sha256": "058f33f0adcc87b7b45d64e4505ec9d16f2ff104c80169deee1580ee93c1ff56",
+			"gitBlob": "aa10151dedcfc3c0d23f404b67fac5da0cda9c43"
+		},
+		{
+			"path": "src/vs/editor/common/commands/surroundSelectionCommand.ts",
+			"sha256": "20c6c25cc2a09d1f1ac99c2f4abca6e67627f927af1127cd372039db00777a1d",
+			"gitBlob": "cd0c0aaa25540a3842bdd120acf7ad980dcf36b6"
+		},
+		{
+			"path": "src/vs/editor/common/commands/trimTrailingWhitespaceCommand.ts",
+			"sha256": "4ce03e5a5491a86b0b5025f0f5e805fe66680d05e18a5a3b4d480e5815040c59",
+			"gitBlob": "23e3f6123737705c87955ff310263c3d2ea76c76"
+		},
+		{
+			"path": "src/vs/editor/common/config/editorOptions.ts",
+			"sha256": "85898e36c0577113aae72d0e21a448357b95e65440fd527e2cd7421cb656fd3b",
+			"gitBlob": "dd94010cdd9719079a5a2814d92ee3d4610e4ba5"
+		},
+		{
+			"path": "src/vs/editor/common/config/editorZoom.ts",
+			"sha256": "d0699e5bfe615838436f5e1fb2931a69518ce607bc00e4cb49861ef43f574658",
+			"gitBlob": "03d4276e2f6d5a4ec08f212ba9b29ac3ec43432a"
+		},
+		{
+			"path": "src/vs/editor/common/config/fontInfo.ts",
+			"sha256": "2c25660d357242dbe90be0db4d7b1022ff4898baa722a689cb378cb8012ee74b",
+			"gitBlob": "32122bbd7c941c10c7b265da1fdd651b1fd4cabb"
+		},
+		{
+			"path": "src/vs/editor/common/config/fontInfoFromSettings.ts",
+			"sha256": "83355a1662c6eba8bdfeaaaa69e56839b1fd6d1d61088364900705e16144788c",
+			"gitBlob": "1da693947adcb1b3c11da31f2e0ada451e80e559"
+		},
+		{
+			"path": "src/vs/editor/common/coordinatesConverter.ts",
+			"sha256": "7b1d1e7b10a4538a6a8ec25727b3c36aa41cf5f2c75518cf33da2973c7cbf0da",
+			"gitBlob": "dd7cd41995d806b5cdeb88cc144c58a0270d89ea"
+		},
+		{
+			"path": "src/vs/editor/common/core/characterClassifier.ts",
+			"sha256": "892ad85d50589b63516d5a2d9a6bf07f6104f299f2d0e112b29063cb192eb0eb",
+			"gitBlob": "595d08818f12bd4ae5456378b5bea1e1a72f8bb4"
+		},
+		{
+			"path": "src/vs/editor/common/core/cursorColumns.ts",
+			"sha256": "ad77ad13290b47a1102d567a762d6fe8cd7bb7ae4e1f3b5ae0f2338939679702",
+			"gitBlob": "1d84b8635ccfaa28d6baed4adbfa234baa1a0ce3"
+		},
+		{
+			"path": "src/vs/editor/common/core/editOperation.ts",
+			"sha256": "0e9f593191a2a56d0274d8aa9223c931a8921693dcd26263b62cac894402456b",
+			"gitBlob": "047330dc2ad1bd6dd2999a92f726deda404b4172"
+		},
+		{
+			"path": "src/vs/editor/common/core/editorColorRegistry.ts",
+			"sha256": "8db1c643534dc7946b68a3557b4b37c1a6bf2cb86cbc0160d382aa940c8ead55",
+			"gitBlob": "b2cc5a42078968d6a3ef03653b3c9961d487747c"
+		},
+		{
+			"path": "src/vs/editor/common/core/edits/edit.ts",
+			"sha256": "9b096c65afe7063ed99baae4d865a89a304867331ff1594baa2c853246ef8e6a",
+			"gitBlob": "23c1597bbb2a618d7205f9369e7e02c80c357151"
+		},
+		{
+			"path": "src/vs/editor/common/core/edits/lengthEdit.ts",
+			"sha256": "f330cd8ec72768e560f11412ee89168c82024a837f6e8b670d8b5c7e3f0bfcaa",
+			"gitBlob": "bf12178180fe623c2f2c5f4c95311e9be0b6a36a"
+		},
+		{
+			"path": "src/vs/editor/common/core/edits/lineEdit.ts",
+			"sha256": "023c463a25176513b164296afe779525dacebdd7eaf9c5b586d1171eabf0d744",
+			"gitBlob": "21ec40dff28df2d84a4f766073168380024d861a"
+		},
+		{
+			"path": "src/vs/editor/common/core/edits/stringEdit.ts",
+			"sha256": "fdbf4c9cb2629b03c102393e3c6c06937b4823606fa5ad15876a56c5e0d20bd1",
+			"gitBlob": "279006a2941ee0ce95eeaa6f9be15d69bd16586c"
+		},
+		{
+			"path": "src/vs/editor/common/core/edits/textEdit.ts",
+			"sha256": "7e431ed1c83436dc917b95c635c9242a42bb07a9551eb4dd0d37354c57d3f71b",
+			"gitBlob": "fe9b52b1afb20ab7f330f23923d2dda5b478db27"
+		},
+		{
+			"path": "src/vs/editor/common/core/misc/eolCounter.ts",
+			"sha256": "68dc95ff9dfef574ef28d18a6100bc13c7632c2cc34d738b5449a7eaf08d7d46",
+			"gitBlob": "f37989cb442c1a19d267d229eec092dd3b0cb506"
+		},
+		{
+			"path": "src/vs/editor/common/core/misc/indentation.ts",
+			"sha256": "a4ac04486cfcc5fc56af1418ef370f3ec263d7e3d0d06f13eb9ead44d74cadd7",
+			"gitBlob": "5e6462f8649ec8aab6c89e818422194aac53bc9a"
+		},
+		{
+			"path": "src/vs/editor/common/core/misc/rgba.ts",
+			"sha256": "e665e696b838464a1a7cd011f3b696ba66f98feea61b2c49785496cd12ee4919",
+			"gitBlob": "006c7c7048e9c5cf25b154df4d1e2363a9515fe3"
+		},
+		{
+			"path": "src/vs/editor/common/core/misc/textModelDefaults.ts",
+			"sha256": "a7560657484037cf92ebc7d165d589ec21322ffc34efeaf96b1e2edf72e723ca",
+			"gitBlob": "cb0150baacfbddf6f63022a98f3a6270a51d84b5"
+		},
+		{
+			"path": "src/vs/editor/common/core/position.ts",
+			"sha256": "b69aae3ba93326bba1bab591cba8d59cb5314f95d81ee222237c0a802bc1d6c9",
+			"gitBlob": "713362dd70b444e92c05f0b91d4c4444d0448d21"
+		},
+		{
+			"path": "src/vs/editor/common/core/range.ts",
+			"sha256": "6fd33470d628380712d7162369f89d5aedeac831639f6d909bcd6892b272bb95",
+			"gitBlob": "b42088e53a10e0b9a8acf3babb4d91b9f5cb8052"
+		},
+		{
+			"path": "src/vs/editor/common/core/ranges/lineRange.ts",
+			"sha256": "253dcefaf8a2fd0cf5bf088ca1e58e08391f6ab47d366da07760e7e8423497fc",
+			"gitBlob": "518dc2f824dbb66d88b89f2aed572179b6d9330b"
+		},
+		{
+			"path": "src/vs/editor/common/core/ranges/offsetRange.ts",
+			"sha256": "5d0361037e2575d76242532b65ab4fed292b97a9405adce1d712b7283b02462d",
+			"gitBlob": "72d116282e2e629873eb4b13bbff1495c7a529e4"
+		},
+		{
+			"path": "src/vs/editor/common/core/selection.ts",
+			"sha256": "b42866bc51ebb7889275eacb12a993603d020ff80569b957d6e07c5002acbf03",
+			"gitBlob": "4dd6c645c47aa7d801829cfe821c0df851f59f9f"
+		},
+		{
+			"path": "src/vs/editor/common/core/stringBuilder.ts",
+			"sha256": "7876d058a0eb295b58e4db93728de2a8ad6380d70906245540e2795fba81c494",
+			"gitBlob": "4231fba27fa7655280272939eed0dae3accb2926"
+		},
+		{
+			"path": "src/vs/editor/common/core/text/abstractText.ts",
+			"sha256": "294f325a883a1c975b4a3d74b47f674737decc97110eb1dd390b5c8ecf81326e",
+			"gitBlob": "eaa67df3acf1eb11798fdb716d12f7609d52b727"
+		},
+		{
+			"path": "src/vs/editor/common/core/text/positionToOffset.ts",
+			"sha256": "b3b49de339b45b8bb5325f2a00bfbb6eaf57dba0091519d71c20d7059c8740c3",
+			"gitBlob": "07447565fd66d6e54a745c85a7b9ed7c3058cf62"
+		},
+		{
+			"path": "src/vs/editor/common/core/text/positionToOffsetImpl.ts",
+			"sha256": "3f7103f363008590098b711e7dc61265e751737c1be9d1d210e521243fa6920a",
+			"gitBlob": "dfb30ff65da9c845b4b4c8e22dafd7cfc83ecade"
+		},
+		{
+			"path": "src/vs/editor/common/core/text/textLength.ts",
+			"sha256": "e7211178a7c868576da3be0babd505d4672bbcebde8754bdff0a1fc76be22b26",
+			"gitBlob": "e7bddd370d3012a715a52af5e46e872b8ea3e92b"
+		},
+		{
+			"path": "src/vs/editor/common/core/textChange.ts",
+			"sha256": "8dd65438aec840a9f58458b7cd7f71a11f14c70488df45d5480a9a43800cb64c",
+			"gitBlob": "43925f181261a2fb02284a5283f402616f43f711"
+		},
+		{
+			"path": "src/vs/editor/common/core/wordCharacterClassifier.ts",
+			"sha256": "ef7830423d9bd56face300301120fb27259fa41916a61e7b6aeb5d66951c8c87",
+			"gitBlob": "2ae55681cbcbc8821c8001f2af8b852c08f580d6"
+		},
+		{
+			"path": "src/vs/editor/common/core/wordHelper.ts",
+			"sha256": "7cf6d05414fdd1aa3a0eb0f74331b78aa76c850567bec99ae180614ef1411d2c",
+			"gitBlob": "441857a6e43ad29b3aa5f1e6d32181e0c76dd916"
+		},
+		{
+			"path": "src/vs/editor/common/cursor/cursor.ts",
+			"sha256": "5a786bf7c2309dd3c2dd71317c3c7bba0b6a9c17ceae94d986ef8f0f19a3bd29",
+			"gitBlob": "93634d995fe7cdf602229a2523e4f6fa9263974a"
+		},
+		{
+			"path": "src/vs/editor/common/cursor/cursorAtomicMoveOperations.ts",
+			"sha256": "c6a4d914ee61e04f8d6cc89dfafdbdd3d9a2c93830af0bcb2d2399fd45676cb7",
+			"gitBlob": "6b2c9cd1f8768a3cc23cf707159020b5d8a52317"
+		},
+		{
+			"path": "src/vs/editor/common/cursor/cursorCollection.ts",
+			"sha256": "64237df92f27eb889a5b62da32f6f84fe08fd1c8a7714c93b746a7f26ee99353",
+			"gitBlob": "ae1f4b6ca15d2808a8912300466110d526c64eb1"
+		},
+		{
+			"path": "src/vs/editor/common/cursor/cursorColumnSelection.ts",
+			"sha256": "4c80acdbd72c53bc8495bede97cfd3f4a79af175ee88c6feb1316980f078b0ba",
+			"gitBlob": "eef55621902cb74891514525c9e3817238292190"
+		},
+		{
+			"path": "src/vs/editor/common/cursor/cursorContext.ts",
+			"sha256": "44c6abc9d0435c7f2fc43ef092532509e59ff7c53157e4c3ede8f1de15ee76be",
+			"gitBlob": "01e77928fcfe98e40934e864a32ea52631ba4995"
+		},
+		{
+			"path": "src/vs/editor/common/cursor/cursorDeleteOperations.ts",
+			"sha256": "a969af06b4adf17202497e2b6c5414fa646d49a6d37b533e523b1475e55255be",
+			"gitBlob": "e535484ab5b7573a62af7c637aeb9fc5c2d36073"
+		},
+		{
+			"path": "src/vs/editor/common/cursor/cursorMoveCommands.ts",
+			"sha256": "8847f06971fec13807a51e0eef35434d1b17c687301010ce26260080831f96fd",
+			"gitBlob": "d3183d48af57cd868977503597e91c85eff5cca8"
+		},
+		{
+			"path": "src/vs/editor/common/cursor/cursorMoveOperations.ts",
+			"sha256": "5f9d930d83395050bbdddb84e8f2519a06f43700bbbb29a93cbb72bd552532f6",
+			"gitBlob": "0a6617fea41ff1d43a13eaa923fe0bca289885ba"
+		},
+		{
+			"path": "src/vs/editor/common/cursor/cursorTypeEditOperations.ts",
+			"sha256": "8a25b5d8eae4819123e87bc1545976722accc0694388c870b064bc390eaba2ea",
+			"gitBlob": "e8a357a4a4cc20bb25145793a52ab7fd2da35f8d"
+		},
+		{
+			"path": "src/vs/editor/common/cursor/cursorTypeOperations.ts",
+			"sha256": "f9fbd353741c6f08bbc2e37a0bacf44805a7148c6ad7aab02e96e3f841fbb41d",
+			"gitBlob": "e84032e6a47810218a89b94b0a8e625c71de06c0"
+		},
+		{
+			"path": "src/vs/editor/common/cursor/cursorWordOperations.ts",
+			"sha256": "119d21b91afec5d35af1d1ec83951959170222cb0bb625c8e6e3c877ed97f5b6",
+			"gitBlob": "4b7cd34e541e205b1d005cab0a355c92952a1109"
+		},
+		{
+			"path": "src/vs/editor/common/cursor/oneCursor.ts",
+			"sha256": "daaaad723fd72efb7436e89a1c746e9eb393967192336d5a7b5b36d9dc5b6ffa",
+			"gitBlob": "17bdb4e69e0241657416e2199b06001ec9483f46"
+		},
+		{
+			"path": "src/vs/editor/common/cursorCommon.ts",
+			"sha256": "5cd2967540a5658c232375f39be1b73ea44714a04e2218238c6d21b52c6ae57f",
+			"gitBlob": "d7e56a22fa2ccdc133559c9db65bed7a512524e1"
+		},
+		{
+			"path": "src/vs/editor/common/cursorEvents.ts",
+			"sha256": "467224e74062990c813eed7b354a3c328b1c989eb765a49ec8c1efed9e977b11",
+			"gitBlob": "56618a54de4e3751917c4dc887bc4ec18d89b13f"
+		},
+		{
+			"path": "src/vs/editor/common/diff/defaultLinesDiffComputer/algorithms/diffAlgorithm.ts",
+			"sha256": "78bf05b78fd86f1d665279f980e50c7a16b5fa5649266426114558e836f545ca",
+			"gitBlob": "ca97cdf39ad51653c4f2d317a80012c9535f0f0e"
+		},
+		{
+			"path": "src/vs/editor/common/diff/defaultLinesDiffComputer/algorithms/dynamicProgrammingDiffing.ts",
+			"sha256": "7259d096b43491175885dd43c943835e5ac815a9bcd1ef62ef878d1edfcfbfeb",
+			"gitBlob": "ff9306210b9fd1eeed23947ff41cfa5a9770eed3"
+		},
+		{
+			"path": "src/vs/editor/common/diff/defaultLinesDiffComputer/algorithms/myersDiffAlgorithm.ts",
+			"sha256": "324e13187ba8214a4792660520daa6fca041730a53522b06ad3ea6062d366c98",
+			"gitBlob": "9cdbdb8549fdfd9e218beecb8102ffe8b751f353"
+		},
+		{
+			"path": "src/vs/editor/common/diff/defaultLinesDiffComputer/computeMovedLines.ts",
+			"sha256": "6dfea7417f15dfec3de3d14154347b602ba20fa416003b2cfc4425473fd0f978",
+			"gitBlob": "4af21042b0a2ca5c1c009172ef0518458e295aaa"
+		},
+		{
+			"path": "src/vs/editor/common/diff/defaultLinesDiffComputer/defaultLinesDiffComputer.ts",
+			"sha256": "1209e7a08bf1eb9416534af84d6f388028cdb9744ea2dc52c34e28e93bd26312",
+			"gitBlob": "4a677765a697d927b3675f521e5bdb61e5e7e83e"
+		},
+		{
+			"path": "src/vs/editor/common/diff/defaultLinesDiffComputer/heuristicSequenceOptimizations.ts",
+			"sha256": "76b350016d4c6cc865e32f82a319d8d5cfc1c8e5263d319db6be444c58dd2cab",
+			"gitBlob": "aaf411d7998bef4bb56c8e4c0c41504c46f284b9"
+		},
+		{
+			"path": "src/vs/editor/common/diff/defaultLinesDiffComputer/lineSequence.ts",
+			"sha256": "d362c210ee7adaba91bb1c0507b7ece86ca9013155af5d487309f9271d494462",
+			"gitBlob": "019c72d01ef5359f4564aebb0edb6c517f7b04a4"
+		},
+		{
+			"path": "src/vs/editor/common/diff/defaultLinesDiffComputer/linesSliceCharSequence.ts",
+			"sha256": "693094f45886478188466bb32e8ba4e0f506cc8befac0f3228b69bdc1e95a839",
+			"gitBlob": "319a3298f9ad6a2e925914c84508391a2e5f08c8"
+		},
+		{
+			"path": "src/vs/editor/common/diff/defaultLinesDiffComputer/utils.ts",
+			"sha256": "261492a6ecd2e860c9e7def87c985be03a204a2fbe88b7927dbd281615cb4504",
+			"gitBlob": "1d41b64ac2fa9f92d80e25c889ec939184f4d504"
+		},
+		{
+			"path": "src/vs/editor/common/diff/externalLinesDiffComputer.ts",
+			"sha256": "ee1a0db0445b3274a15a8cba98bc171a826638eecee9c6dcd990009de42ee47f",
+			"gitBlob": "5cf8839a9ced2473a6d2ce484d8b0fee5b4bc465"
+		},
+		{
+			"path": "src/vs/editor/common/diff/legacyLinesDiffComputer.ts",
+			"sha256": "71b3a63373b5a3adfc72fd32c7b8242a90bd9fcf8ced3654edcbc9113decdd27",
+			"gitBlob": "bbd79c0e2743c6937b1cf5c0774197488b68bcd4"
+		},
+		{
+			"path": "src/vs/editor/common/diff/linesDiffComputer.ts",
+			"sha256": "03e26e71c1c68f2720fde2956712d496a41807db4947c122508733bb9236c5dd",
+			"gitBlob": "6a384b6d8a5659424436bc6b5bf58f29dbc8b269"
+		},
+		{
+			"path": "src/vs/editor/common/diff/linesDiffComputers.ts",
+			"sha256": "3de1ab72cdcf5749f5dda7eafb10ee5020592eb0a2e01af2243b837b460f6efc",
+			"gitBlob": "ad7b934c5a4bc4b4d2342139fdeea58b31bfda43"
+		},
+		{
+			"path": "src/vs/editor/common/diff/linesDiffWithFallback.ts",
+			"sha256": "0fb77251bd3b37efd2b470001e9abba989d4d1508418ac4ec91c15c805f1eb01",
+			"gitBlob": "15d92fbc60d230db58afdae06ba3a819b040f0c3"
+		},
+		{
+			"path": "src/vs/editor/common/diff/rangeMapping.ts",
+			"sha256": "deeca909db2350e9d9e71e85997474566463229fe9de22931d7d06739c6b5c7f",
+			"gitBlob": "ee79ad9561be346b408a7b6075cea8a0512d2e24"
+		},
+		{
+			"path": "src/vs/editor/common/diff/verifyLinesDiff.ts",
+			"sha256": "7bd27631aaa5457a0d9d0bc9202169b77d6d1d4221dd0b8716592c51f3ee1a58",
+			"gitBlob": "a5a0d730a95de5cbf0eefcc6df35f01592384322"
+		},
+		{
+			"path": "src/vs/editor/common/editorAction.ts",
+			"sha256": "3ba076a2d7f1d4ee832aff751d9cc9b7075e9d4cbe09c584027663690c44d731",
+			"gitBlob": "7d8224d018f67b3e83f6f9f46007a084f1619d5a"
+		},
+		{
+			"path": "src/vs/editor/common/editorCommon.ts",
+			"sha256": "86e64d099b9add7e762ad30623a21d859498b23cce4cd03ce20451e76de342ee",
+			"gitBlob": "df56a1beab5d8217131df121e2802a1f9318ead1"
+		},
+		{
+			"path": "src/vs/editor/common/editorContextKeys.ts",
+			"sha256": "479c22f7104e50497ac48445e08ff95a84a3df3d0cb73151b91df64520052336",
+			"gitBlob": "64dad4cf807c7cd8b2cf62bd531a5336f0175ba1"
+		},
+		{
+			"path": "src/vs/editor/common/editorTheme.ts",
+			"sha256": "982acda4b48005c00357b0f8ebbcf8ed856b198761762deb18147623c455b5a1",
+			"gitBlob": "eb0ba38307a3807bec5a9d4b0977d4223123181c"
+		},
+		{
+			"path": "src/vs/editor/common/encodedTokenAttributes.ts",
+			"sha256": "fc93bdce0891b120825938870810431cadaa8cd6024687d37d830fe2edfe3adb",
+			"gitBlob": "22ee1417e559ad19afd5559c3b6ccb1a6f0bfa1e"
+		},
+		{
+			"path": "src/vs/editor/common/inputMode.ts",
+			"sha256": "4c27f28c34c424652f8a7624930992a3abe5a9fa8dc979bdd5e4b99d5ae7c10a",
+			"gitBlob": "304ac1f140e9b93618b8473b07228ba8814eca14"
+		},
+		{
+			"path": "src/vs/editor/common/languageFeatureRegistry.ts",
+			"sha256": "1def6bfdb37f870d986f34217114d57463615127a3e2b5a3b9357dce95f8b707",
+			"gitBlob": "b7e69cbc048bea8fc512e613968c1ac4ac7003ef"
+		},
+		{
+			"path": "src/vs/editor/common/languageSelector.ts",
+			"sha256": "1da50ad64c0995f4b8575f61d5e9855da698a5767b0d10f34b5478ad3e6b4edf",
+			"gitBlob": "80ffb5450d19dd78c50d3851d8877eda2230a03d"
+		},
+		{
+			"path": "src/vs/editor/common/languages.ts",
+			"sha256": "f6cc7b206120a9e32f4a56996f8a0e75e55c3aff7beb2ff5425aa6008ce180f4",
+			"gitBlob": "8288a7991b518bd1d332ed6d83b564ff0efb7cb0"
+		},
+		{
+			"path": "src/vs/editor/common/languages/autoIndent.ts",
+			"sha256": "524f36ee8d02ff3f9e08caed51e3278e48c8732855a1d389716001391a4982a1",
+			"gitBlob": "855d028e3405e66385ccec2ac42737adb275bae8"
+		},
+		{
+			"path": "src/vs/editor/common/languages/defaultDocumentColorsComputer.ts",
+			"sha256": "73530870a3837bdca615b86e3479bf154b297790b0c5bf850c04682856ad4506",
+			"gitBlob": "60c5e3d9d1c36694e6ce8c3545a705359095e512"
+		},
+		{
+			"path": "src/vs/editor/common/languages/enterAction.ts",
+			"sha256": "7f4158cd54f2168031da9445456ba2dd8c1ce356ee132ea132c01691c7ba21ff",
+			"gitBlob": "454cc1e5b535ef931ed5f365ae94d56760e20b8b"
+		},
+		{
+			"path": "src/vs/editor/common/languages/language.ts",
+			"sha256": "19a39842d1bcf4fbf3b4684ca21a029fcb64c5898c85912d2f85e9b481eb726f",
+			"gitBlob": "79e7d7bb3f7d2ae09ae96069dd9691d871f3f605"
+		},
+		{
+			"path": "src/vs/editor/common/languages/languageConfiguration.ts",
+			"sha256": "2f2e42b1a1bc1766d95cd773bf65eab245f96f414e52f51739eab09fdca9ccb4",
+			"gitBlob": "dbf27966f70a76fee8a711b69d76817e3f1bc9b9"
+		},
+		{
+			"path": "src/vs/editor/common/languages/languageConfigurationRegistry.ts",
+			"sha256": "cef5668bcfb146b9693833a8710c8489ee5d469ab5fc171dd9a047645fc02927",
+			"gitBlob": "fe8a8eeff8cb4ec240324d88eec02f90b18ff2a1"
+		},
+		{
+			"path": "src/vs/editor/common/languages/linkComputer.ts",
+			"sha256": "fb23dd68c2cf8ef8474cc7b896ba9599b1212b0e4d3e27db7f0d43a825af0085",
+			"gitBlob": "52b184cba9e612bfca4e4141976a61682b9929cb"
+		},
+		{
+			"path": "src/vs/editor/common/languages/modesRegistry.ts",
+			"sha256": "72481ef871d77a75bdefff908fff46d946008e799429c28c5e5b66c617aaeaf5",
+			"gitBlob": "a61af971493bdc5a3bf82c5e07d250f98fa93a98"
+		},
+		{
+			"path": "src/vs/editor/common/languages/nullTokenize.ts",
+			"sha256": "7d43d8f4d6131b30807431bfaded83aef3691ba6beda8ba65f3df1481bc87e29",
+			"gitBlob": "2ed15d199fe6e084fb71204c6d83b928136123e7"
+		},
+		{
+			"path": "src/vs/editor/common/languages/supports.ts",
+			"sha256": "1ad2da65f811c6900ec56c728b165464743456c458571046c15d8afce380ddd1",
+			"gitBlob": "af30eaf4c9e75a17d6fd58ef595050903330b2de"
+		},
+		{
+			"path": "src/vs/editor/common/languages/supports/characterPair.ts",
+			"sha256": "2a57ecae3a1ddfc28955d46eccaec28c742e8b5d6806f4ff6299efb48e8761a3",
+			"gitBlob": "37fd6c968a925f34b46bb6da5852eaf4f46f978b"
+		},
+		{
+			"path": "src/vs/editor/common/languages/supports/electricCharacter.ts",
+			"sha256": "589079b0bba4c5577d9f88d00b0cdf3efbc0e6380ccaacd583f7daa66facab41",
+			"gitBlob": "23a78745a8c05c49fe193df56f78d108e89a3a16"
+		},
+		{
+			"path": "src/vs/editor/common/languages/supports/indentRules.ts",
+			"sha256": "32e78fc6c800576ef74df130b0eb38eef3a0518a60cc424c63c69f213d61bb9d",
+			"gitBlob": "09b70e31a0e01366e97223eb28b589dc9fa7ba1d"
+		},
+		{
+			"path": "src/vs/editor/common/languages/supports/indentationLineProcessor.ts",
+			"sha256": "4a05c9c69345bc6962678bd415f304dd9085d6f3e9e64e9c5804a8890e164597",
+			"gitBlob": "762c13e4eb45fb4b896f9c595e692fee4231ec49"
+		},
+		{
+			"path": "src/vs/editor/common/languages/supports/inplaceReplaceSupport.ts",
+			"sha256": "6be87d4f5463416b6dd53ec3402bbba00f5c85cf5ae743fcb665619ec4de1b90",
+			"gitBlob": "f4443b24b9439764bfa85cef35d3745518419bed"
+		},
+		{
+			"path": "src/vs/editor/common/languages/supports/languageBracketsConfiguration.ts",
+			"sha256": "81655018015ca2686f53d1d0f4dddde262590cd98731852b1009985fd47f2904",
+			"gitBlob": "f3f1205f18ecd943a32a7c0bb897c2a9ddb6c1c7"
+		},
+		{
+			"path": "src/vs/editor/common/languages/supports/onEnter.ts",
+			"sha256": "0bf15e0d1d255a3e0d398caa0ee05bd7ab28215f52a463894e5b0c1924f24bb2",
+			"gitBlob": "322ae2d2991a2bc36b482cc6c6f8d64c1e084019"
+		},
+		{
+			"path": "src/vs/editor/common/languages/supports/richEditBrackets.ts",
+			"sha256": "150160c627d573164417ce7a7884c3496072d6e96f7130ce43446cfbc50bd5c3",
+			"gitBlob": "c6436e60ef4c8964655b22d69ed0e7cb2cdf01c1"
+		},
+		{
+			"path": "src/vs/editor/common/languages/supports/tokenization.ts",
+			"sha256": "5d2ecea6b9d44d9adee54c11b722e6f99288def2ccf0efbb7785f7b469f66964",
+			"gitBlob": "82831623c8b60bcef64d3cdbe760b9125731f1b2"
+		},
+		{
+			"path": "src/vs/editor/common/languages/textToHtmlTokenizer.ts",
+			"sha256": "591ffbd8b97b13ba03cb5b4bc70b87b6a957f5a70c8d6f254ff5b150b7ea1221",
+			"gitBlob": "5f176a27b7294127a61b45bd51c8ff6682a9eaa3"
+		},
+		{
+			"path": "src/vs/editor/common/model.ts",
+			"sha256": "fc62731e4d009d36eceb90f441fc44dd35986a3f11a4f893c5625ea6735f07f7",
+			"gitBlob": "568aa3c7898003f8d76d1af2650bc850e3726960"
+		},
+		{
+			"path": "src/vs/editor/common/model/bracketPairsTextModelPart/bracketPairsImpl.ts",
+			"sha256": "7590390b4e9c2c32dc50a904dc1431198ec4605e963c4aa50737779b7b771c60",
+			"gitBlob": "f8dd372122c1d583bd7f4d5cfa406e35b0ca2f03"
+		},
+		{
+			"path": "src/vs/editor/common/model/bracketPairsTextModelPart/bracketPairsTree/ast.ts",
+			"sha256": "272706f0f8efcb918f0991cab2b7227c2a9b4571b912ebad3b74a7942ec9d6ee",
+			"gitBlob": "70e3570c79691af5cd4ff4e154f99eeaaeb9eb64"
+		},
+		{
+			"path": "src/vs/editor/common/model/bracketPairsTextModelPart/bracketPairsTree/beforeEditPositionMapper.ts",
+			"sha256": "db72a24f228c1ad125dacf7cf07b680d3efc0d63098c94985ba10865a30c92be",
+			"gitBlob": "876ef070b96139d2e983be10c712cea7c185f01b"
+		},
+		{
+			"path": "src/vs/editor/common/model/bracketPairsTextModelPart/bracketPairsTree/bracketPairsTree.ts",
+			"sha256": "a45973f3d5bc123be9acedc02819fc638c289fbfd5c8bf74d145ee660a083c07",
+			"gitBlob": "7a360ed99cba673a24e5652b28d322c41872ed00"
+		},
+		{
+			"path": "src/vs/editor/common/model/bracketPairsTextModelPart/bracketPairsTree/brackets.ts",
+			"sha256": "2a9ce6b2821abaab869a8726266a13d5ebaec91473db11178f07bd4d45fee84b",
+			"gitBlob": "c0445ee917cd2922d913f5b8fde6583adc31f9cf"
+		},
+		{
+			"path": "src/vs/editor/common/model/bracketPairsTextModelPart/bracketPairsTree/combineTextEditInfos.ts",
+			"sha256": "62510f0e0d815c18e8c77b9987a35ec25310a8dba5d68fbc845bfe8e483a13fe",
+			"gitBlob": "d522d0916acdc93dadc6b66327a3e7d0ab16e55b"
+		},
+		{
+			"path": "src/vs/editor/common/model/bracketPairsTextModelPart/bracketPairsTree/concat23Trees.ts",
+			"sha256": "e243fd5172b6aec49cef6291b35675515f94b5d0eec64482e235f59d984fd0e3",
+			"gitBlob": "81e5dd0463dedf938c3e8308d4046f52f2380859"
+		},
+		{
+			"path": "src/vs/editor/common/model/bracketPairsTextModelPart/bracketPairsTree/length.ts",
+			"sha256": "ecaa950c3b34736a4123f7e51c66396457a6c92437743a1a5f4931658be7869f",
+			"gitBlob": "093be1342448ece6c4d6f7323d134b3f9f278ceb"
+		},
+		{
+			"path": "src/vs/editor/common/model/bracketPairsTextModelPart/bracketPairsTree/nodeReader.ts",
+			"sha256": "8a31675fc50d8e18332ab32336547e57648ac5f63707f86af12bbe2e3096150e",
+			"gitBlob": "e71df26d592e394d17abdb3c2804f97c239c53cf"
+		},
+		{
+			"path": "src/vs/editor/common/model/bracketPairsTextModelPart/bracketPairsTree/parser.ts",
+			"sha256": "183ff30e8ba1e211687cf7e07b52dcd74f0232b70c6c014f757ec1794da6f462",
+			"gitBlob": "5ae84a1068c9b067372e4f4134eb03448819e661"
+		},
+		{
+			"path": "src/vs/editor/common/model/bracketPairsTextModelPart/bracketPairsTree/smallImmutableSet.ts",
+			"sha256": "bf515ea52c0ceb6dbb25f01ce290d77318b78f270eeb9cfb94e85e2f89974766",
+			"gitBlob": "fdd0463d59940bc668e9598cba6f61004c0665d2"
+		},
+		{
+			"path": "src/vs/editor/common/model/bracketPairsTextModelPart/bracketPairsTree/tokenizer.ts",
+			"sha256": "b537592cdba9b4f2817da9786c16e825b7d658e516212f9ffc9b894a4ea4763d",
+			"gitBlob": "a425dc9334b2b35272ef2fd9b7fee85956572d86"
+		},
+		{
+			"path": "src/vs/editor/common/model/bracketPairsTextModelPart/colorizedBracketPairsDecorationProvider.ts",
+			"sha256": "f67419124ce1cf3ec5675ed3e9c77614108b62be0268eaaa224f7b0587132cbc",
+			"gitBlob": "ab5828275a6041b0f4d1fc34195a5578764b653f"
+		},
+		{
+			"path": "src/vs/editor/common/model/decorationProvider.ts",
+			"sha256": "b215e1739acc56493f3e581d6b87e3e79cfbb6ce265f6bc75f28be0c9e8b84b0",
+			"gitBlob": "e28ef209de8cc4f7cd0b7191b653b987904f3b93"
+		},
+		{
+			"path": "src/vs/editor/common/model/editStack.ts",
+			"sha256": "406a22174f0b5a58407e1e8adc5816ada835072f6e0ca211896d6c71bceb7077",
+			"gitBlob": "078fac10a27b3ddd31df8b147bc59d8717743884"
+		},
+		{
+			"path": "src/vs/editor/common/model/fixedArray.ts",
+			"sha256": "0b0253e0bf4ea9075896c757d091774b5dc5a4668f5b88886536a81d441bb180",
+			"gitBlob": "1ebfe07cba787d26a68659d8825dedf00f20bbea"
+		},
+		{
+			"path": "src/vs/editor/common/model/guidesTextModelPart.ts",
+			"sha256": "6efae28c0374ab8bff2f885c42e82ac581446ca94767d04ab8cadbf214c4da68",
+			"gitBlob": "157717fa9c15c20aa5c8150c0fc17206aae12cff"
+		},
+		{
+			"path": "src/vs/editor/common/model/indentationGuesser.ts",
+			"sha256": "0ada117e4994ccd45e8712fe8332544c5024c0b604f627135e44aea9e227ca3d",
+			"gitBlob": "b3fb3ce0ac262557d8d5d06495abf049bf1c2f58"
+		},
+		{
+			"path": "src/vs/editor/common/model/intervalTree.ts",
+			"sha256": "4cb81bae1281ada05fd31391e816b36e0af79e0960f4c34c61fdb9df65f87bf7",
+			"gitBlob": "ada8cbdffd181260c7244b6f59873631a21e7b96"
+		},
+		{
+			"path": "src/vs/editor/common/model/mirrorTextModel.ts",
+			"sha256": "a311bb48313769775d92891b133e845be1fbff9b1ac15663b187fad6bd5bd219",
+			"gitBlob": "b047e8908941d804f6d2679e3ce19a14b96955ea"
+		},
+		{
+			"path": "src/vs/editor/common/model/pieceTreeTextBuffer/pieceTreeBase.ts",
+			"sha256": "9154bbb62a89b8b34d40daf39b88e7dab51781b9a0f2914e9c24320176169c28",
+			"gitBlob": "f06a5c6fa9f96de98017f272f9ef5ce8f7f82a87"
+		},
+		{
+			"path": "src/vs/editor/common/model/pieceTreeTextBuffer/pieceTreeTextBuffer.ts",
+			"sha256": "cd2a3d450443dd9fbcd073213095dd8a0895976ab7097076c4474e8da7f21c8d",
+			"gitBlob": "f98a925a47a8a836eb23d4e7c1f4be7b09b885cb"
+		},
+		{
+			"path": "src/vs/editor/common/model/pieceTreeTextBuffer/pieceTreeTextBufferBuilder.ts",
+			"sha256": "311c7c5f89cfd7a24d801370321a2bd30afedd185fba9f49e1bebbffd1c904cf",
+			"gitBlob": "3ee4d87991ab66dfea838fdecbf73d8f6d3f2a71"
+		},
+		{
+			"path": "src/vs/editor/common/model/pieceTreeTextBuffer/rbTreeBase.ts",
+			"sha256": "e96beaed12f472afda399d7662052eddf2e25951c168d6673fabde3c6fa262aa",
+			"gitBlob": "7dfd9d8373a26c4e068aaebb4a876599a93c0fa7"
+		},
+		{
+			"path": "src/vs/editor/common/model/prefixSumComputer.ts",
+			"sha256": "fedb3db3b26886f036179d6265d1b88cd7d11806cf1cfc2c144d590d1c4f2214",
+			"gitBlob": "04cf4ccc1e493d960d6108cf9070cc7981ebcdc2"
+		},
+		{
+			"path": "src/vs/editor/common/model/textModel.ts",
+			"sha256": "2165097d099dae5f395a31d7802a461480cae5a0d4adbd0633cc06505502641c",
+			"gitBlob": "8f649386ba070d98742a64826d44d9719dc097da"
+		},
+		{
+			"path": "src/vs/editor/common/model/textModelPart.ts",
+			"sha256": "e93f718eef480946d7b15e448df8719c1d7ceb5d0b57625b1976c82553923a06",
+			"gitBlob": "d1b2bebc823e43bff21bf9bc77944863482f79bb"
+		},
+		{
+			"path": "src/vs/editor/common/model/textModelSearch.ts",
+			"sha256": "5876a3f7e735ab74ee6ab338521f180e560b1839e0f32cdf29823cbb8c68a778",
+			"gitBlob": "ae259f035d5db2a25b17995352d8ea724b5dcd07"
+		},
+		{
+			"path": "src/vs/editor/common/model/textModelStringEdit.ts",
+			"sha256": "c94f46ad0db4a8c2e2fd37ee5b120036e8563d1626abc5bbc4ba033623ae0451",
+			"gitBlob": "aee0272cb49cff860b45414f29fd9809eeaa98a0"
+		},
+		{
+			"path": "src/vs/editor/common/model/textModelTokens.ts",
+			"sha256": "51de38e743ab96052aa1e3bd56c99d7ed316b165cf2f0c55f7a555620aa25e58",
+			"gitBlob": "e0422d36e07912d5bf4bf399e353329cf8b3397c"
+		},
+		{
+			"path": "src/vs/editor/common/model/tokens/abstractSyntaxTokenBackend.ts",
+			"sha256": "f5cf9516dcdb5708c6b1d5946b64d8609412b502e91d6831bf773da6550deae3",
+			"gitBlob": "344b2334f191c481551473e2939c5c829cf45615"
+		},
+		{
+			"path": "src/vs/editor/common/model/tokens/annotations.ts",
+			"sha256": "bf03ea394e8166554fe8c3bfdb28fe2bd3f425cc56464bf18d6cdad10ccd6488",
+			"gitBlob": "b5333066fb05acf85f164f4876402904ed293ce5"
+		},
+		{
+			"path": "src/vs/editor/common/model/tokens/tokenizationFontDecorationsProvider.ts",
+			"sha256": "5103dcb3adca8fe3d979e48f33ab2d962d39fd9132959ff9d0146b99d41ca699",
+			"gitBlob": "4ca5dea066c2f0eb4d594df7e201bb67df1fa577"
+		},
+		{
+			"path": "src/vs/editor/common/model/tokens/tokenizationTextModelPart.ts",
+			"sha256": "ccebf3273efdc9a37617bbdd19fab5610e94672d361c22b0953f11a2667da4db",
+			"gitBlob": "06b4789127fff808a2afc085be853b20017ee183"
+		},
+		{
+			"path": "src/vs/editor/common/model/tokens/tokenizerSyntaxTokenBackend.ts",
+			"sha256": "4fe354033f398254b1f6c37bef3f3484c4f418fa195bdf61c4f664fe57346fc0",
+			"gitBlob": "176bb35fc272f4fd279268f1b73118744ab91734"
+		},
+		{
+			"path": "src/vs/editor/common/model/tokens/treeSitter/cursorUtils.ts",
+			"sha256": "6a4ca81a2705a60f03bf5dc9f5295700b137779ceb8359d2321cae07ff215fd1",
+			"gitBlob": "a63da78318d60568c1bdfdb3b9d65242395a98b6"
+		},
+		{
+			"path": "src/vs/editor/common/model/tokens/treeSitter/tokenStore.ts",
+			"sha256": "e24e9332010eef4b4e7a5943ccaa2388bb31aecf1d7a7d554a2aeaed27fe0059",
+			"gitBlob": "ce12170fb130d8e7cdcbdb903e36ebdf9a967320"
+		},
+		{
+			"path": "src/vs/editor/common/model/tokens/treeSitter/treeSitterSyntaxTokenBackend.ts",
+			"sha256": "98489e8dac713bb04a547a32a8097bfe7e54fe8eb430920440fadb89cce9b942",
+			"gitBlob": "de7890799dfd857f1f44571a331d8990c24667d3"
+		},
+		{
+			"path": "src/vs/editor/common/model/tokens/treeSitter/treeSitterTokenizationImpl.ts",
+			"sha256": "c6c1fa186b57138068cb06a8c1b55982c128372afeb787e22df45c71c4d69a80",
+			"gitBlob": "464e09c40d88ba297c382f9f46d902d8fa0c1883"
+		},
+		{
+			"path": "src/vs/editor/common/model/tokens/treeSitter/treeSitterTree.ts",
+			"sha256": "5bf92e5870a300ba5b23432cc522fa7e1c82341f209a835c45e304ecfe785830",
+			"gitBlob": "6ddfcb51f96eb73e9e27cc9112086576f8c55a63"
+		},
+		{
+			"path": "src/vs/editor/common/model/utils.ts",
+			"sha256": "4453562667be9f1bad84986d58b994870e619638ab272fde6b5e2683c22a7732",
+			"gitBlob": "5fde2c377c1ecb3056d4a82e62a431e3f19b5692"
+		},
+		{
+			"path": "src/vs/editor/common/modelLineProjectionData.ts",
+			"sha256": "47d13fdf221e61481ef3ba4643723d768d2b134165bef92565735136989b3faa",
+			"gitBlob": "357ca6ee3c7fe816dedb506a6245ea4ddf53eeac"
+		},
+		{
+			"path": "src/vs/editor/common/services/completionsEnablement.ts",
+			"sha256": "e4da4e69ff36be25456359c175dfc40367a8ae3b0f7f712b257722ff0e564503",
+			"gitBlob": "b113f24da41b709dc40c17b6b206a5d7652c9a06"
+		},
+		{
+			"path": "src/vs/editor/common/services/diffTiming.ts",
+			"sha256": "80795427d8179253dd027a96d01ae4adcc6601e2d2f06820451ec2b9683d09cf",
+			"gitBlob": "4875ec6a53ea816a4ef9df0873529b7c8269dac9"
+		},
+		{
+			"path": "src/vs/editor/common/services/editorBaseApi.ts",
+			"sha256": "3ebae258a47bb4e52061187d78e208dd3b7778b1d73971ba00eea01592bbe1c1",
+			"gitBlob": "b892a6ba77caba0e0d6589c06e323aa53f0f3802"
+		},
+		{
+			"path": "src/vs/editor/common/services/editorWebWorker.ts",
+			"sha256": "5274f2732dcd9396410a9ed18e46dc7c43c475fb307c6743dca18200e4d96a28",
+			"gitBlob": "86bc53df52b3dbaeaa1ecc3cd4ed7b900e9f34ae"
+		},
+		{
+			"path": "src/vs/editor/common/services/editorWorker.ts",
+			"sha256": "ab28c795d43d930333d30db7a263a7d09e82bdb1d564e7d74a248e8ed136b24a",
+			"gitBlob": "933ea449b34ea2deced286532a5766618201ed28"
+		},
+		{
+			"path": "src/vs/editor/common/services/editorWorkerHost.ts",
+			"sha256": "bdcefe34cae9ae3d7c14b6f397da91a69232ebf5aadbbed896ba54cd09d7ada8",
+			"gitBlob": "73042f1d2f35dffe3a55e647a491e45a712be11d"
+		},
+		{
+			"path": "src/vs/editor/common/services/findSectionHeaders.ts",
+			"sha256": "549061e52d8234cbd3a19ae9992f92c77f59be94e150ad337fe7d88d4931375c",
+			"gitBlob": "2691109a342895e49b7972953f5ba24407f6943c"
+		},
+		{
+			"path": "src/vs/editor/common/services/inMemoryTextModelService.ts",
+			"sha256": "426c359da989951104bb70fa704e8a465a37d4837a957e873d76996a5d8253c4",
+			"gitBlob": "847bdd9330158e637cb5a7ce8f1726e399cce676"
+		},
+		{
+			"path": "src/vs/editor/common/services/languageFeatureDebounce.ts",
+			"sha256": "535d2b150fbe8c1b74c3474bfef97fae854ce2f3f2168370cba253d0c687df54",
+			"gitBlob": "f4a2b3b4d55d029fd7de945c6570ca3b1f1a24f2"
+		},
+		{
+			"path": "src/vs/editor/common/services/languageFeatures.ts",
+			"sha256": "a01afb62652da8533ea05b4e701d40758b0514203cae167c73cc7f20da7ec166",
+			"gitBlob": "a7affa82b0ce779d0feb173331ec592aaf8faef8"
+		},
+		{
+			"path": "src/vs/editor/common/services/languageFeaturesService.ts",
+			"sha256": "e60c83c73c8ae09911f682f73bc985cb35c663dffdea39d8a310188acc5d8e7e",
+			"gitBlob": "cc5d57eac00579e2e716e282cc205299a0017411"
+		},
+		{
+			"path": "src/vs/editor/common/services/languageService.ts",
+			"sha256": "53a7f7ca4f69cc3bad80a1bc28aa2ab9ed2be3a2663c0a52f41a13eab847deb6",
+			"gitBlob": "ed29ae39ba3d5a487b071945e5b0eb668d16e3c6"
+		},
+		{
+			"path": "src/vs/editor/common/services/languagesAssociations.ts",
+			"sha256": "3ef83b4d53374f4079592a49bf5e65ced6e869af0911fc58537f7239ca2bba1e",
+			"gitBlob": "367fa9d603e7274167b72a3d1dd04095c35dd920"
+		},
+		{
+			"path": "src/vs/editor/common/services/languagesRegistry.ts",
+			"sha256": "b10237f859adb368253039f76d6e6eebb8fc89447c5c62d2b44182368df32ae3",
+			"gitBlob": "3ea71cff4eee3b0f7b7d55c91c4fe1a4eb37c4f2"
+		},
+		{
+			"path": "src/vs/editor/common/services/markerDecorations.ts",
+			"sha256": "1caf136d54aede6e99d71c0c20794c135ac53ab9b009854c503141f8acf04778",
+			"gitBlob": "ab3cad523dd434fa2c660c996349d8b31d980bdd"
+		},
+		{
+			"path": "src/vs/editor/common/services/model.ts",
+			"sha256": "c22f2c85f3bf0a2193585505db70e90935bf2b2d91505548b740d4ce07dd69dd",
+			"gitBlob": "10372165683512c362ae22a4a4d6bd460031012f"
+		},
+		{
+			"path": "src/vs/editor/common/services/modelService.ts",
+			"sha256": "cc3ee03009a8e1246dd37013f703c3316be567517d207bf95dd9dccebf9b5080",
+			"gitBlob": "88e379ede374cd5b87fb17ab934b7087d7b71b7c"
+		},
+		{
+			"path": "src/vs/editor/common/services/resolverService.ts",
+			"sha256": "6bf6ca6b7acbec6d3340850abc079712a2be87c08ee89a381448120d47df8037",
+			"gitBlob": "1f3aab380ec582954263729301e1650bceab43ed"
+		},
+		{
+			"path": "src/vs/editor/common/services/textModelSync/textModelSync.impl.ts",
+			"sha256": "eb099ce38035898f9b61b1eb1c72a1494250e0220c0dbecabf7b43cf7c323e7b",
+			"gitBlob": "b187dc8c2cd1981700db6ab2c981f18870b576b6"
+		},
+		{
+			"path": "src/vs/editor/common/services/textResourceConfiguration.ts",
+			"sha256": "9151fe73ac9357f9e9c8be2ea55ed8dea4293611a2e62dccb560d24ddf3087ad",
+			"gitBlob": "a10748168e6d317ac7f96ebee93c2bd6d9b58c09"
+		},
+		{
+			"path": "src/vs/editor/common/services/treeSitter/treeSitterLibraryService.ts",
+			"sha256": "a9c98b1d38a0573ab86084865c2cf6da587518c27f2d0944e70a881d802891b3",
+			"gitBlob": "5b4b0c6dd517f8612f19cc8be1641ae0d4f664db"
+		},
+		{
+			"path": "src/vs/editor/common/services/treeSitter/treeSitterThemeService.ts",
+			"sha256": "cea02fddec4d0e7a95a15dece43784494301ad18e619a6f98fd2f947ff1a957f",
+			"gitBlob": "9451386b7e921488fbecc9eb61ea5bce0d4c373e"
+		},
+		{
+			"path": "src/vs/editor/common/services/unicodeTextModelHighlighter.ts",
+			"sha256": "de5b9b32fe6d15f673021044ee24330dd6200d61bb5d1bab7947bce12706ef3a",
+			"gitBlob": "b13e1acdb20bdade6e4003f07063e24eac78a08f"
+		},
+		{
+			"path": "src/vs/editor/common/standalone/standaloneEnums.ts",
+			"sha256": "4df8ea0a2c2ec5759ad4647baf464cba8e5376ba0a20a2a08734b07a6a46de60",
+			"gitBlob": "dc0972df973dbb9b3bf285ff9d8e51e2c539f147"
+		},
+		{
+			"path": "src/vs/editor/common/textModelBracketPairs.ts",
+			"sha256": "cfd4cd4e0cfd121cd2d381535ee7ef284aea740648b7e3e2b37583fc3c35dea9",
+			"gitBlob": "6c977d5219b1aa31c430da8e4dae96bb975ad892"
+		},
+		{
+			"path": "src/vs/editor/common/textModelEditSource.ts",
+			"sha256": "dae6dd337b6f5b5aeabdeafd4484cfa68e00b3aa26e91b85c98fc7bdfe207177",
+			"gitBlob": "bde25a969d367c0dc6996813d711279c0fdde39d"
+		},
+		{
+			"path": "src/vs/editor/common/textModelEvents.ts",
+			"sha256": "06958d775aea5dbb06fef0b6d64bb77cb1bb7666c5cc1ce4dfcf850845bfb2b2",
+			"gitBlob": "561feefda770509a216807779bac7832dfa42fc8"
+		},
+		{
+			"path": "src/vs/editor/common/textModelGuides.ts",
+			"sha256": "751a9c9f08ab993de4747edeb6d91a75fbfce8744f4bf6544a8a2ec5b27f5e9e",
+			"gitBlob": "f1cd766ec3f83676c5d5358d0b12ac74f8c827ca"
+		},
+		{
+			"path": "src/vs/editor/common/tokenizationRegistry.ts",
+			"sha256": "1fad61c70c831a1f2efb66149f6aa82fc42e443e70e39a8aa6a5f80d345383b4",
+			"gitBlob": "d6c0c2f39bfeb7c09f12bb110165012613e13a3c"
+		},
+		{
+			"path": "src/vs/editor/common/tokenizationTextModelPart.ts",
+			"sha256": "80f706bd39e72f3feca28b601f7e1d8ff92d17e1e3744070b7ef58aaa50fe778",
+			"gitBlob": "6238c606552ba96921d63424a7f1bfa7c96d4cca"
+		},
+		{
+			"path": "src/vs/editor/common/tokens/contiguousMultilineTokens.ts",
+			"sha256": "9e49b3d20c02cd1cc4b4d9bfa130f3d493bafc7dfef0c7dcbe4458bcbbe27970",
+			"gitBlob": "7f47ae16581eddb9ae83abcc47bb23b50b523395"
+		},
+		{
+			"path": "src/vs/editor/common/tokens/contiguousMultilineTokensBuilder.ts",
+			"sha256": "28183d4240e976ad017fed7ce5faa50b4deda17bfd5bde0c0b6a0f0fdde3dd06",
+			"gitBlob": "f2b34cc9cd17b561d365c0c876b7061767f21f5f"
+		},
+		{
+			"path": "src/vs/editor/common/tokens/contiguousTokensEditing.ts",
+			"sha256": "1336d1028f6748fad47b8ef26bb0ea9e466dd9c616a83ec8064a8c2e5583cfcb",
+			"gitBlob": "7da48f7527b126e19474411c6fa604e4df055f91"
+		},
+		{
+			"path": "src/vs/editor/common/tokens/contiguousTokensStore.ts",
+			"sha256": "023d0e335d112eb2a215f79c415df38642689c61e1fd8b576278e693018de9cc",
+			"gitBlob": "4134eee850755921c301d7785f51dd8ab352094d"
+		},
+		{
+			"path": "src/vs/editor/common/tokens/lineTokens.ts",
+			"sha256": "0aae01a14e6910ff9a2f629a084b3f0af3d2bfe55d89dafaa5c19a8a73361f94",
+			"gitBlob": "ef2ec6cd6421b2e80b24b105f6488fd05784b317"
+		},
+		{
+			"path": "src/vs/editor/common/tokens/sparseTokensStore.ts",
+			"sha256": "bce493e34aaf48ca9b3d783aed8546821b090c055e7ca237d20aa1dc975f7b9a",
+			"gitBlob": "a7cf12624daf569bab4e600463d7940e38ecc976"
+		},
+		{
+			"path": "src/vs/editor/common/viewEventHandler.ts",
+			"sha256": "1eb8aa7b6af6240b85684838155c8b2ed650e7f3bca26c73f8caf32e25d9b3d5",
+			"gitBlob": "952bfdd1d8f6189e9480bd144f853271d92d036b"
+		},
+		{
+			"path": "src/vs/editor/common/viewEvents.ts",
+			"sha256": "5259d6c440c38bf32ace131cae7a171bd036aca5dd123ffdf359bc220488cbd8",
+			"gitBlob": "ce107651bac49c1c69d08c1a8b21b7d5a38b4d43"
+		},
+		{
+			"path": "src/vs/editor/common/viewLayout/lineDecorations.ts",
+			"sha256": "f759e2b0a77bd2b5d9a34c58e0edec2c5e4bb836f8fe3f0600af09df86488b63",
+			"gitBlob": "521d2668face0ee1800795d3cc2d1fc33f3b91f7"
+		},
+		{
+			"path": "src/vs/editor/common/viewLayout/lineHeights.ts",
+			"sha256": "0bfb104f45d250b59a1315704dace20cf779e5edd6bc1ff0ed1dbfb46c2213ef",
+			"gitBlob": "e15895c61460308f48784c4c4a305955e07194f2"
+		},
+		{
+			"path": "src/vs/editor/common/viewLayout/linePart.ts",
+			"sha256": "dd34c4b2dfab28e3f0d5149024ccbcbf591deb0639e007d639feee1278c8566d",
+			"gitBlob": "a179915fca60b0da83b7832d8799ff2e8892e5e1"
+		},
+		{
+			"path": "src/vs/editor/common/viewLayout/linesLayout.ts",
+			"sha256": "1087cb11d89ce154e4a556ad7fdb674ab1f10b160e0309eff1d62570bd1e2a79",
+			"gitBlob": "6507993d0df6e5a948ac8af2a78703aae7205a47"
+		},
+		{
+			"path": "src/vs/editor/common/viewLayout/viewLayout.ts",
+			"sha256": "a5d0198fd5d67c65688770c49ee70f5ac6a5d1af96d8ae890c8ed6adcbdbeb12",
+			"gitBlob": "0e82be7b283f305dfe172b2ce41e7517690d7351"
+		},
+		{
+			"path": "src/vs/editor/common/viewLayout/viewLineRenderer.ts",
+			"sha256": "6ddd86b1e0f2181dabcd3d2d139e07d6f4b60a93092e048ce4dc17aa38dbc4fc",
+			"gitBlob": "a30ba1658c2bd03f6b70464b7bd4849160a59845"
+		},
+		{
+			"path": "src/vs/editor/common/viewLayout/viewLinesViewportData.ts",
+			"sha256": "e3fbe524d245e0349b2fe1c136461ebf65ed1727c49611b327333190e42f10a4",
+			"gitBlob": "11737361ac196d33843fef24216a883c1f9c40f9"
+		},
+		{
+			"path": "src/vs/editor/common/viewModel.ts",
+			"sha256": "b34ce2d9bbe46847f427805d9e2c252b2ea4561f84168295466f9a5c0061a0f7",
+			"gitBlob": "0fecdbbfc3ea821563be0a08dab314f10257c1ae"
+		},
+		{
+			"path": "src/vs/editor/common/viewModel/glyphLanesModel.ts",
+			"sha256": "6e6cae93cf6d3376fb3d7d4e6d3b7d9b38f7f0da2bced325dbaef2fb4b3383ef",
+			"gitBlob": "3efbb9e7cb2ae8089672e8a79a9f6270c4dcf3aa"
+		},
+		{
+			"path": "src/vs/editor/common/viewModel/inlineDecorations.ts",
+			"sha256": "1ccf775bcac3ed46f4fcbd67a78ce2022a79691b8050611ba97a58f48da7bc68",
+			"gitBlob": "8a9f8f7e8f68f30857bd3475dd8fd16120d4703e"
+		},
+		{
+			"path": "src/vs/editor/common/viewModel/minimapTokensColorTracker.ts",
+			"sha256": "830f0ae2e793bf667f100d66d91a91f7abf06da70c49f99b3c58e7066805a90b",
+			"gitBlob": "72ea2bcd16bcc3533a71d70caa057b9f6059dc48"
+		},
+		{
+			"path": "src/vs/editor/common/viewModel/modelLineProjection.ts",
+			"sha256": "f9a2f9c3e5a22f809c374c03abad8b49dca29677ab1254c5f4d2948a85575ec4",
+			"gitBlob": "044d9895a366e8e545cedfc768cfaca45c220215"
+		},
+		{
+			"path": "src/vs/editor/common/viewModel/monospaceLineBreaksComputer.ts",
+			"sha256": "e722e6cbb7e0997e0f8a9bae7c2e5c182bfd2951977a89f04824a58b13f30c2e",
+			"gitBlob": "698bafd9901d4d61713e8107ae72571feeee11f3"
+		},
+		{
+			"path": "src/vs/editor/common/viewModel/overviewZoneManager.ts",
+			"sha256": "3ea7e01e1629e454443a11a96a379281743c2e3bd0e542a26ccf693aade6c746",
+			"gitBlob": "bf15ab6dcc6fdfdd9320b73564a5f2eebcadeb47"
+		},
+		{
+			"path": "src/vs/editor/common/viewModel/viewContext.ts",
+			"sha256": "45af8973d8882c518b44edf5ca15d508eb291374e45091217cf1320f8f424ebb",
+			"gitBlob": "3669ff7e6f4ac0b5d7753f0cce66e236a270f9bc"
+		},
+		{
+			"path": "src/vs/editor/common/viewModel/viewModelDecoration.ts",
+			"sha256": "f50cc262d9cf57b1b9f6f4e7aacf49dec9cb5ca5b80084c818deb01d035b1ee1",
+			"gitBlob": "9d1e7a9ec72e456803794c95d110a017e584b6fc"
+		},
+		{
+			"path": "src/vs/editor/common/viewModel/viewModelDecorations.ts",
+			"sha256": "e7b7bc8d1c894e9faf72da7c23925572ff7dff50b632bcc1bb3bccffb4439a96",
+			"gitBlob": "c96cc3ffca9f57d2892ec40db96923962cbcafd8"
+		},
+		{
+			"path": "src/vs/editor/common/viewModel/viewModelImpl.ts",
+			"sha256": "3689f786022e48730d6b449514d3d816ff1f34acbc85af2205f5885029f34e23",
+			"gitBlob": "e2453ccdc3c0d34655d5db34de9358d8db3fabd3"
+		},
+		{
+			"path": "src/vs/editor/common/viewModel/viewModelLines.ts",
+			"sha256": "2f9a02655f914f627526e04b720da821015c5a09dc03bbec7ebcc5cd441a2fce",
+			"gitBlob": "b8dd88e6c739eb930f0e054980121c221a515d87"
+		},
+		{
+			"path": "src/vs/editor/common/viewModelEventDispatcher.ts",
+			"sha256": "64c5aee53d0bd580e8bb13d6f6ca563fcd02b8f78cf764ed0be87747f7d58448",
+			"gitBlob": "8fb67dbbef133c2fc1276eaee25ed955379d201b"
+		},
+		{
+			"path": "src/vs/editor/contrib/comment/browser/blockCommentCommand.ts",
+			"sha256": "a04466c096f5d51c1f1bd486beb6e559d611d2a81a56f96bd85cbb3567f2794b",
+			"gitBlob": "79c543e14f69c37377a16e9191928523b0cb59b9"
+		},
+		{
+			"path": "src/vs/editor/contrib/comment/browser/lineCommentCommand.ts",
+			"sha256": "5989eea23203de411d50c5146bd70e0878f4362054d609d28bb14d2694e1194c",
+			"gitBlob": "9b169645d6bd4014df72312b5d0cc1b40b845a8d"
+		},
+		{
+			"path": "src/vs/editor/contrib/comment/test/browser/blockCommentCommand.test.ts",
+			"sha256": "2d8eb669572786bc42b48ce87ca9d3d470c3b2f8f06852680a1cb9975102d41b",
+			"gitBlob": "2b5e6eeff3d7d4d1abb70c2ca464b4df45472e8c"
+		},
+		{
+			"path": "src/vs/editor/contrib/comment/test/browser/lineCommentCommand.test.ts",
+			"sha256": "34203e17fa794babe32128ea21ca5ff472839b0e333f34c0cd00e2fdd3e7a29a",
+			"gitBlob": "8c4e0b6dce24453ae20108becdbe98dd87602fe3"
+		},
+		{
+			"path": "src/vs/editor/contrib/indentation/browser/indentation.ts",
+			"sha256": "a60513b8a3db28d672affce8d1f6048b1b2738d27a10e40a1a9818a72c1b162e",
+			"gitBlob": "ad6371e1a9b38b44c3315a1ce13cd1a444b3905b"
+		},
+		{
+			"path": "src/vs/editor/contrib/indentation/common/indentUtils.ts",
+			"sha256": "32e4ef626e248723f4bc5cb7ec95a3c0dc4e6b66459591f201b5ae349c585aa7",
+			"gitBlob": "41cdd033fdc9318165d0ddd696171da17e1e2740"
+		},
+		{
+			"path": "src/vs/editor/contrib/indentation/common/indentation.ts",
+			"sha256": "116e425c8e0fd90eb9eadfdd53c03b8fe283a2a7498d3ae36e6e8809d02c831f",
+			"gitBlob": "6ab254c336651f8a71002be2a6f8793de7be6920"
+		},
+		{
+			"path": "src/vs/editor/contrib/indentation/test/browser/indentation.test.ts",
+			"sha256": "44a1b04bbb55dafc49ffbaae3f2a5c0313936116490324ed19f79639be0e9d96",
+			"gitBlob": "9f0e7795d92ada7038470d17129ccb1ff148d57d"
+		},
+		{
+			"path": "src/vs/editor/contrib/indentation/test/browser/indentationLineProcessor.test.ts",
+			"sha256": "446bfd6f8f003e952a04e05fa12cd439788edf19e8b1dfc55247eb2ad5d060d4",
+			"gitBlob": "8c2609f56c19311534903dcb7a1233c586b58b97"
+		},
+		{
+			"path": "src/vs/editor/contrib/linesOperations/browser/copyLinesCommand.ts",
+			"sha256": "8e77ac52db54fc056b07bc7ef4c16888a382fd21c1cdd4771101834b8e3ab892",
+			"gitBlob": "ccc16cd5360cf8ddc08ef168e74bab2e02da8de3"
+		},
+		{
+			"path": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+			"sha256": "19d641073851f08667c316c4a0571e3739ecdd1c5465d8c44eacf395a3c2a91c",
+			"gitBlob": "8e69736c87b960fe13c23fadfb4abbfba47ccde7"
+		},
+		{
+			"path": "src/vs/editor/contrib/linesOperations/browser/moveLinesCommand.ts",
+			"sha256": "2487262e3671dc4de096410dc13e85df3dd0950525016476e3fe547f372195c2",
+			"gitBlob": "63e736652b0b3724a54edfd3d4d71e81894c801a"
+		},
+		{
+			"path": "src/vs/editor/contrib/linesOperations/browser/sortLinesCommand.ts",
+			"sha256": "379989ea9963af6b63bb50fe9dfb3456370f68d26d6faf54ff79e7424afdf8a5",
+			"gitBlob": "8a04963e973c34135284d47b0eacdefa7ad239d3"
+		},
+		{
+			"path": "src/vs/editor/contrib/linesOperations/test/browser/copyLinesCommand.test.ts",
+			"sha256": "7123e3d2506f16348a9646d8db07b5f64c40c964d46811cb733f56031acec431",
+			"gitBlob": "763389a5ddf8a256eb0b672d0f0fbaab8e5a159a"
+		},
+		{
+			"path": "src/vs/editor/contrib/linesOperations/test/browser/linesOperations.test.ts",
+			"sha256": "952c06d911b08caba30f7b595dd24dde99610a44261400398d57ccf890276e1e",
+			"gitBlob": "b599882be99be53e0a2ce4b7d24baa9575a6752f"
+		},
+		{
+			"path": "src/vs/editor/contrib/linesOperations/test/browser/moveLinesCommand.test.ts",
+			"sha256": "18accf919900ef4a9fff3c54fd88999c3876cb00016d608d95dbe3c55e1908c9",
+			"gitBlob": "d7d8ce6ee0e3c6a2af576ac6f628e3de384141d8"
+		},
+		{
+			"path": "src/vs/editor/contrib/linesOperations/test/browser/sortLinesCommand.test.ts",
+			"sha256": "e5947ae568527a3833d6476235738c04df6eb6385a939d7911405ea0650513fe",
+			"gitBlob": "3e79cb3436ed19fb182fb21ce70df708353b66bf"
+		},
+		{
+			"path": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+			"sha256": "6b5770a41581b0fa14124b712db6f7ac091974bea9a7bfbd6911c28046898f70",
+			"gitBlob": "8e944c23c3f92f4eb506aed66c7a88207e614c81"
+		},
+		{
+			"path": "src/vs/editor/contrib/wordOperations/test/browser/wordOperations.test.ts",
+			"sha256": "3943d1ceb8808b25fe5e7f7cd80328fc5a69c2cc73508f2edb57a26b1ad78d49",
+			"gitBlob": "f545a46aa8edb554c86c4606373c3b3bb73dc9ea"
+		},
+		{
+			"path": "src/vs/editor/contrib/wordOperations/test/browser/wordTestUtils.ts",
+			"sha256": "e125d51cb98f63719d1ed6fb58613a342615bdccb56b0fcf2030030a55cbc786",
+			"gitBlob": "36ed4fa2055d53963bb7af935b062965adf7a4bd"
+		},
+		{
+			"path": "src/vs/editor/test/browser/commands/shiftCommand.test.ts",
+			"sha256": "0c742ab9d59e74c3e29a31e871ddde4f2cdebcac8d5545bf8769ecd3bb5eaade",
+			"gitBlob": "9e78a5568ec0002757ebb2bc0a8cb4fd0b5b534a"
+		},
+		{
+			"path": "src/vs/editor/test/browser/commands/sideEditing.test.ts",
+			"sha256": "3dc856d68e5fd11634c80b611999b35c783c6ea1b686ff99deacc5d90ae0f0ad",
+			"gitBlob": "77365328f0363ad1069fce9bc6cb88eeb0cef136"
+		},
+		{
+			"path": "src/vs/editor/test/browser/commands/trimTrailingWhitespaceCommand.test.ts",
+			"sha256": "e499a9bac2356f14bb8f71cc598fad4ed3042eecfecfa40d934a777f53a61d10",
+			"gitBlob": "3de2f356e81b04b2821f5765f49481a5d6868d09"
+		},
+		{
+			"path": "src/vs/editor/test/browser/config/testConfiguration.ts",
+			"sha256": "8d4500de907305575f601666f19ffa9cd79aa0ef9f20ccb58ed9007a9855adae",
+			"gitBlob": "4edde02907a56984a80eadac3b9a6cc422bce3d5"
+		},
+		{
+			"path": "src/vs/editor/test/browser/controller/columnSelectionPaste.test.ts",
+			"sha256": "4b584bd051a87d4de67eb93e1e379e0b437f9f4743312880eec8d972de402526",
+			"gitBlob": "d68e935811c0a1efe5b701e90cce9be8b5246512"
+		},
+		{
+			"path": "src/vs/editor/test/browser/controller/cursor.test.ts",
+			"sha256": "dbad126c7f85414d02f433162f04505794d81cfa093b3f31d9a0fe3d795200d0",
+			"gitBlob": "48f2d9ae4c76cf8c0047cb15a93f706c9a4f503c"
+		},
+		{
+			"path": "src/vs/editor/test/browser/controller/cursorMoveCommand.test.ts",
+			"sha256": "677d71e68e359dee21c4332027ef1bbb29fac231d84b2a2c2041ea9849cca3f8",
+			"gitBlob": "f0f79d731d105835c6da22c106ff04f1b42a7508"
+		},
+		{
+			"path": "src/vs/editor/test/browser/editorTestServices.ts",
+			"sha256": "bf87e261e10ec882265a513d8ffb49a4490a54805b725131d9e81b17497dd33c",
+			"gitBlob": "38594483bac3e8a127aa352ba23ba1b8302771b4"
+		},
+		{
+			"path": "src/vs/editor/test/browser/testCodeEditor.ts",
+			"sha256": "da9252d712ad25536badb06bbd1bc73a6c0c1bbfb601b146f3a9e2f8ec477c3d",
+			"gitBlob": "1099c46f953600f40a5039775ce6b5eb6c348862"
+		},
+		{
+			"path": "src/vs/editor/test/browser/testCommand.ts",
+			"sha256": "c416ef9a39fe510d0668cb811b2a9c061c3493f8b39c0193252216c90676992a",
+			"gitBlob": "2d54a5f2eb47bad35d4c7d2a55fe764e1245418a"
+		},
+		{
+			"path": "src/vs/editor/test/common/controller/cursorAtomicMoveOperations.test.ts",
+			"sha256": "cbdaa19512430a6e5ad38b3b34ef73b17d290b59038380e89d62ba4d17782afe",
+			"gitBlob": "819c2b9622ef037292d7c8aadcf85ac179cd42c2"
+		},
+		{
+			"path": "src/vs/editor/test/common/languages/defaultDocumentColorsComputer.test.ts",
+			"sha256": "53aed669d038d5b0b9cdd064d4ecb0073541474dd5faaa96c2ec1d61626c7d7f",
+			"gitBlob": "9429ae71da74e5ae78695c3376d8604e55bb9b14"
+		},
+		{
+			"path": "src/vs/editor/test/common/modes/languageConfiguration.test.ts",
+			"sha256": "c65d6e1096ca37e0826ea8088b5d873be31e580dc71978ddb70c4d3d620772fd",
+			"gitBlob": "f6e4fb34a93e4ec8cae769009a112a7af83e716d"
+		},
+		{
+			"path": "src/vs/editor/test/common/modes/supports/autoClosingPairsRules.ts",
+			"sha256": "859f865649c54ea44570e002908ba0898f70585fc6212414eeee2843783a0937",
+			"gitBlob": "d9e226ee0db9b6f9b8d5e30b23731fe175356d50"
+		},
+		{
+			"path": "src/vs/editor/test/common/modes/supports/bracketRules.ts",
+			"sha256": "b978686c812774afa9e5f8abcee3961e4c08377e5f4c9d4ecb00d29a8281dd3a",
+			"gitBlob": "0ce5793a4179a6ba1d7184588f0608ed7d44ac61"
+		},
+		{
+			"path": "src/vs/editor/test/common/modes/supports/characterPair.test.ts",
+			"sha256": "dd63912cdf9b3dafbbb9ef2432f8296521264198d907dafbb05c11f268c3a8e9",
+			"gitBlob": "0e0f4e019223e937da4e837cbf71fd1b875ff5c9"
+		},
+		{
+			"path": "src/vs/editor/test/common/modes/supports/electricCharacter.test.ts",
+			"sha256": "08c7ba1a7c91c57112f6f6140dc867ddbe575ae61ce08f9b9a4b1ea29e780bb3",
+			"gitBlob": "f6258de670ffabc842aaf11b96693113f9724bfc"
+		},
+		{
+			"path": "src/vs/editor/test/common/modes/supports/indentationRules.ts",
+			"sha256": "88c7ec74d76454ecaedf8533f744eed863dfd1460275474564c46ddf8eeca496",
+			"gitBlob": "80fec490b9a62c3055a54177286ccb2781a20291"
+		},
+		{
+			"path": "src/vs/editor/test/common/modes/supports/onEnter.test.ts",
+			"sha256": "aa6a2d7f8d77a778a40c1f26d844108114114df602891fdf0568bc4155700045",
+			"gitBlob": "901ad06fb4e5459c0c26820037a710cd7505990d"
+		},
+		{
+			"path": "src/vs/editor/test/common/modes/supports/onEnterRules.ts",
+			"sha256": "e456e12c721a95d728a989cf836723f2b32364fc9cfcac7ec0665156da7e917d",
+			"gitBlob": "8b52dd28c01079a7ce0a0509fb425f8d6785f299"
+		},
+		{
+			"path": "src/vs/editor/test/common/modes/supports/richEditBrackets.test.ts",
+			"sha256": "1530c9ade708a80e807f925efba6b31a21eacecb4a126e9220f0fbabc02879b5",
+			"gitBlob": "27f27e7d54ec4a53bf1eeda56972b5dae15bfb78"
+		},
+		{
+			"path": "src/vs/editor/test/common/modes/supports/tokenization.test.ts",
+			"sha256": "62e91816837281f0ff48e0ddf67a305a8b946077b3f53d96f89bc9507dab3453",
+			"gitBlob": "7ce45c768aac1e1d7eb567cd0f61a26e80072e27"
+		},
+		{
+			"path": "src/vs/editor/test/common/modes/testLanguageConfigurationService.ts",
+			"sha256": "0d869502ff6f95520fe601be8c55608e97cffd9a5d1b5060fb7f6737cf4def35",
+			"gitBlob": "fb3a5042571cd82b7c9381ad150157f23abb91c9"
+		},
+		{
+			"path": "src/vs/editor/test/common/modesTestUtils.ts",
+			"sha256": "39ca718f129cfa090771d8c51a7b2f5179955b3b75f5716c2c8aee4c5a41b1db",
+			"gitBlob": "509eff0ea8a09f8e5580451421832f2a7cb82d89"
+		},
+		{
+			"path": "src/vs/editor/test/common/services/testEditorWorkerService.ts",
+			"sha256": "91ab2aeb398a24ad76b86b202838306ee7d2178cedaa9d714c82cd28e308ffa1",
+			"gitBlob": "04ea7927fc8fe4737eb3a4cb2b299e3e4bd2b0b1"
+		},
+		{
+			"path": "src/vs/editor/test/common/services/testTextResourcePropertiesService.ts",
+			"sha256": "b80cbc9b76591297dc6a48ebc32522450501e8a6b59305a1b5f3c8679adb59c6",
+			"gitBlob": "77a92fa0ee33647d56db24e7ded421403e184774"
+		},
+		{
+			"path": "src/vs/editor/test/common/services/testTreeSitterLibraryService.ts",
+			"sha256": "c39f169efce2b95b2382f957643cdd865ccb0da89dee96587398b207a8462b2c",
+			"gitBlob": "7c7afa4f66047d145bf3cee9936dd547142551cf"
+		},
+		{
+			"path": "src/vs/editor/test/common/testTextModel.ts",
+			"sha256": "ae993b361954f1d4dcfd0732a9197e92f748a0172f8c07027ab60ce28b3180b5",
+			"gitBlob": "4f144cd7918d3e1d723a0900d604480934057ef1"
+		},
+		{
+			"path": "src/vs/nls.ts",
+			"sha256": "537a1d24fd17c9361626c2b7ebef194d55218f54b216817b3de87cf0a90d6bac",
+			"gitBlob": "937a0f071669a89ce3747286db8259e167970789"
+		},
+		{
+			"path": "src/vs/platform/accessibility/common/accessibility.ts",
+			"sha256": "a3e5899930b78e9679d42c958c65d67a5b4696642279c94e0e1aa6e7eb78defd",
+			"gitBlob": "741d5fffc5b34361b6e5bb75d0d1c88380cf3ae8"
+		},
+		{
+			"path": "src/vs/platform/accessibility/test/common/testAccessibilityService.ts",
+			"sha256": "565ebd05fd77bb7644c2ba8251b3d3b70361e83fdd23fdf5ad63bb871a0fe07d",
+			"gitBlob": "6ef551ba9f21b3677e0c480f4b99c5b852e2ea22"
+		},
+		{
+			"path": "src/vs/platform/actions/common/actions.ts",
+			"sha256": "3dbff57a21af5345cd8a70109226a15804287cca18b6583eee190196b3c45470",
+			"gitBlob": "79437f1265f2f7682e0169f853fe6b5d5b97a39d"
+		},
+		{
+			"path": "src/vs/platform/clipboard/common/clipboardService.ts",
+			"sha256": "1ff29fea5f01733fc782f716df2b888554ca5763086188dcb0d900be0485170b",
+			"gitBlob": "4dd5fa228d7781d3fa8e290895db12e43b179e2c"
+		},
+		{
+			"path": "src/vs/platform/clipboard/test/common/testClipboardService.ts",
+			"sha256": "70e1f855b9fe6dc3693b50c15f86c59959b686fd2db7ac4205003111a8825418",
+			"gitBlob": "1d0b8584ac3c9d3faba87805144d5c8b615043af"
+		},
+		{
+			"path": "src/vs/platform/commands/common/commands.ts",
+			"sha256": "61b0d5d3ef6c441f193e1fe8a17dd6628016e073d8036a0aafc3999a41322e5a",
+			"gitBlob": "cb8d628d978d267b3ca26e75094e46c063c41d5d"
+		},
+		{
+			"path": "src/vs/platform/configuration/common/configuration.ts",
+			"sha256": "9d182e8104741d813c7a2d9309e3429b413699c71fecd3454595d567efabbd23",
+			"gitBlob": "bf8939de98d62230b8a1ce48f822e4a370078b21"
+		},
+		{
+			"path": "src/vs/platform/configuration/common/configurationRegistry.ts",
+			"sha256": "4feb5fc45d679063ea6752a5a4bfdd952aab7b9e55dbf62ff7d085dd48207185",
+			"gitBlob": "3dd2e4d8a4a2dfa092014643fa3620a57c3c76b4"
+		},
+		{
+			"path": "src/vs/platform/configuration/test/common/testConfigurationService.ts",
+			"sha256": "1a696d0f2a1db9c35a6a8499be949b1eb4f6eb4fe94a3837cb5f0c0d9a0dae7d",
+			"gitBlob": "e25fcd7c71ddefa7f180d5478112b34b2fb1bf40"
+		},
+		{
+			"path": "src/vs/platform/contextkey/common/contextkey.ts",
+			"sha256": "b555614d778a809899ff40e42f50861d55bf3aac2c4b3fafb112d1911e8a6a4f",
+			"gitBlob": "42b2dc4dfe3bfffc546da40dfad758867769b028"
+		},
+		{
+			"path": "src/vs/platform/contextkey/common/contextkeys.ts",
+			"sha256": "9993e0f7a553f6d96d4ae674fe0abef07730ea417273d9d0e966b441c5b25ca7",
+			"gitBlob": "606fcc058a1cd0253ad5abe1b968507697a85570"
+		},
+		{
+			"path": "src/vs/platform/contextkey/common/scanner.ts",
+			"sha256": "d26faea0a81798a70810a3f72dc950a9c9eefa29bb42f708a99ce65e0cca8300",
+			"gitBlob": "68aa70135069945a56b7ac818eb453f6881184bd"
+		},
+		{
+			"path": "src/vs/platform/dataChannel/common/dataChannel.ts",
+			"sha256": "e5aa47c97ec63c95404e438db7a56e0ad186fdd9b9cf629faaf4e409fc97d3df",
+			"gitBlob": "e5a34ae60a7d77dbbc05d34a27579bb45be11132"
+		},
+		{
+			"path": "src/vs/platform/dialogs/common/dialogs.ts",
+			"sha256": "22772cb6bf46e0cf863ebada43655b462eb2b37eb554015018cce6b9ee77a849",
+			"gitBlob": "49350bb4cf5f2385bcdd2964dab09f6b8ee6718e"
+		},
+		{
+			"path": "src/vs/platform/dialogs/test/common/testDialogService.ts",
+			"sha256": "36106ab93206672c28935dc9054662c998eb6f7a5432f3a7354bc5e8c70eb36f",
+			"gitBlob": "a2fa5857bc866444e1c875d1ca6f0c0b5bff2620"
+		},
+		{
+			"path": "src/vs/platform/dnd/browser/dnd.ts",
+			"sha256": "8a72a731234d8223a2eb5a4eaa7d9acd3b5850267c2982d2221141762ddfdccb",
+			"gitBlob": "7f8539595d5494055a6adbac714b79f6d364cc0d"
+		},
+		{
+			"path": "src/vs/platform/editor/common/editor.ts",
+			"sha256": "420dd0bf06d6ba4d05a78af82392d80859db700f538b77afa15cbe9fce3774d0",
+			"gitBlob": "40471907728b324e6195ad6bf6ba78985ee5e16b"
+		},
+		{
+			"path": "src/vs/platform/environment/common/environment.ts",
+			"sha256": "bf6fc44bf7592d01bb2e54526fc403111437f9feef3f64bbe45fb7402ce5cdf5",
+			"gitBlob": "e48b5859e7a2e3b7228b70bb22d17bd242ab4b6d"
+		},
+		{
+			"path": "src/vs/platform/files/browser/htmlFileSystemProvider.ts",
+			"sha256": "aebeff47ba12c40f4fa11f40f53ab2efd8e4a2fdbab99162f5829507d8887272",
+			"gitBlob": "5b11d2684cc2ae15efee08a3761b64bc7de438d6"
+		},
+		{
+			"path": "src/vs/platform/files/browser/webFileSystemAccess.ts",
+			"sha256": "fbf6900abb87c990ee24a4ac313c3f66c288b7dd2dd0224ae0247c287df99b55",
+			"gitBlob": "31bdfbf8c1ad987721b2f86101e04ddce633deae"
+		},
+		{
+			"path": "src/vs/platform/files/common/files.ts",
+			"sha256": "59c2befa5bfb43bf8c95f1a17dc664321cc8414b8766d3900e681e32e290b4d6",
+			"gitBlob": "5f0f03d82b682c363b4c06f7bb630053f4307f2e"
+		},
+		{
+			"path": "src/vs/platform/hover/browser/hover.ts",
+			"sha256": "468e4394a5ec4e35f476b036ef88ae92f8e9a7713badb7b31da4d8d518bd4f93",
+			"gitBlob": "a140dca19ae3da4f31c829c354466a9416ad70ba"
+		},
+		{
+			"path": "src/vs/platform/hover/test/browser/nullHoverService.ts",
+			"sha256": "d20e39aa9cc07986e1c3ee2c6683e1186f49a75f85288a8b2a523ac1c0235a13",
+			"gitBlob": "30f1e122c3859a88818420b0eb17c05f0c72e786"
+		},
+		{
+			"path": "src/vs/platform/instantiation/common/descriptors.ts",
+			"sha256": "3822bb2986b64bbf1eb4f644eaf5a83056a7537b9d0450bea83a552dd8c48975",
+			"gitBlob": "e259eba13f22f5b3c0c8af37cedfbeedb649ceb9"
+		},
+		{
+			"path": "src/vs/platform/instantiation/common/extensions.ts",
+			"sha256": "40de914f6ca92f36c0dde943616e0b573c9a5e6f6df29213d7ec7348a388cf5d",
+			"gitBlob": "e59cc837cc633dac0445d59b7d03dbc6c9dc783a"
+		},
+		{
+			"path": "src/vs/platform/instantiation/common/graph.ts",
+			"sha256": "b8ae77bb498c985066239a4c819882530a933768ae0e4bb399bc43de78f71f42",
+			"gitBlob": "2882c62e843458d2507a960cf7e6a66082224a24"
+		},
+		{
+			"path": "src/vs/platform/instantiation/common/instantiation.ts",
+			"sha256": "87247ec79a014320fd3d3d7a4a763308b94219c95a9cf58b53c3e3a1e3aa89a6",
+			"gitBlob": "b879acb0ee8da5a824321bd1b9925219fe07af94"
+		},
+		{
+			"path": "src/vs/platform/instantiation/common/instantiationService.ts",
+			"sha256": "a7da6fb0279c3a208c85752b6b73d2598e2eac2d7fcf90bdd7920562d0bb2c01",
+			"gitBlob": "4a74583aaa8341740ded8c5d70df8c527de8b7a8"
+		},
+		{
+			"path": "src/vs/platform/instantiation/common/serviceCollection.ts",
+			"sha256": "e134c3dcdb78b28aaedff75783fbb3a90401765cff13f176daea9f78672eb161",
+			"gitBlob": "dbd336f182d3cb5013aec40f86d74b51f290d2e7"
+		},
+		{
+			"path": "src/vs/platform/instantiation/test/common/instantiationServiceMock.ts",
+			"sha256": "dc7b42552b0801dd31cb688dcdf29b6cf5a4b8a868fff5daae6532839551a244",
+			"gitBlob": "47b7f5e1e6c318ebf346c45bbd21653e2e7a88fc"
+		},
+		{
+			"path": "src/vs/platform/jsonschemas/common/jsonContributionRegistry.ts",
+			"sha256": "60bca0ed59e663c66a04baee0782ee65736d64312a711ca55d1586c78202a9f9",
+			"gitBlob": "5f37ab3c5876a37db39bce0a29fd43f64836bd77"
+		},
+		{
+			"path": "src/vs/platform/keybinding/common/baseResolvedKeybinding.ts",
+			"sha256": "c2e099a6703a7635913097dd713c96e3d10208cba64356c2bddd8edcd9b8e41f",
+			"gitBlob": "7ca32afff1573022128486ddd1cff27a942b348a"
+		},
+		{
+			"path": "src/vs/platform/keybinding/common/keybinding.ts",
+			"sha256": "fb8ff28fb5431355c9fb9b8cc11f4a44c84eb0455780004074cd8c466d506341",
+			"gitBlob": "d4ce2da9b88ab10e75a9cf90afb1d1601d60c224"
+		},
+		{
+			"path": "src/vs/platform/keybinding/common/keybindingResolver.ts",
+			"sha256": "3a44a3f992b7da3f8b181475819ebf2a85c6aec68ce3f25b8b14de6ff0bbb6b2",
+			"gitBlob": "e1456e4578287d0658ff742df3872dc25bac0275"
+		},
+		{
+			"path": "src/vs/platform/keybinding/common/keybindingsRegistry.ts",
+			"sha256": "183301b303c65d883b16411576eaa123af400f363a68eaef606f78f13f96ba2d",
+			"gitBlob": "f4db31bbca4b427de756db7ab21cf757f0e2906a"
+		},
+		{
+			"path": "src/vs/platform/keybinding/common/resolvedKeybindingItem.ts",
+			"sha256": "6e3caa1bac6c3ec193796524fdcb0691c268b2b6bd56de217c7f462d339c8bec",
+			"gitBlob": "135db192b1d680a961c8c09ee2e7342e99a15c37"
+		},
+		{
+			"path": "src/vs/platform/keybinding/common/usLayoutResolvedKeybinding.ts",
+			"sha256": "877bd7872cb2f49b842f4eb175845c0b97998ac7960347674179dc1f6608a300",
+			"gitBlob": "0cf2a4677f0e2ae64d5afef1e281cd7afdd391c0"
+		},
+		{
+			"path": "src/vs/platform/keybinding/test/common/mockKeybindingService.ts",
+			"sha256": "104847dac7e772381b1869f7dfb833e695396bf062919987378eaff7396ea4a9",
+			"gitBlob": "017e96fd0df7d7bf4bb26b32940aac26c9b32c84"
+		},
+		{
+			"path": "src/vs/platform/log/common/log.ts",
+			"sha256": "9304faab7368e014708eec7a6d46ed4261a828759cc720cd252d5f5b24d0fab9",
+			"gitBlob": "dfb6d92ecb383eda3b3ae5204a13311b72148003"
+		},
+		{
+			"path": "src/vs/platform/notification/common/notification.ts",
+			"sha256": "422446a403da789abf36968401c469b7ee1a86fa66562f93b337c37fbeb21788",
+			"gitBlob": "43db795ae04f720de58010317b50dacc5abcada4"
+		},
+		{
+			"path": "src/vs/platform/notification/common/notificationMessage.ts",
+			"sha256": "3242dc8e3238cc27760db0a189c3830d4abc06c96d4cb61058d10f81ab338f5f",
+			"gitBlob": "c68b88d9e24823a8895013185e4ed6d4df1c6621"
+		},
+		{
+			"path": "src/vs/platform/notification/test/common/testNotificationService.ts",
+			"sha256": "165db77c2ba5b547482c87d78b03b995fea965fda11c6abf4712ca0dc83e00f3",
+			"gitBlob": "2f7fb8ba520dad85ad632ae32748ae9d14798aaf"
+		},
+		{
+			"path": "src/vs/platform/opener/common/opener.ts",
+			"sha256": "3fc12cf0c733dced05eef0f0dc672cc4d5125dc940f3add5b211d7ec7bd737f1",
+			"gitBlob": "4543b5dc597ba696f29bf2850bb0dc1ce3cd6e14"
+		},
+		{
+			"path": "src/vs/platform/opener/test/common/nullOpenerService.ts",
+			"sha256": "9798e496774fc94d093b119c31a428ca610a11e18bb36b6ddb2c3c22eb19eb53",
+			"gitBlob": "f5c0473d7c471b86e1fe858c1449925a5500156f"
+		},
+		{
+			"path": "src/vs/platform/product/common/product.ts",
+			"sha256": "820b8737288eb61f3ed326605253a701d5f04c466b24323521666815897c29ca",
+			"gitBlob": "7f9a5a7364ab42df0bfc388a8d13eccdeea97748"
+		},
+		{
+			"path": "src/vs/platform/quickinput/common/quickInput.ts",
+			"sha256": "4a43f07e423be3a5462b2dfaef9f53d44d713eea20a236910d305696ef96f94d",
+			"gitBlob": "41d59ff8642ebf0ffad00306ccbb2c324c33a2d7"
+		},
+		{
+			"path": "src/vs/platform/registry/common/platform.ts",
+			"sha256": "e8d3c90974603d470686945cbd9c26152b8c66460c8814fe967a413c06893499",
+			"gitBlob": "9beaaf7c25cbb340793fdf209d279abcfb2fa025"
+		},
+		{
+			"path": "src/vs/platform/remote/common/remoteHosts.ts",
+			"sha256": "d7f70b35d27fc24434db1065ff45796868a07ac5768f7910931d4abf2b1b3150",
+			"gitBlob": "e85d88fc9e3e90ea15ad9d1365ae88bad588b208"
+		},
+		{
+			"path": "src/vs/platform/storage/common/storage.ts",
+			"sha256": "af7a157ef6597cf6934edbfc372980208ba8adca4de38094a939622f22ec64bc",
+			"gitBlob": "02d86e15a2776feb4f3af9e805b11bc6af1134d1"
+		},
+		{
+			"path": "src/vs/platform/telemetry/common/commonProperties.ts",
+			"sha256": "f77b95136e9e35660f1c3b75f2123338a895c8491f7588534da849b3247b159a",
+			"gitBlob": "835da0463f211e8003016ddcf39f97a55384fc11"
+		},
+		{
+			"path": "src/vs/platform/telemetry/common/experimentTrigger.ts",
+			"sha256": "5efa44eb38358c28a08c3ed6939240cdef8b41540df698237225ed1f7518af5f",
+			"gitBlob": "711aa7d2897c7d03bb225b2f161decc31c6771fc"
+		},
+		{
+			"path": "src/vs/platform/telemetry/common/telemetry.ts",
+			"sha256": "2dc1b11e26ea8644b8f5bd709d580a160492683106cb272688580eb8b43e5581",
+			"gitBlob": "6d99098ef628e1ecd7bddbdf718d42a4581594de"
+		},
+		{
+			"path": "src/vs/platform/telemetry/common/telemetryUtils.ts",
+			"sha256": "b95d6f7b3b197a436271240fb190c81560bb07e7881ad1f96fdd7d32848766f8",
+			"gitBlob": "15377a807a8f80f5d142b22b1dfbe1dac06fb12a"
+		},
+		{
+			"path": "src/vs/platform/theme/common/colorRegistry.ts",
+			"sha256": "413de95cbb7f751b039158c23fb9f771d4cc3620b4b98fe0bc6d10fa378b6324",
+			"gitBlob": "a2095a5e2b8ecf9515749ed6ff5c76be35e90169"
+		},
+		{
+			"path": "src/vs/platform/theme/common/colorUtils.ts",
+			"sha256": "560b9f61c3a9fef5d99a627b3371fe41c27c4bb3b384d4f257d7290ff464cafc",
+			"gitBlob": "204f678d19190f9ff4adc834ed4069b251f55e67"
+		},
+		{
+			"path": "src/vs/platform/theme/common/colors/baseColors.ts",
+			"sha256": "e72545cdb7e38bb985bed726eab23f11500b48c5469d558f0386a475025cdc53",
+			"gitBlob": "645b49bb4521a036108e2831565d263d496486e0"
+		},
+		{
+			"path": "src/vs/platform/theme/common/colors/chartsColors.ts",
+			"sha256": "0968bd7b3c24de2130b2f893086a44283d7971a26e43a6ff143aad151c406810",
+			"gitBlob": "021d1727b5f7a96f7ba3c18883790b516990e1d6"
+		},
+		{
+			"path": "src/vs/platform/theme/common/colors/confettiColors.ts",
+			"sha256": "edc4ce4ffba23b8836cc23ce58577f9f82bff61fec98a5bfc176a1e878bc02d9",
+			"gitBlob": "79e798d87718a938e6b805f40b096ab3ab7f6e3b"
+		},
+		{
+			"path": "src/vs/platform/theme/common/colors/editorColors.ts",
+			"sha256": "180a2d2657372ef71bbcbf573fbc9ff57b43985e8681c3314fa5c1d12e6b16b1",
+			"gitBlob": "f2e3d6e496f37524dad7f7b0ef268e7c43d5c7e6"
+		},
+		{
+			"path": "src/vs/platform/theme/common/colors/inputColors.ts",
+			"sha256": "943a4244252681e932e50c8321e11b86edc06cdc9a4c70e633329f4aa9c214c7",
+			"gitBlob": "da8e6effc5025a55ff7c4eae1c8c636d52da3ef8"
+		},
+		{
+			"path": "src/vs/platform/theme/common/colors/listColors.ts",
+			"sha256": "f717bb69621f2dd9d871867a74801a3c66c7888b1534ac9f8ec52ea9d916e73f",
+			"gitBlob": "8e345ded0db5b458de59c93707f9620edbb11997"
+		},
+		{
+			"path": "src/vs/platform/theme/common/colors/menuColors.ts",
+			"sha256": "abf9decb1e57b72e217b456926ac91b8b2f60e9f028938fba0a6039d2c214c27",
+			"gitBlob": "e503bf128b1001a71ae81551043cb93aea53f634"
+		},
+		{
+			"path": "src/vs/platform/theme/common/colors/minimapColors.ts",
+			"sha256": "d9053ffb174488c107a281d2c7432403142b918f23085551e13be66b789f4f24",
+			"gitBlob": "273d06bd537f016ae3262d846a1700cded926c99"
+		},
+		{
+			"path": "src/vs/platform/theme/common/colors/miscColors.ts",
+			"sha256": "f118af50acb82490b4de3e04f9ec5fa09f8ef847e02305b5bc7e60e1f9302756",
+			"gitBlob": "ef4b635003f0c14ec60b522130cb0e3796c8ddc8"
+		},
+		{
+			"path": "src/vs/platform/theme/common/colors/quickpickColors.ts",
+			"sha256": "ba21b76bd8b39452de7c9779af2f54979ee445d190922513cab6025261318e5d",
+			"gitBlob": "6b1231537b8738eaf6a53b8d2f1365ed59ce891e"
+		},
+		{
+			"path": "src/vs/platform/theme/common/colors/searchColors.ts",
+			"sha256": "8b9cd5c1d527ed29c92d016268933e37e864a24fdd42df2c181ecdf088b7c419",
+			"gitBlob": "7937f76d08025d4d8efa1c6e947c98ee5a5b9bbf"
+		},
+		{
+			"path": "src/vs/platform/theme/common/theme.ts",
+			"sha256": "65965acd8bfbd3b4648607b7b488314208b9d44e0a5925a8ce435ae5bf939981",
+			"gitBlob": "0f298890998b4f0525fbcae4fd04296ffdea142c"
+		},
+		{
+			"path": "src/vs/platform/theme/common/themeService.ts",
+			"sha256": "954d93a1dfd2673fc8c24a1a82d1f8b5fbf554a5429b983e675c75d27878a61e",
+			"gitBlob": "c9a011b105525677839e6a1f7c855cdcce1948a7"
+		},
+		{
+			"path": "src/vs/platform/theme/test/common/testThemeService.ts",
+			"sha256": "bfbf74d2e28f5f5a325f487a956eb9da68fb9f939873d33581768f3da8f64ef5",
+			"gitBlob": "fbcc3787457cca1d14c246538f93201d7e8654a8"
+		},
+		{
+			"path": "src/vs/platform/undoRedo/common/undoRedo.ts",
+			"sha256": "dfa1be6524c4012f304a4e12d4a33c48ea6944c830db874bd59ba23704d1562a",
+			"gitBlob": "bff14d68aeed1e3b3409cbcef229e3c78db87742"
+		},
+		{
+			"path": "src/vs/platform/undoRedo/common/undoRedoService.ts",
+			"sha256": "ed8b339df6af0f0cf3e70dadcb4000df429073ede510aeb4029a3243ac11aced",
+			"gitBlob": "7544dbfb7a1a141fb806b0620858ed91564fe958"
+		},
+		{
+			"path": "src/vs/platform/uriIdentity/common/uriIdentity.ts",
+			"sha256": "902c9d9e9a4b2cbba3311c27b32c75f0d36aff819b8cea96f83a39edcd2efe4e",
+			"gitBlob": "8bd6be7dfeda01d0645c43f1dc3061dd9d128288"
+		},
+		{
+			"path": "src/vs/platform/userDataProfile/common/userDataProfile.ts",
+			"sha256": "63d7b077e90334a64ad20ca22f6437cbbe9ba68caadc57c3fa2037c8dd84a40d",
+			"gitBlob": "6e800e47805da7473a73dea9339bf4734b53e65f"
+		},
+		{
+			"path": "src/vs/platform/userInteraction/browser/userInteractionService.ts",
+			"sha256": "81ab3fc537eadc8d98d1212d926f1caff59dd6b007e8931ba623de9e7b0a0fb3",
+			"gitBlob": "bb505bedd7485e1a2592f00214966983b70896f1"
+		},
+		{
+			"path": "src/vs/platform/webWorker/browser/webWorkerDescriptor.ts",
+			"sha256": "873fe6fc9b7f8c8ae3356224b9410592796ecd107f3bce3edd3ba321ad0e222e",
+			"gitBlob": "1f579c85bb9bb423bb165f8931f160631a0160b9"
+		},
+		{
+			"path": "src/vs/platform/webWorker/browser/webWorkerService.ts",
+			"sha256": "1190e9c409b6bf34f911cf19e201257d70dd176a32aa5d97cd8a192a2f6ab380",
+			"gitBlob": "fd5150435af63d461e1f33c1f9484a90e311567d"
+		},
+		{
+			"path": "src/vs/platform/workspace/common/workspace.ts",
+			"sha256": "a101c603045269a0b8aa3c913e31081933085c75c5bb0169ec26f0ca7cf9746f",
+			"gitBlob": "0f32dff67e889f9bcbd064ee7893c8bae267613c"
+		}
+	]
+}

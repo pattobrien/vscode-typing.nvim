@@ -1,0 +1,7646 @@
+{
+	"upstream": {
+		"repository": "microsoft/vscode",
+		"tag": "1.150.0",
+		"commit": "c1c08d4bc39acf595a956a93846b9cd257d466af"
+	},
+	"file": "src/vs/editor/test/browser/commands/shiftCommand.test.ts",
+	"languageConfigurations": {
+		"4049031100c91c3e": {
+			"brackets": [
+				[
+					"(",
+					")"
+				],
+				[
+					"[",
+					"]"
+				],
+				[
+					"{",
+					"}"
+				]
+			],
+			"surroundingPairs": [
+				{
+					"open": "{",
+					"close": "}"
+				},
+				{
+					"open": "[",
+					"close": "]"
+				},
+				{
+					"open": "(",
+					"close": ")"
+				},
+				{
+					"open": "<",
+					"close": ">"
+				},
+				{
+					"open": "\"",
+					"close": "\""
+				},
+				{
+					"open": "'",
+					"close": "'"
+				},
+				{
+					"open": "`",
+					"close": "`"
+				}
+			],
+			"folding": {
+				"offSide": true
+			},
+			"colorizedBracketPairs": []
+		},
+		"ecc89414fb9f2c39": {
+			"brackets": [
+				[
+					"(",
+					")"
+				],
+				[
+					"{",
+					"}"
+				],
+				[
+					"[",
+					"]"
+				]
+			],
+			"onEnterRules": [
+				{
+					"beforeText": {
+						"source": "^\\s*\\/\\*\\*(?!\\/)([^\\*]|\\*(?!\\/))*$",
+						"flags": ""
+					},
+					"afterText": {
+						"source": "^\\s*\\*\\/$",
+						"flags": ""
+					},
+					"action": {
+						"indentAction": "indentOutdent",
+						"appendText": " * "
+					}
+				},
+				{
+					"beforeText": {
+						"source": "^\\s*\\/\\*\\*(?!\\/)([^\\*]|\\*(?!\\/))*$",
+						"flags": ""
+					},
+					"action": {
+						"indentAction": "none",
+						"appendText": " * "
+					}
+				},
+				{
+					"beforeText": {
+						"source": "^(\\t|[ ])*[ ]\\*([ ]([^\\*]|\\*(?!\\/))*)?$",
+						"flags": ""
+					},
+					"previousLineText": {
+						"source": "(?=^(\\s*(\\/\\*\\*|\\*)).*)(?=(?!(\\s*\\*\\/)))",
+						"flags": ""
+					},
+					"action": {
+						"indentAction": "none",
+						"appendText": "* "
+					}
+				},
+				{
+					"beforeText": {
+						"source": "^(\\t|[ ])*[ ]\\*\\/\\s*$",
+						"flags": ""
+					},
+					"action": {
+						"indentAction": "none",
+						"removeText": 1
+					}
+				},
+				{
+					"beforeText": {
+						"source": "^(\\t|[ ])*[ ]\\*[^/]*\\*\\/\\s*$",
+						"flags": ""
+					},
+					"action": {
+						"indentAction": "none",
+						"removeText": 1
+					}
+				},
+				{
+					"beforeText": {
+						"source": "^\\s*(\\bcase\\s.+:|\\bdefault:)$",
+						"flags": ""
+					},
+					"afterText": {
+						"source": "^(?!\\s*(\\bcase\\b|\\bdefault\\b))",
+						"flags": ""
+					},
+					"action": {
+						"indentAction": "indent"
+					}
+				},
+				{
+					"previousLineText": {
+						"source": "^\\s*(((else ?)?if|for|while)\\s*\\(.*\\)\\s*|else\\s*)$",
+						"flags": ""
+					},
+					"beforeText": {
+						"source": "^\\s+([^{i\\s]|i(?!f\\b))",
+						"flags": ""
+					},
+					"action": {
+						"indentAction": "outdent"
+					}
+				},
+				{
+					"beforeText": {
+						"source": "^.*\\([^\\)]*$",
+						"flags": ""
+					},
+					"afterText": {
+						"source": "^\\s*\\).*$",
+						"flags": ""
+					},
+					"action": {
+						"indentAction": "indentOutdent",
+						"appendText": "\t"
+					}
+				},
+				{
+					"beforeText": {
+						"source": "^.*\\{[^\\}]*$",
+						"flags": ""
+					},
+					"afterText": {
+						"source": "^\\s*\\}.*$",
+						"flags": ""
+					},
+					"action": {
+						"indentAction": "indentOutdent",
+						"appendText": "\t"
+					}
+				},
+				{
+					"beforeText": {
+						"source": "^.*\\[[^\\]]*$",
+						"flags": ""
+					},
+					"afterText": {
+						"source": "^\\s*\\].*$",
+						"flags": ""
+					},
+					"action": {
+						"indentAction": "indentOutdent",
+						"appendText": "\t"
+					}
+				}
+			]
+		}
+	},
+	"options": {
+		"319ed17cb3d2c0d4": {
+			"tabSize": 4,
+			"indentSize": 4,
+			"insertSpaces": true,
+			"trimAutoWhitespace": true,
+			"defaultEOL": "lf",
+			"readOnly": false,
+			"stickyTabStops": false,
+			"useTabStops": true,
+			"trimWhitespaceOnDelete": false,
+			"wordSeparators": "`~!@#$%^&*()-=+[{]}\\|;:'\",.<>/?",
+			"wordSegmenterLocales": [],
+			"emptySelectionClipboard": true,
+			"multiCursorMergeOverlapping": true,
+			"multiCursorPaste": "spread",
+			"multiCursorLimit": 10000,
+			"autoClosingBrackets": "languageDefined",
+			"autoClosingComments": "languageDefined",
+			"autoClosingQuotes": "languageDefined",
+			"autoClosingDelete": "auto",
+			"autoClosingOvertype": "auto",
+			"autoSurround": "languageDefined",
+			"autoIndent": "full",
+			"autoIndentOnPaste": false,
+			"autoIndentOnPasteWithinString": true,
+			"formatOnType": false,
+			"formatOnPaste": false,
+			"columnSelection": false,
+			"overtypeOnPaste": true,
+			"blockCommentStartToken": null
+		}
+	},
+	"tests": {
+		"Editor Commands - ShiftCommand Bug 9503: Shifting without any selection": {
+			"title": "Bug 9503: Shifting without any selection",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"Bug 9503: Shifting without any selection"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 0,
+										"column": 0
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\tMy First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 1
+								},
+								"active": {
+									"line": 0,
+									"column": 1
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand shift on single line selection 1": {
+			"title": "shift on single line selection 1",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"shift on single line selection 1"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 2
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 2
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 2
+									},
+									"active": {
+										"line": 0,
+										"column": 0
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 2
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\tMy First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 3
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand shift on single line selection 2": {
+			"title": "shift on single line selection 2",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"shift on single line selection 2"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 2
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 2
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 0,
+										"column": 2
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 2
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\tMy First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 3
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand simple shift": {
+			"title": "simple shift",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"simple shift"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 1,
+										"column": 0
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\tMy First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand shifting on two separate lines": {
+			"title": "shifting on two separate lines",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"shifting on two separate lines"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 1,
+										"column": 0
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\tMy First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 1,
+					"editor": 1,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 0
+								},
+								"active": {
+									"line": 2,
+									"column": 0
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\tMy First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\tMy First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 0
+								},
+								"active": {
+									"line": 2,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 1,
+					"editor": 1,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 1,
+										"column": 0
+									},
+									"active": {
+										"line": 2,
+										"column": 0
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\tMy First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 0
+								},
+								"active": {
+									"line": 2,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\tMy First Line",
+							"\t\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 0
+								},
+								"active": {
+									"line": 2,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand shifting on two lines": {
+			"title": "shifting on two lines",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"shifting on two lines"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 1
+								},
+								"active": {
+									"line": 1,
+									"column": 1
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 1
+								},
+								"active": {
+									"line": 1,
+									"column": 1
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 1
+									},
+									"active": {
+										"line": 1,
+										"column": 1
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 1
+								},
+								"active": {
+									"line": 1,
+									"column": 1
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\tMy First Line",
+							"\t\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 2
+								},
+								"active": {
+									"line": 1,
+									"column": 1
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand shifting on two lines again": {
+			"title": "shifting on two lines again",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"shifting on two lines again"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 1
+								},
+								"active": {
+									"line": 0,
+									"column": 1
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 1
+								},
+								"active": {
+									"line": 0,
+									"column": 1
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 1,
+										"column": 1
+									},
+									"active": {
+										"line": 0,
+										"column": 1
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 1
+								},
+								"active": {
+									"line": 0,
+									"column": 1
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\tMy First Line",
+							"\t\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 1
+								},
+								"active": {
+									"line": 0,
+									"column": 2
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand shifting at end of file": {
+			"title": "shifting at end of file",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"shifting at end of file"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 3,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 1
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 3,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 1
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 3,
+										"column": 0
+									},
+									"active": {
+										"line": 4,
+										"column": 1
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 3,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 1
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"\t123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 3,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 2
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand issue #1120 TAB should not indent empty lines in a multi-line selection": {
+			"title": "issue #1120 TAB should not indent empty lines in a multi-line selection",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"issue #1120 TAB should not indent empty lines in a multi-line selection"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 1
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 1
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 4,
+										"column": 1
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 1
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\tMy First Line",
+							"\t\t\tMy Second Line",
+							"\t\tThird Line",
+							"",
+							"\t123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 2
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 1,
+					"editor": 1,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 3,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 0
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 3,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 1,
+					"editor": 1,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 3,
+										"column": 0
+									},
+									"active": {
+										"line": 4,
+										"column": 0
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 3,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"\t",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 3,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand unshift on single line selection 1": {
+			"title": "unshift on single line selection 1",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"unshift on single line selection 1"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 2
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 2
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 1,
+										"column": 2
+									},
+									"active": {
+										"line": 1,
+										"column": 0
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 2
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 2
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand unshift on single line selection 2": {
+			"title": "unshift on single line selection 2",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"unshift on single line selection 2"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 2
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 2
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 1,
+										"column": 0
+									},
+									"active": {
+										"line": 1,
+										"column": 2
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 2
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 2
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand simple unshift": {
+			"title": "simple unshift",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"simple unshift"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": true,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 1,
+										"column": 0
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand unshifting on two lines 1": {
+			"title": "unshifting on two lines 1",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"unshifting on two lines 1"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 1
+								},
+								"active": {
+									"line": 1,
+									"column": 1
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 1
+								},
+								"active": {
+									"line": 1,
+									"column": 1
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": true,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 1
+									},
+									"active": {
+										"line": 1,
+										"column": 1
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 1
+								},
+								"active": {
+									"line": 1,
+									"column": 1
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 1
+								},
+								"active": {
+									"line": 1,
+									"column": 1
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand unshifting on two lines 2": {
+			"title": "unshifting on two lines 2",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"unshifting on two lines 2"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 2
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 2
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": true,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 1,
+										"column": 2
+									},
+									"active": {
+										"line": 1,
+										"column": 0
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 2
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 1
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand unshifting at the end of the file": {
+			"title": "unshifting at the end of the file",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"unshifting at the end of the file"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 3,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 1
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 3,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 1
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": true,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 3,
+										"column": 0
+									},
+									"active": {
+										"line": 4,
+										"column": 1
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 3,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 1
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 3,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 1
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand unshift many times + shift": {
+			"title": "unshift many times + shift",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"unshift many times + shift"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 3
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 3
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": true,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 4,
+										"column": 3
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 3
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\tMy Second Line",
+							"Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 3
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 1,
+					"editor": 1,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 3
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\tMy Second Line",
+							"Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\tMy Second Line",
+							"Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 3
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 1,
+					"editor": 1,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": true,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 4,
+										"column": 3
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\tMy Second Line",
+							"Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 3
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"My Second Line",
+							"Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 3
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 2,
+					"editor": 2,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 3
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"My Second Line",
+							"Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"My Second Line",
+							"Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 3
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 2,
+					"editor": 2,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 4,
+										"column": 3
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"My Second Line",
+							"Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 3
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\tMy First Line",
+							"\tMy Second Line",
+							"\tThird Line",
+							"",
+							"\t123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 4
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand Bug 9119: Unshift from first column doesn't work": {
+			"title": "Bug 9119: Unshift from first column doesn't work",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"Bug 9119: Unshift from first column doesn't work"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": true,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 1,
+										"column": 0
+									},
+									"active": {
+										"line": 1,
+										"column": 0
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\t\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"My First Line",
+							"\tMy Second Line",
+							"    Third Line",
+							"",
+							"123"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 1,
+									"column": 0
+								},
+								"active": {
+									"line": 1,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand issue #348: indenting around doc block comments": {
+			"title": "issue #348: indenting around doc block comments",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"issue #348: indenting around doc block comments"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 19
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "commentMode",
+						"languageConfigurations": {
+							"commentMode": "ecc89414fb9f2c39"
+						},
+						"eol": "\n",
+						"lines": [
+							"",
+							"/**",
+							" * a doc comment",
+							" */",
+							"function hello() {}"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "commentMode",
+						"languageConfigurations": {
+							"commentMode": "ecc89414fb9f2c39"
+						},
+						"eol": "\n",
+						"lines": [
+							"",
+							"/**",
+							" * a doc comment",
+							" */",
+							"function hello() {}"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 19
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 4,
+										"column": 19
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "commentMode",
+						"languageConfigurations": {
+							"commentMode": "ecc89414fb9f2c39"
+						},
+						"eol": "\n",
+						"lines": [
+							"",
+							"/**",
+							" * a doc comment",
+							" */",
+							"function hello() {}"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 19
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "commentMode",
+						"languageConfigurations": {
+							"commentMode": "ecc89414fb9f2c39"
+						},
+						"eol": "\n",
+						"lines": [
+							"",
+							"\t/**",
+							"\t * a doc comment",
+							"\t */",
+							"\tfunction hello() {}"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 20
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": [
+						{
+							"kind": "lineTokens",
+							"versionId": 1,
+							"line": 1,
+							"tokens": {
+								"accurate": true,
+								"spans": [
+									[
+										0,
+										"other",
+										"commentMode"
+									]
+								]
+							}
+						},
+						{
+							"kind": "languageIdAtPosition",
+							"versionId": 1,
+							"position": {
+								"line": 1,
+								"column": 3
+							},
+							"languageId": "commentMode"
+						},
+						{
+							"kind": "lineTokens",
+							"versionId": 1,
+							"line": 0,
+							"tokens": {
+								"accurate": true,
+								"spans": [
+									[
+										0,
+										"other",
+										"commentMode"
+									]
+								]
+							}
+						},
+						{
+							"kind": "lineTokens",
+							"versionId": 1,
+							"line": 2,
+							"tokens": {
+								"accurate": true,
+								"spans": [
+									[
+										0,
+										"other",
+										"commentMode"
+									]
+								]
+							}
+						},
+						{
+							"kind": "languageIdAtPosition",
+							"versionId": 1,
+							"position": {
+								"line": 2,
+								"column": 16
+							},
+							"languageId": "commentMode"
+						}
+					]
+				},
+				{
+					"model": 1,
+					"editor": 1,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 19
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "commentMode",
+						"languageConfigurations": {
+							"commentMode": "ecc89414fb9f2c39"
+						},
+						"eol": "\n",
+						"lines": [
+							"",
+							"/**",
+							" * a doc comment",
+							" */",
+							"function hello() {}"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "commentMode",
+						"languageConfigurations": {
+							"commentMode": "ecc89414fb9f2c39"
+						},
+						"eol": "\n",
+						"lines": [
+							"",
+							"/**",
+							" * a doc comment",
+							" */",
+							"function hello() {}"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 19
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 1,
+					"editor": 1,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": true,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 4,
+										"column": 19
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "commentMode",
+						"languageConfigurations": {
+							"commentMode": "ecc89414fb9f2c39"
+						},
+						"eol": "\n",
+						"lines": [
+							"",
+							"/**",
+							" * a doc comment",
+							" */",
+							"function hello() {}"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 19
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "commentMode",
+						"languageConfigurations": {
+							"commentMode": "ecc89414fb9f2c39"
+						},
+						"eol": "\n",
+						"lines": [
+							"",
+							"/**",
+							" * a doc comment",
+							" */",
+							"function hello() {}"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 19
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": [
+						{
+							"kind": "lineTokens",
+							"versionId": 1,
+							"line": 1,
+							"tokens": {
+								"accurate": true,
+								"spans": [
+									[
+										0,
+										"other",
+										"commentMode"
+									]
+								]
+							}
+						},
+						{
+							"kind": "languageIdAtPosition",
+							"versionId": 1,
+							"position": {
+								"line": 1,
+								"column": 3
+							},
+							"languageId": "commentMode"
+						},
+						{
+							"kind": "lineTokens",
+							"versionId": 1,
+							"line": 0,
+							"tokens": {
+								"accurate": true,
+								"spans": [
+									[
+										0,
+										"other",
+										"commentMode"
+									]
+								]
+							}
+						},
+						{
+							"kind": "lineTokens",
+							"versionId": 1,
+							"line": 2,
+							"tokens": {
+								"accurate": true,
+								"spans": [
+									[
+										0,
+										"other",
+										"commentMode"
+									]
+								]
+							}
+						},
+						{
+							"kind": "languageIdAtPosition",
+							"versionId": 1,
+							"position": {
+								"line": 2,
+								"column": 16
+							},
+							"languageId": "commentMode"
+						}
+					]
+				},
+				{
+					"model": 2,
+					"editor": 2,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 20
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "commentMode",
+						"languageConfigurations": {
+							"commentMode": "ecc89414fb9f2c39"
+						},
+						"eol": "\n",
+						"lines": [
+							"\t",
+							"\t/**",
+							"\t * a doc comment",
+							"\t */",
+							"\tfunction hello() {}"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "commentMode",
+						"languageConfigurations": {
+							"commentMode": "ecc89414fb9f2c39"
+						},
+						"eol": "\n",
+						"lines": [
+							"\t",
+							"\t/**",
+							"\t * a doc comment",
+							"\t */",
+							"\tfunction hello() {}"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 20
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 2,
+					"editor": 2,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": true,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 4,
+										"column": 20
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "commentMode",
+						"languageConfigurations": {
+							"commentMode": "ecc89414fb9f2c39"
+						},
+						"eol": "\n",
+						"lines": [
+							"\t",
+							"\t/**",
+							"\t * a doc comment",
+							"\t */",
+							"\tfunction hello() {}"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 20
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "commentMode",
+						"languageConfigurations": {
+							"commentMode": "ecc89414fb9f2c39"
+						},
+						"eol": "\n",
+						"lines": [
+							"",
+							"/**",
+							" * a doc comment",
+							" */",
+							"function hello() {}"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 4,
+									"column": 19
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": [
+						{
+							"kind": "lineTokens",
+							"versionId": 1,
+							"line": 1,
+							"tokens": {
+								"accurate": true,
+								"spans": [
+									[
+										0,
+										"other",
+										"commentMode"
+									]
+								]
+							}
+						},
+						{
+							"kind": "languageIdAtPosition",
+							"versionId": 1,
+							"position": {
+								"line": 1,
+								"column": 4
+							},
+							"languageId": "commentMode"
+						},
+						{
+							"kind": "lineTokens",
+							"versionId": 1,
+							"line": 0,
+							"tokens": {
+								"accurate": true,
+								"spans": [
+									[
+										0,
+										"other",
+										"commentMode"
+									]
+								]
+							}
+						},
+						{
+							"kind": "lineTokens",
+							"versionId": 1,
+							"line": 2,
+							"tokens": {
+								"accurate": true,
+								"spans": [
+									[
+										0,
+										"other",
+										"commentMode"
+									]
+								]
+							}
+						},
+						{
+							"kind": "languageIdAtPosition",
+							"versionId": 1,
+							"position": {
+								"line": 2,
+								"column": 17
+							},
+							"languageId": "commentMode"
+						}
+					]
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand issue #1609: Wrong indentation of block comments": {
+			"title": "issue #1609: Wrong indentation of block comments",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"issue #1609: Wrong indentation of block comments"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 6,
+									"column": 12
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "commentMode",
+						"languageConfigurations": {
+							"commentMode": "ecc89414fb9f2c39"
+						},
+						"eol": "\n",
+						"lines": [
+							"",
+							"/**",
+							" * test",
+							" *",
+							" * @type {number}",
+							" */",
+							"var foo = 0;"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "commentMode",
+						"languageConfigurations": {
+							"commentMode": "ecc89414fb9f2c39"
+						},
+						"eol": "\n",
+						"lines": [
+							"",
+							"/**",
+							" * test",
+							" *",
+							" * @type {number}",
+							" */",
+							"var foo = 0;"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 6,
+									"column": 12
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 6,
+										"column": 12
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "commentMode",
+						"languageConfigurations": {
+							"commentMode": "ecc89414fb9f2c39"
+						},
+						"eol": "\n",
+						"lines": [
+							"",
+							"/**",
+							" * test",
+							" *",
+							" * @type {number}",
+							" */",
+							"var foo = 0;"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 6,
+									"column": 12
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "commentMode",
+						"languageConfigurations": {
+							"commentMode": "ecc89414fb9f2c39"
+						},
+						"eol": "\n",
+						"lines": [
+							"",
+							"\t/**",
+							"\t * test",
+							"\t *",
+							"\t * @type {number}",
+							"\t */",
+							"\tvar foo = 0;"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 6,
+									"column": 13
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": [
+						{
+							"kind": "lineTokens",
+							"versionId": 1,
+							"line": 1,
+							"tokens": {
+								"accurate": true,
+								"spans": [
+									[
+										0,
+										"other",
+										"commentMode"
+									]
+								]
+							}
+						},
+						{
+							"kind": "languageIdAtPosition",
+							"versionId": 1,
+							"position": {
+								"line": 1,
+								"column": 3
+							},
+							"languageId": "commentMode"
+						},
+						{
+							"kind": "lineTokens",
+							"versionId": 1,
+							"line": 0,
+							"tokens": {
+								"accurate": true,
+								"spans": [
+									[
+										0,
+										"other",
+										"commentMode"
+									]
+								]
+							}
+						},
+						{
+							"kind": "lineTokens",
+							"versionId": 1,
+							"line": 2,
+							"tokens": {
+								"accurate": true,
+								"spans": [
+									[
+										0,
+										"other",
+										"commentMode"
+									]
+								]
+							}
+						},
+						{
+							"kind": "languageIdAtPosition",
+							"versionId": 1,
+							"position": {
+								"line": 2,
+								"column": 7
+							},
+							"languageId": "commentMode"
+						},
+						{
+							"kind": "lineTokens",
+							"versionId": 1,
+							"line": 3,
+							"tokens": {
+								"accurate": true,
+								"spans": [
+									[
+										0,
+										"other",
+										"commentMode"
+									]
+								]
+							}
+						},
+						{
+							"kind": "languageIdAtPosition",
+							"versionId": 1,
+							"position": {
+								"line": 3,
+								"column": 2
+							},
+							"languageId": "commentMode"
+						},
+						{
+							"kind": "lineTokens",
+							"versionId": 1,
+							"line": 4,
+							"tokens": {
+								"accurate": true,
+								"spans": [
+									[
+										0,
+										"other",
+										"commentMode"
+									]
+								]
+							}
+						},
+						{
+							"kind": "languageIdAtPosition",
+							"versionId": 1,
+							"position": {
+								"line": 4,
+								"column": 17
+							},
+							"languageId": "commentMode"
+						}
+					]
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand issue #1620: a) Line indent doesn't handle leading whitespace properly": {
+			"title": "issue #1620: a) Line indent doesn't handle leading whitespace properly",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"issue #1620: a) Line indent doesn't handle leading whitespace properly"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 12,
+									"column": 0
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"   Written | Numeric",
+							"       one | 1",
+							"       two | 2",
+							"     three | 3",
+							"      four | 4",
+							"      five | 5",
+							"       six | 6",
+							"     seven | 7",
+							"     eight | 8",
+							"      nine | 9",
+							"       ten | 10",
+							"    eleven | 11",
+							""
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"   Written | Numeric",
+							"       one | 1",
+							"       two | 2",
+							"     three | 3",
+							"      four | 4",
+							"      five | 5",
+							"       six | 6",
+							"     seven | 7",
+							"     eight | 8",
+							"      nine | 9",
+							"       ten | 10",
+							"    eleven | 11",
+							""
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 12,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": true,
+									"useTabStops": false,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 12,
+										"column": 0
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"   Written | Numeric",
+							"       one | 1",
+							"       two | 2",
+							"     three | 3",
+							"      four | 4",
+							"      five | 5",
+							"       six | 6",
+							"     seven | 7",
+							"     eight | 8",
+							"      nine | 9",
+							"       ten | 10",
+							"    eleven | 11",
+							""
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 12,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"       Written | Numeric",
+							"           one | 1",
+							"           two | 2",
+							"         three | 3",
+							"          four | 4",
+							"          five | 5",
+							"           six | 6",
+							"         seven | 7",
+							"         eight | 8",
+							"          nine | 9",
+							"           ten | 10",
+							"        eleven | 11",
+							""
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 12,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand issue #1620: b) Line indent doesn't handle leading whitespace properly": {
+			"title": "issue #1620: b) Line indent doesn't handle leading whitespace properly",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"issue #1620: b) Line indent doesn't handle leading whitespace properly"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 12,
+									"column": 0
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"       Written | Numeric",
+							"           one | 1",
+							"           two | 2",
+							"         three | 3",
+							"          four | 4",
+							"          five | 5",
+							"           six | 6",
+							"         seven | 7",
+							"         eight | 8",
+							"          nine | 9",
+							"           ten | 10",
+							"        eleven | 11",
+							""
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"       Written | Numeric",
+							"           one | 1",
+							"           two | 2",
+							"         three | 3",
+							"          four | 4",
+							"          five | 5",
+							"           six | 6",
+							"         seven | 7",
+							"         eight | 8",
+							"          nine | 9",
+							"           ten | 10",
+							"        eleven | 11",
+							""
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 12,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": true,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": true,
+									"useTabStops": false,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 12,
+										"column": 0
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"       Written | Numeric",
+							"           one | 1",
+							"           two | 2",
+							"         three | 3",
+							"          four | 4",
+							"          five | 5",
+							"           six | 6",
+							"         seven | 7",
+							"         eight | 8",
+							"          nine | 9",
+							"           ten | 10",
+							"        eleven | 11",
+							""
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 12,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"   Written | Numeric",
+							"       one | 1",
+							"       two | 2",
+							"     three | 3",
+							"      four | 4",
+							"      five | 5",
+							"       six | 6",
+							"     seven | 7",
+							"     eight | 8",
+							"      nine | 9",
+							"       ten | 10",
+							"    eleven | 11",
+							""
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 12,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand issue #1620: c) Line indent doesn't handle leading whitespace properly": {
+			"title": "issue #1620: c) Line indent doesn't handle leading whitespace properly",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"issue #1620: c) Line indent doesn't handle leading whitespace properly"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 12,
+									"column": 0
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"       Written | Numeric",
+							"           one | 1",
+							"           two | 2",
+							"         three | 3",
+							"          four | 4",
+							"          five | 5",
+							"           six | 6",
+							"         seven | 7",
+							"         eight | 8",
+							"          nine | 9",
+							"           ten | 10",
+							"        eleven | 11",
+							""
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"       Written | Numeric",
+							"           one | 1",
+							"           two | 2",
+							"         three | 3",
+							"          four | 4",
+							"          five | 5",
+							"           six | 6",
+							"         seven | 7",
+							"         eight | 8",
+							"          nine | 9",
+							"           ten | 10",
+							"        eleven | 11",
+							""
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 12,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": true,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": false,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 12,
+										"column": 0
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"       Written | Numeric",
+							"           one | 1",
+							"           two | 2",
+							"         three | 3",
+							"          four | 4",
+							"          five | 5",
+							"           six | 6",
+							"         seven | 7",
+							"         eight | 8",
+							"          nine | 9",
+							"           ten | 10",
+							"        eleven | 11",
+							""
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 12,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"   Written | Numeric",
+							"       one | 1",
+							"       two | 2",
+							"     three | 3",
+							"      four | 4",
+							"      five | 5",
+							"       six | 6",
+							"     seven | 7",
+							"     eight | 8",
+							"      nine | 9",
+							"       ten | 10",
+							"    eleven | 11",
+							""
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 12,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand issue #1620: d) Line indent doesn't handle leading whitespace properly": {
+			"title": "issue #1620: d) Line indent doesn't handle leading whitespace properly",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"issue #1620: d) Line indent doesn't handle leading whitespace properly"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 12,
+									"column": 0
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\t   Written | Numeric",
+							"\t       one | 1",
+							"\t       two | 2",
+							"\t     three | 3",
+							"\t      four | 4",
+							"\t      five | 5",
+							"\t       six | 6",
+							"\t     seven | 7",
+							"\t     eight | 8",
+							"\t      nine | 9",
+							"\t       ten | 10",
+							"\t    eleven | 11",
+							""
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\t   Written | Numeric",
+							"\t       one | 1",
+							"\t       two | 2",
+							"\t     three | 3",
+							"\t      four | 4",
+							"\t      five | 5",
+							"\t       six | 6",
+							"\t     seven | 7",
+							"\t     eight | 8",
+							"\t      nine | 9",
+							"\t       ten | 10",
+							"\t    eleven | 11",
+							""
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 12,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": true,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": true,
+									"useTabStops": false,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 12,
+										"column": 0
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\t   Written | Numeric",
+							"\t       one | 1",
+							"\t       two | 2",
+							"\t     three | 3",
+							"\t      four | 4",
+							"\t      five | 5",
+							"\t       six | 6",
+							"\t     seven | 7",
+							"\t     eight | 8",
+							"\t      nine | 9",
+							"\t       ten | 10",
+							"\t    eleven | 11",
+							""
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 12,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"   Written | Numeric",
+							"       one | 1",
+							"       two | 2",
+							"     three | 3",
+							"      four | 4",
+							"      five | 5",
+							"       six | 6",
+							"     seven | 7",
+							"     eight | 8",
+							"      nine | 9",
+							"       ten | 10",
+							"    eleven | 11",
+							""
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 12,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand issue microsoft/monaco-editor#443: Indentation of a single row deletes selected text in some cases": {
+			"title": "issue microsoft/monaco-editor#443: Indentation of a single row deletes selected text in some cases",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"issue microsoft/monaco-editor#443: Indentation of a single row deletes selected text in some cases"
+			],
+			"replayable": false,
+			"reasons": [
+				"raw-command"
+			],
+			"commands": [],
+			"steps": [
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "setSelections",
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 12
+								}
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"Hello world!",
+							"another line"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 0
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"Hello world!",
+							"another line"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 12
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				},
+				{
+					"model": 0,
+					"editor": 0,
+					"op": {
+						"kind": "executeCommands",
+						"commands": [
+							{
+								"$class": "ShiftCommand",
+								"_languageConfigurationService": {
+									"$ref": "TestLanguageConfigurationService"
+								},
+								"_opts": {
+									"isUnshift": false,
+									"tabSize": 4,
+									"indentSize": 4,
+									"insertSpaces": false,
+									"useTabStops": true,
+									"autoIndent": 4
+								},
+								"_selection": {
+									"anchor": {
+										"line": 0,
+										"column": 0
+									},
+									"active": {
+										"line": 0,
+										"column": 12
+									}
+								},
+								"_selectionId": null,
+								"_useLastEditRangeForCursorEndPosition": false,
+								"_selectionStartColumnStaysPut": false
+							}
+						]
+					},
+					"before": {
+						"versionId": 1,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"Hello world!",
+							"another line"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 12
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"after": {
+						"versionId": 2,
+						"languageId": "plaintext",
+						"languageConfigurations": {
+							"plaintext": "4049031100c91c3e"
+						},
+						"eol": "\n",
+						"lines": [
+							"\tHello world!",
+							"another line"
+						],
+						"selections": [
+							{
+								"anchor": {
+									"line": 0,
+									"column": 0
+								},
+								"active": {
+									"line": 0,
+									"column": 13
+								}
+							}
+						],
+						"options": "319ed17cb3d2c0d4",
+						"modelOptions": {
+							"tabSize": 4,
+							"indentSize": 4,
+							"insertSpaces": true,
+							"trimAutoWhitespace": true,
+							"defaultEOL": "lf"
+						},
+						"inputMode": "insert",
+						"autoClosed": {
+							"characters": [],
+							"enclosing": []
+						},
+						"tokens": null
+					},
+					"tokenQueries": []
+				}
+			]
+		},
+		"Editor Commands - ShiftCommand bug #16815:Shift+Tab doesn't go back to tabstop": {
+			"title": "bug #16815:Shift+Tab doesn't go back to tabstop",
+			"titlePath": [
+				"Editor Commands - ShiftCommand",
+				"bug #16815:Shift+Tab doesn't go back to tabstop"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		}
+	}
+}

@@ -1,0 +1,155 @@
+{
+	"upstream": {
+		"repository": "microsoft/vscode",
+		"tag": "1.150.0",
+		"commit": "c1c08d4bc39acf595a956a93846b9cd257d466af"
+	},
+	"file": "src/vs/editor/test/common/modes/languageConfiguration.test.ts",
+	"languageConfigurations": {},
+	"options": {},
+	"tests": {
+		"StandardAutoClosingPairConditional Missing notIn": {
+			"title": "Missing notIn",
+			"titlePath": [
+				"StandardAutoClosingPairConditional",
+				"Missing notIn"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"StandardAutoClosingPairConditional Empty notIn": {
+			"title": "Empty notIn",
+			"titlePath": [
+				"StandardAutoClosingPairConditional",
+				"Empty notIn"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"StandardAutoClosingPairConditional Invalid notIn": {
+			"title": "Invalid notIn",
+			"titlePath": [
+				"StandardAutoClosingPairConditional",
+				"Invalid notIn"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"StandardAutoClosingPairConditional notIn in strings": {
+			"title": "notIn in strings",
+			"titlePath": [
+				"StandardAutoClosingPairConditional",
+				"notIn in strings"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"StandardAutoClosingPairConditional notIn in comments": {
+			"title": "notIn in comments",
+			"titlePath": [
+				"StandardAutoClosingPairConditional",
+				"notIn in comments"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"StandardAutoClosingPairConditional notIn in regex": {
+			"title": "notIn in regex",
+			"titlePath": [
+				"StandardAutoClosingPairConditional",
+				"notIn in regex"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"StandardAutoClosingPairConditional notIn in strings nor comments": {
+			"title": "notIn in strings nor comments",
+			"titlePath": [
+				"StandardAutoClosingPairConditional",
+				"notIn in strings nor comments"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"StandardAutoClosingPairConditional notIn in strings nor regex": {
+			"title": "notIn in strings nor regex",
+			"titlePath": [
+				"StandardAutoClosingPairConditional",
+				"notIn in strings nor regex"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"StandardAutoClosingPairConditional notIn in comments nor regex": {
+			"title": "notIn in comments nor regex",
+			"titlePath": [
+				"StandardAutoClosingPairConditional",
+				"notIn in comments nor regex"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"StandardAutoClosingPairConditional notIn in strings, comments nor regex": {
+			"title": "notIn in strings, comments nor regex",
+			"titlePath": [
+				"StandardAutoClosingPairConditional",
+				"notIn in strings, comments nor regex"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"StandardAutoClosingPairConditional language configurations priorities": {
+			"title": "language configurations priorities",
+			"titlePath": [
+				"StandardAutoClosingPairConditional",
+				"language configurations priorities"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		}
+	}
+}

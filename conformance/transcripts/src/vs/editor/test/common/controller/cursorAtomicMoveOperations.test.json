@@ -1,0 +1,38 @@
+{
+	"upstream": {
+		"repository": "microsoft/vscode",
+		"tag": "1.150.0",
+		"commit": "c1c08d4bc39acf595a956a93846b9cd257d466af"
+	},
+	"file": "src/vs/editor/test/common/controller/cursorAtomicMoveOperations.test.ts",
+	"languageConfigurations": {},
+	"options": {},
+	"tests": {
+		"Cursor move command test Test whitespaceVisibleColumn": {
+			"title": "Test whitespaceVisibleColumn",
+			"titlePath": [
+				"Cursor move command test",
+				"Test whitespaceVisibleColumn"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"Cursor move command test Test atomicPosition": {
+			"title": "Test atomicPosition",
+			"titlePath": [
+				"Cursor move command test",
+				"Test atomicPosition"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		}
+	}
+}

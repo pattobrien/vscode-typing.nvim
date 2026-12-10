@@ -1,0 +1,38 @@
+{
+	"upstream": {
+		"repository": "microsoft/vscode",
+		"tag": "1.150.0",
+		"commit": "c1c08d4bc39acf595a956a93846b9cd257d466af"
+	},
+	"file": "src/vs/editor/test/common/modes/supports/electricCharacter.test.ts",
+	"languageConfigurations": {},
+	"options": {},
+	"tests": {
+		"Editor Modes - Auto Indentation getElectricCharacters uses all sources and dedups": {
+			"title": "getElectricCharacters uses all sources and dedups",
+			"titlePath": [
+				"Editor Modes - Auto Indentation",
+				"getElectricCharacters uses all sources and dedups"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"Editor Modes - Auto Indentation matchOpenBracket": {
+			"title": "matchOpenBracket",
+			"titlePath": [
+				"Editor Modes - Auto Indentation",
+				"matchOpenBracket"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		}
+	}
+}

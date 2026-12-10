@@ -1,0 +1,3912 @@
+{
+	"upstream": {
+		"repository": "microsoft/vscode",
+		"tag": "1.150.0",
+		"commit": "c1c08d4bc39acf595a956a93846b9cd257d466af"
+	},
+	"totals": {
+		"tests": 641,
+		"steps": 5054,
+		"replayable": 332,
+		"notReplayable": 309,
+		"byReason": {
+			"api-only": 54,
+			"non-insert-command": 103,
+			"raw-command": 114,
+			"column-select": 6,
+			"multi-cursor": 43,
+			"ime-composition": 10,
+			"multi-editor": 1,
+			"hidden-areas": 6
+		}
+	},
+	"files": {
+		"src/vs/editor/test/browser/controller/cursor.test.ts": {
+			"Editor Controller - Cursor cursor initialized": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"Editor Controller - Cursor no move": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Editor Controller - Cursor move": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Editor Controller - Cursor move in selection mode": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Editor Controller - Cursor move beyond line end": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Editor Controller - Cursor move empty line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Editor Controller - Cursor move one char line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Editor Controller - Cursor selection down": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Editor Controller - Cursor move and then select": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move left on top left position": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Editor Controller - Cursor move left": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move left with surrogate pair": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move left goes to previous row": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move left selection": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move right on bottom right position": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move right": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move right with surrogate pair": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move right goes to next row": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move right selection": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move down": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 5
+			},
+			"Editor Controller - Cursor move down with selection": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 5
+			},
+			"Editor Controller - Cursor move down with tabs": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 5
+			},
+			"Editor Controller - Cursor move up": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move up with selection": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move up and down with tabs": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 9
+			},
+			"Editor Controller - Cursor move up and down with end of lines starting from a long one": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 10
+			},
+			"Editor Controller - Cursor issue #44465: cursor position not correct when move": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 7
+			},
+			"Editor Controller - Cursor issue #144041: Cursor up/down works": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 9
+			},
+			"Editor Controller - Cursor issue #140195: Cursor up/down makes progress": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 9
+			},
+			"Editor Controller - Cursor move to beginning of line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move to beginning of line from within line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move to beginning of line from whitespace at beginning of line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move to beginning of line from within line selection": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move to beginning of line with selection multiline forward": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move to beginning of line with selection multiline backward": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move to beginning of line with selection single line forward": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move to beginning of line with selection single line backward": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor issue #15401: \"End\" key is behaving weird when text is selected part 1": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor issue #17011: Shift+home/end now go to the end of the selection start's line, not the selection's end": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move to end of line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move to end of line from within line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move to end of line from whitespace at end of line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move to end of line from within line selection": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move to end of line with selection multiline forward": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move to end of line with selection multiline backward": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move to end of line with selection single line forward": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move to end of line with selection single line backward": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor issue #15401: \"End\" key is behaving weird when text is selected part 2": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller - Cursor move to beginning of buffer": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Editor Controller - Cursor move to beginning of buffer from within first line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move to beginning of buffer from within another line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move to beginning of buffer from within first line selection": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move to beginning of buffer from within another line selection": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move to end of buffer": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Editor Controller - Cursor move to end of buffer from within last line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move to end of buffer from within another line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move to end of buffer from within last line selection": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor move to end of buffer from within another line selection": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor select all": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 1
+			},
+			"Editor Controller - Cursor no move doesn't trigger event": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Editor Controller - Cursor move eventing": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Editor Controller - Cursor move in selection mode eventing": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Editor Controller - Cursor saveState & restoreState": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 3
+			},
+			"Editor Controller - Cursor Independent model edit 1": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller - Cursor column select 1": {
+				"replayable": false,
+				"reasons": [
+					"column-select",
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Controller - Cursor grapheme breaking": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 14
+			},
+			"Editor Controller - Cursor issue #4905 - column select is biased to the right": {
+				"replayable": false,
+				"reasons": [
+					"column-select",
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Controller - Cursor issue #20087: column select with mouse": {
+				"replayable": false,
+				"reasons": [
+					"column-select",
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 3
+			},
+			"Editor Controller - Cursor issue #20087: column select with keyboard": {
+				"replayable": false,
+				"reasons": [
+					"column-select",
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 6
+			},
+			"Editor Controller - Cursor issue #118062: Column selection cannot select first position of a line": {
+				"replayable": false,
+				"reasons": [
+					"column-select",
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Controller - Cursor column select with keyboard": {
+				"replayable": false,
+				"reasons": [
+					"column-select",
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 47
+			},
+			"Editor Controller - Cursor setSelection / setPosition with source": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller issue microsoft/monaco-editor#443: Indentation of a single row deletes selected text in some cases": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller Bug 9121: Auto indent + undo + redo is funky": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 15
+			},
+			"Editor Controller issue #23539: Setting model EOL isn't undoable": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #47733: Undo mangles unicode characters": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #46208: Allow empty selections in the undo/redo stack": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 16
+			},
+			"Editor Controller bug #16815:Shift+Tab doesn't go back to tabstop": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller Bug #18293:[regression][editor] Can't outdent whitespace line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller issue #95591: Unindenting moves cursor to beginning of line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller Bug #16657: [editor] Tab on empty line of zero indentation moves cursor to position (1,1)": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller bug #16740: [editor] Cut line doesn't quite cut the last line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 5
+			},
+			"Editor Controller issue #128602: When cutting multiple lines (ctrl x), the last line will not be erased": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 2
+			},
+			"Editor Controller Bug #11476: Double bracket surrounding + undo is broken": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Editor Controller issue #206774: SurroundSelectionCommand with empty charAfterSelection should not throw": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #1140: Backspace stops prematurely": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #10212: Pasting entire line does not replace selection": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #74722: Pasting whole line does not replace selection": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller issue #4996: Multiple cursor paste pastes contents of all cursors": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 2
+			},
+			"Editor Controller issue #16155: Paste into multiple cursors has edge case when number of lines equals number of cursors - 1": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 2
+			},
+			"Editor Controller issue #43722: Multiline paste doesn't work anymore": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 2
+			},
+			"Editor Controller issue #46440: (1) Pasting a multi-line selection pastes entire selection into every insertion point": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 2
+			},
+			"Editor Controller issue #46440: (2) Pasting a multi-line selection pastes entire selection into every insertion point": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 2
+			},
+			"Editor Controller issue #256039: paste from multiple cursors with empty selections and multiCursorPaste full": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 2
+			},
+			"Editor Controller issue #3071: Investigate why undo stack gets corrupted": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 6
+			},
+			"Editor Controller issue #12950: Cannot Double Click To Insert Emoji Using OSX Emoji Panel": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller issue #3463: pressing tab adds spaces, but not as many as for a tab": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller issue #4312: trying to type a tab character over a sequence of spaces results in unexpected behaviour": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #832: word right": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 51
+			},
+			"Editor Controller issue #33788: Wrong cursor position when double click to select a word": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Controller issue #12887: Double-click highlighting separating white space": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 1
+			},
+			"Editor Controller Double-click on punctuation should select the character, not adjacent space": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 6
+			},
+			"Editor Controller issue #9675: Undo/Redo adds a stop in between CHN Characters": {
+				"replayable": false,
+				"reasons": [
+					"ime-composition"
+				],
+				"steps": 12
+			},
+			"Editor Controller issue #23983: Calling model.setEOL does not reset cursor position": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #23983: Calling model.setValue() resets cursor position": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #36740: wordwrap creates an extra step / character at the wrapping point": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 10
+			},
+			"Editor Controller issue #110376: multiple selections with wordwrap behave differently": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 4
+			},
+			"Editor Controller issue #98320: Multi-Cursor, Wrap lines and cursorSelectRight ==> cursors out of sync": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 5
+			},
+			"Editor Controller issue #41573 - delete across multiple lines does not shrink the selection when word wraps": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #22717: Moving text cursor cause an incorrect position in Chinese": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 5
+			},
+			"Editor Controller issue #112301: new stickyTabStops feature interferes with word wrap": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 7
+			},
+			"Editor Controller issue #44805: Should not be able to undo in readonly editor": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Controller issue #46314: ViewModel is out of sync with Model!": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Editor Controller issue #37967: problem replacing consecutive characters": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 3
+			},
+			"Editor Controller issue #15761: Cursor doesn't move in a redo operation": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 4
+			},
+			"Editor Controller issue #42783: API Calls with Undo Leave Cursor in Wrong Position": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 4
+			},
+			"Editor Controller issue #85712: Paste line moves cursor to start of current line rather than start of next line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller issue #84897: Left delete behavior in some languages is changed": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 7
+			},
+			"Editor Controller issue #122914: Left delete behavior in some languages is changed (useTabStops: false)": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 7
+			},
+			"Editor Controller issue #99629: Emoji modifiers in text treated separately when using backspace": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller issue #99629: Emoji modifiers in text treated separately when using backspace (ZWJ sequence)": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 5
+			},
+			"Editor Controller issue #105730: move left behaves differently for multiple cursors": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 4
+			},
+			"Editor Controller issue #105730: move right should always skip wrap point": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 6
+			},
+			"Editor Controller move right normalizes the cursor to the next wrapped line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller issue #123178: sticky tab in consecutive wrapped lines": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller Cursor honors insertSpaces configuration on new line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller Cursor honors insertSpaces configuration on tab": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 23
+			},
+			"Editor Controller Enter auto-indents with insertSpaces setting 1": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller Enter auto-indents with insertSpaces setting 2": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller Enter auto-indents with insertSpaces setting 3": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller issue #148256: Pressing Enter creates line with bad indent with insertSpaces: true": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller issue #148256: Pressing Enter creates line with bad indent with insertSpaces: false": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller removeAutoWhitespace off": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller removeAutoWhitespace on: removes only whitespace the cursor added 1": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #115033: indent and appendText": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller issue #6862: Editor removes auto inserted indentation when formatting on type": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 3
+			},
+			"Editor Controller removeAutoWhitespace on: removes only whitespace the cursor added 2": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 6
+			},
+			"Editor Controller removeAutoWhitespace on: test 1": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 10
+			},
+			"Editor Controller issue #15118: remove auto whitespace when pasting entire line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #40695: maintain cursor position when copying lines using ctrl+c, ctrl+v": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller UseTabStops is off": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller Backspace removes whitespaces with tab size": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 19
+			},
+			"Editor Controller PR #5423: Auto indent + undo + redo is funky": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 17
+			},
+			"Editor Controller issue #90973: Undo brings back model alternative version": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller Enter honors increaseIndentPattern": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Editor Controller Type honors decreaseIndentPattern": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller Enter honors unIndentedLinePattern": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller Enter honors indentNextLinePattern": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Editor Controller Enter honors indentNextLinePattern 2": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Editor Controller Enter honors intential indent": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller Enter supports selection 1": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller Enter supports selection 2": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Editor Controller Enter honors tabSize and insertSpaces 1": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Editor Controller Enter honors tabSize and insertSpaces 2": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Editor Controller Enter honors tabSize and insertSpaces 3": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Editor Controller Enter supports intentional indentation": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller Enter should not adjust cursor position when press enter in the middle of a line 1": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller Enter should not adjust cursor position when press enter in the middle of a line 2": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller Enter should not adjust cursor position when press enter in the middle of a line 3": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller Enter should adjust cursor position when press enter in the middle of leading whitespaces 1": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Editor Controller Enter should adjust cursor position when press enter in the middle of leading whitespaces 2": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Editor Controller Enter should adjust cursor position when press enter in the middle of leading whitespaces 3": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Editor Controller Enter should adjust cursor position when press enter in the middle of leading whitespaces 4": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Editor Controller Enter should adjust cursor position when press enter in the middle of leading whitespaces 5": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue microsoft/monaco-editor#108 part 1/2: Auto indentation on Enter with selection is half broken": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue microsoft/monaco-editor#108 part 2/2: Auto indentation on Enter with selection is half broken": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller onEnter works if there are no indentation rules": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller onEnter works if there are no indentation rules 2": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller bug #16543: Tab should indent to correct indentation spot immediately": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller bug #2938 (1): When pressing Tab on white-space only lines, indent straight to the right spot (similar to empty lines)": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller bug #2938 (2): When pressing Tab on white-space only lines, indent straight to the right spot (similar to empty lines)": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller bug #2938 (3): When pressing Tab on white-space only lines, indent straight to the right spot (similar to empty lines)": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller bug #2938 (4): When pressing Tab on white-space only lines, indent straight to the right spot (similar to empty lines)": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller bug #31015: When pressing Tab on lines and Enter rules are avail, indent straight to the right spotTab": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller type honors indentation rules: ruby keywords": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller Auto indent on type: increaseIndentPattern has higher priority than decreaseIndent when inheriting": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller type honors users indentation adjustment": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller bug 29972: if a line is line comment, open bracket should not indent next line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller issue #38261: TAB key results in bizarre indentation in C++ mode ": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller issue #57197: indent rules regex should be stateless": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Editor Controller typing in json": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 8
+			},
+			"Editor Controller issue #111128: Multicursor `Enter` issue with indentation": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 2
+			},
+			"Editor Controller issue #122714: tabSize=1 prevent typing a string matching decreaseIndentPattern in an empty file": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller issue #125261: closing brackets respect autoIndent none": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 8
+			},
+			"Editor Controller issue #125261: closing brackets respect autoIndent keep": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 8
+			},
+			"Editor Controller issue #125261: closing brackets respect autoIndent brackets": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 8
+			},
+			"Editor Controller issue #125261: closing brackets respect autoIndent advanced": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 8
+			},
+			"Editor Controller issue #125261: closing brackets respect autoIndent full": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 8
+			},
+			"Editor Controller issue #125261: changing autoIndent updates closing bracket behavior": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 7
+			},
+			"Editor Controller ElectricCharacter - does nothing if no electric char": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller ElectricCharacter - indents in order to match bracket": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller ElectricCharacter - unindents in order to match bracket": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller ElectricCharacter - matches with correct bracket": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller ElectricCharacter - does nothing if bracket does not match": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller ElectricCharacter - matches bracket even in line with content": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller ElectricCharacter - is no-op if bracket is lined up": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller ElectricCharacter - is no-op if there is non-whitespace text before": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller ElectricCharacter - is no-op if pairs are all matched before": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller ElectricCharacter - is no-op if matching bracket is on the same line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller ElectricCharacter - is no-op if the line has other content": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller ElectricCharacter - appends text": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller ElectricCharacter - appends text 2": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller ElectricCharacter - issue #23711: Replacing selected text with )]} fails to delete old text with backwards-dragged selection": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #61070: backtick (`) should auto-close after a word character": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #132912: quotes should not auto-close if they are closing a string": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller autoClosingPairs - open parens: default": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 396
+			},
+			"Editor Controller autoClosingPairs - open parens: whitespace": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 396
+			},
+			"Editor Controller autoClosingPairs - open parens disabled/enabled open quotes enabled/disabled": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 144
+			},
+			"Editor Controller autoClosingPairs - configurable open parens": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 396
+			},
+			"Editor Controller autoClosingPairs - auto-pairing can be disabled": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 792
+			},
+			"Editor Controller autoClosingPairs - auto wrapping is configurable": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 11
+			},
+			"Editor Controller autoClosingPairs - quote": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 396
+			},
+			"Editor Controller autoClosingPairs - multi-character autoclose": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 6
+			},
+			"Editor Controller issue #338693: undo after multi-character autoclose first removes only the auto-closed characters": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 4
+			},
+			"Editor Controller issue #338693: multi-character autoclose does not insert an orphan close when a listener reentrantly removes the typed character": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller issue #338693: multi-character autoclose does not use stale selections after a reentrant edit": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller issue #338693: undo after multi-character autoclose with auto-indentation first removes only the auto-closed characters": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Editor Controller autoClosingPairs - beforeText": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 8
+			},
+			"Editor Controller autoClosingPairs - beforeText falls back to a shorter pair": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Editor Controller autoClosingPairs - beforeText falls back to a shorter pair after composition": {
+				"replayable": false,
+				"reasons": [
+					"ime-composition"
+				],
+				"steps": 5
+			},
+			"Editor Controller autoClosingPairs - doc comments can be turned off": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #72177: multi-character autoclose with conflicting patterns": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 9
+			},
+			"Editor Controller issue #55314: Do not auto-close when ending with open": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 15
+			},
+			"Editor Controller issue #27937: Trying to add an item to the front of a list is cumbersome": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #6841: Auto closing brackets should balance brackets": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 35
+			},
+			"Editor Controller issue #25658 - Do not auto-close single/double quotes after word characters": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 112
+			},
+			"Editor Controller issue #37315 - overtypes only those characters that it inserted": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 5
+			},
+			"Editor Controller issue #37315 - stops overtyping once cursor leaves area": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #37315 - it overtypes only once": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Editor Controller issue #37315 - it can remember multiple auto-closed instances": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Editor Controller issue #205598 - retains auto-closed actions created by a reentrant decorations listener": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 18
+			},
+			"Editor Controller issue #118270 - auto closing deletes only those characters that it inserted": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 8
+			},
+			"Editor Controller issue #78527 - does not close quote on odd count": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 6
+			},
+			"Editor Controller issue #85983 - editor.autoClosingBrackets: beforeWhitespace is incorrect for Python": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Editor Controller issue #78975 - Parentheses swallowing does not work when parentheses are inserted by autocomplete": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 4
+			},
+			"Editor Controller issue #315131 - Parentheses inserted by a suggestion are tracked as auto-closed": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 3
+			},
+			"Editor Controller issue #78833 - Add config to use old brackets/quotes overtyping": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 6
+			},
+			"Editor Controller issue #15825: accents on mac US intl keyboard": {
+				"replayable": false,
+				"reasons": [
+					"ime-composition"
+				],
+				"steps": 4
+			},
+			"Editor Controller issue #90016: allow accents on mac US intl keyboard to surround selection": {
+				"replayable": false,
+				"reasons": [
+					"ime-composition"
+				],
+				"steps": 6
+			},
+			"Editor Controller issue #53357: Over typing ignores characters after backslash": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 5
+			},
+			"Editor Controller issue #84998: Overtyping Brackets doesn't work after backslash": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 6
+			},
+			"Editor Controller issue #2773: Accents (´`¨^, others?) are inserted in the wrong position (Mac)": {
+				"replayable": false,
+				"reasons": [
+					"ime-composition"
+				],
+				"steps": 6
+			},
+			"Editor Controller issue #26820: auto close quotes when not used as accents": {
+				"replayable": false,
+				"reasons": [
+					"ime-composition"
+				],
+				"steps": 32
+			},
+			"Editor Controller issue #144690: Quotes do not overtype when using US Intl PC keyboard layout": {
+				"replayable": false,
+				"reasons": [
+					"ime-composition"
+				],
+				"steps": 10
+			},
+			"Editor Controller issue #144693: Typing a quote using US Intl PC keyboard layout always surrounds words": {
+				"replayable": false,
+				"reasons": [
+					"ime-composition"
+				],
+				"steps": 6
+			},
+			"Editor Controller issue #82701: auto close does not execute when IME is canceled via backspace": {
+				"replayable": false,
+				"reasons": [
+					"ime-composition"
+				],
+				"steps": 5
+			},
+			"Editor Controller issue #20891: All cursors should do the same thing": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 2
+			},
+			"Editor Controller issue #41825: Special handling of quotes in surrounding pairs": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 4
+			},
+			"Editor Controller All cursors should do the same thing when deleting left": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 2
+			},
+			"Editor Controller issue #7100: Mouse word selection is strange when non-word character is at the end of line": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Controller issue #112039: shift-continuing a double/triple-click and drag selection does not remember its starting mode": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Controller issue #158236: Shift click selection does not work on line number indicator": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Controller issue #111513: Text gets automatically selected when typing at the same location in another editor": {
+				"replayable": false,
+				"reasons": [
+					"multi-editor"
+				],
+				"steps": 3
+			},
+			"Undo stops there is an undo stop between typing and deleting left": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 6
+			},
+			"Undo stops there is an undo stop between typing and deleting right": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 6
+			},
+			"Undo stops there is an undo stop between deleting left and typing": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 11
+			},
+			"Undo stops there is an undo stop between deleting left and deleting right": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 15
+			},
+			"Undo stops there is an undo stop between deleting right and typing": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 8
+			},
+			"Undo stops there is an undo stop between deleting right and deleting left": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 13
+			},
+			"Undo stops inserts undo stop when typing space": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 5
+			},
+			"Undo stops can undo typing and EOL change in one undo stop": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Undo stops issue #93585: Undo multi cursor edit corrupts document": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 3
+			},
+			"Undo stops there is a single undo stop for consecutive whitespaces": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 9
+			},
+			"Undo stops there is no undo stop after a single whitespace": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 7
+			},
+			"Overtype Mode simple type": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Overtype Mode multi-line selection type": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Overtype Mode simple paste": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Overtype Mode multi-line selection paste": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Overtype Mode paste multi-line text": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Overtype Mode composition type": {
+				"replayable": false,
+				"reasons": [
+					"ime-composition"
+				],
+				"steps": 4
+			}
+		},
+		"src/vs/editor/contrib/indentation/test/browser/indentation.test.ts": {
+			"Change Indentation to Spaces - TypeScript/Javascript single tabs only at start of line": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Change Indentation to Spaces - TypeScript/Javascript multiple tabs at start of line": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Change Indentation to Spaces - TypeScript/Javascript multiple tabs": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Change Indentation to Spaces - TypeScript/Javascript empty lines": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Change Indentation to Tabs -  TypeScript/Javascript spaces only at start of line": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Change Indentation to Tabs -  TypeScript/Javascript multiple spaces at start of line": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Change Indentation to Tabs -  TypeScript/Javascript multiple spaces": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Change Indentation to Tabs -  TypeScript/Javascript issue #45996": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Auto Indent On Paste - TypeScript/JavaScript issue #119225: Do not add extra leading space when pasting JSDoc": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Auto Indent On Paste - TypeScript/JavaScript issue #167299: Blank line removes indent": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Auto Indent On Paste - TypeScript/JavaScript issue #29803: do not indent when pasting text with only one line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Paste - TypeScript/JavaScript issue #29753: incorrect indentation after comment": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Paste - TypeScript/JavaScript issue #29753: incorrect indentation of header comment": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Auto Indent On Paste - TypeScript/JavaScript issue #209859: do not do change indentation when pasted inside of a string": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - TypeScript/JavaScript issue #208215: indent after arrow function": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - TypeScript/JavaScript issue #208215: indent after arrow function 2": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - TypeScript/JavaScript issue #116843: indent after arrow function": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - TypeScript/JavaScript issue #29755: do not add indentation on enter if indentation is already valid": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - TypeScript/JavaScript issue #36090": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - TypeScript/JavaScript issue #115304: indent block comment onEnter": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - TypeScript/JavaScript issue #43244: indent when lambda arrow function is detected, outdent when end is reached": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - TypeScript/JavaScript issue #43244: incorrect indentation after if/for/while without braces": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"Auto Indent On Type - TypeScript/JavaScript issue #208232: incorrect indentation inside of comments": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - TypeScript/JavaScript issue #209802: allman style braces in JavaScript": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 5
+			},
+			"Auto Indent On Type - TypeScript/JavaScript issue #225916: surrounding with brackets works after arrow function": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 6
+			},
+			"Auto Indent On Type - TypeScript/JavaScript closing brace after braceless if followed by another statement keeps block indentation": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Ruby issue #198350: in or when incorrectly match non keywords for Ruby": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 6
+			},
+			"Auto Indent On Type - PHP issue #199050: should not indent after { detected in a string": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: no indentation in visual basic files": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: indent after Module declaration": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: indent after Sub declaration": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: dedent on End Sub": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: dedent on End Module": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: indent after Function declaration": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: dedent on End Function": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: indent after If Then": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: indent after ElseIf Then": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: dedent and indent on Else": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: indent after While": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: dedent on End While": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: indent after For": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: dedent on Next": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: indent after Do": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: dedent on Loop": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: indent after Select Case": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: dedent on End Select": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: indent after Try": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: dedent and indent on Catch": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: dedent and indent on Finally": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: dedent on End Try": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: indent after Class": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: dedent on End Class": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Auto Indent On Type - Visual Basic issue #118932: full program indentation flow": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 9
+			}
+		},
+		"src/vs/editor/contrib/indentation/test/browser/indentationLineProcessor.test.ts": {
+			"Indentation Context Processor - TypeScript/JavaScript brackets inside of string": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"Indentation Context Processor - TypeScript/JavaScript brackets inside of comment": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"Indentation Context Processor - TypeScript/JavaScript brackets inside of regex": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"Processed Indent Rules Support - TypeScript/JavaScript should increase": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"Processed Indent Rules Support - TypeScript/JavaScript should decrease": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"Processed Indent Rules Support - TypeScript/JavaScript should increase next line": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			}
+		},
+		"src/vs/editor/test/browser/commands/shiftCommand.test.ts": {
+			"Editor Commands - ShiftCommand Bug 9503: Shifting without any selection": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand shift on single line selection 1": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand shift on single line selection 2": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand simple shift": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand shifting on two separate lines": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 4
+			},
+			"Editor Commands - ShiftCommand shifting on two lines": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand shifting on two lines again": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand shifting at end of file": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand issue #1120 TAB should not indent empty lines in a multi-line selection": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 4
+			},
+			"Editor Commands - ShiftCommand unshift on single line selection 1": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand unshift on single line selection 2": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand simple unshift": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand unshifting on two lines 1": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand unshifting on two lines 2": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand unshifting at the end of the file": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand unshift many times + shift": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 6
+			},
+			"Editor Commands - ShiftCommand Bug 9119: Unshift from first column doesn't work": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand issue #348: indenting around doc block comments": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 6
+			},
+			"Editor Commands - ShiftCommand issue #1609: Wrong indentation of block comments": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand issue #1620: a) Line indent doesn't handle leading whitespace properly": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand issue #1620: b) Line indent doesn't handle leading whitespace properly": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand issue #1620: c) Line indent doesn't handle leading whitespace properly": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand issue #1620: d) Line indent doesn't handle leading whitespace properly": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand issue microsoft/monaco-editor#443: Indentation of a single row deletes selected text in some cases": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Commands - ShiftCommand bug #16815:Shift+Tab doesn't go back to tabstop": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			}
+		},
+		"src/vs/editor/test/common/controller/cursorAtomicMoveOperations.test.ts": {
+			"Cursor move command test Test whitespaceVisibleColumn": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"Cursor move command test Test atomicPosition": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			}
+		},
+		"src/vs/editor/test/common/modes/supports/characterPair.test.ts": {
+			"CharacterPairSupport only autoClosingPairs": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"CharacterPairSupport only empty autoClosingPairs": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"CharacterPairSupport only brackets": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"CharacterPairSupport only empty brackets": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"CharacterPairSupport only surroundingPairs": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"CharacterPairSupport only empty surroundingPairs": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"CharacterPairSupport brackets is ignored when having autoClosingPairs": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"CharacterPairSupport shouldAutoClosePair in empty line": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"CharacterPairSupport shouldAutoClosePair in not interesting line 1": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"CharacterPairSupport shouldAutoClosePair in not interesting line 2": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"CharacterPairSupport shouldAutoClosePair in interesting line 1": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"CharacterPairSupport shouldAutoClosePair in interesting line 2": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"CharacterPairSupport shouldAutoClosePair in interesting line 3": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			}
+		},
+		"src/vs/editor/test/common/modes/supports/onEnter.test.ts": {
+			"OnEnter uses brackets": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"OnEnter Issue #121125: onEnterRules with global modifier": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"OnEnter uses regExpRules": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"OnEnter issue #141816": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			}
+		},
+		"src/vs/editor/test/common/modes/supports/electricCharacter.test.ts": {
+			"Editor Modes - Auto Indentation getElectricCharacters uses all sources and dedups": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"Editor Modes - Auto Indentation matchOpenBracket": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			}
+		},
+		"src/vs/editor/test/common/modes/supports/richEditBrackets.test.ts": {
+			"richEditBrackets findPrevBracketInToken one char 1": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"richEditBrackets findPrevBracketInToken one char 2": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"richEditBrackets findPrevBracketInToken one char 3": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"richEditBrackets findPrevBracketInToken more chars 1": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"richEditBrackets findPrevBracketInToken more chars 2": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"richEditBrackets findPrevBracketInToken more chars 3": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"richEditBrackets findNextBracketInToken one char": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"richEditBrackets findNextBracketInToken more chars": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"richEditBrackets findNextBracketInToken with emoty result": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"richEditBrackets issue #3894: [Handlebars] Curly braces edit issues": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			}
+		},
+		"src/vs/editor/test/common/modes/languageConfiguration.test.ts": {
+			"StandardAutoClosingPairConditional Missing notIn": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"StandardAutoClosingPairConditional Empty notIn": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"StandardAutoClosingPairConditional Invalid notIn": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"StandardAutoClosingPairConditional notIn in strings": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"StandardAutoClosingPairConditional notIn in comments": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"StandardAutoClosingPairConditional notIn in regex": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"StandardAutoClosingPairConditional notIn in strings nor comments": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"StandardAutoClosingPairConditional notIn in strings nor regex": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"StandardAutoClosingPairConditional notIn in comments nor regex": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"StandardAutoClosingPairConditional notIn in strings, comments nor regex": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"StandardAutoClosingPairConditional language configurations priorities": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			}
+		},
+		"src/vs/editor/test/browser/controller/cursorMoveCommand.test.ts": {
+			"Cursor move command test move left should move to left character": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move left should move to left by n characters": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move left should move to left by half line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move left moves to previous line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move right should move to right character": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move right should move to right by n characters": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move right should move to right by half line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move right moves to next line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to first character of line from middle": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to first character of line from first non white space character": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to first character of line from first character": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to first non white space character of line from middle": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to first non white space character of line from first non white space character": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to first non white space character of line from first character": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to end of line from middle": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to end of line from last non white space character": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to end of line from line end": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to last non white space character from middle": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to last non white space character from last non white space character": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to last non white space character from line end": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to center of line not from center": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to center of line from center": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to center of line from start": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to center of line from end": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move up by cursor move command": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Cursor move command test move up by model line cursor move command": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Cursor move command test move down by model line cursor move command": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Cursor move command test move up with selection by cursor move command": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 3
+			},
+			"Cursor move command test move up and down with tabs by cursor move command": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 6
+			},
+			"Cursor move command test move up and down with end of lines starting from a long one by cursor move command": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 6
+			},
+			"Cursor move command test move to view top line moves to first visible line if it is first line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to view top line moves to top visible line when first line is not visible": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to view top line moves to nth line from top": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to view top line moves to last line if n is greater than last visible line number": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to view center line moves to the center line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to view bottom line moves to last visible line if it is last line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to view bottom line moves to last visible line when last line is not visible": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to view bottom line moves to nth line from bottom": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command test move to view bottom line moves to first line if n is lesser than first visible line number": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move by blankline test move down should move to start of next blank line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Cursor move by blankline test move up should move to start of previous blank line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move by blankline test move down should skip over whitespace if already on blank line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move by blankline test move up should skip over whitespace if already on blank line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move by blankline test move up should go to first column of first line if not empty": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move by blankline test move down should go to first column of last line if not empty": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move by blankline test select down should select to start of next blank line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 1
+			},
+			"Cursor move by blankline test select up should select to start of previous blank line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command - foldedLine unit move down by foldedLine skips a fold below the cursor": {
+				"replayable": false,
+				"reasons": [
+					"hidden-areas"
+				],
+				"steps": 4
+			},
+			"Cursor move command - foldedLine unit move up by foldedLine skips a fold above the cursor": {
+				"replayable": false,
+				"reasons": [
+					"hidden-areas"
+				],
+				"steps": 4
+			},
+			"Cursor move command - foldedLine unit move down by foldedLine with count treats each fold as one step": {
+				"replayable": false,
+				"reasons": [
+					"hidden-areas"
+				],
+				"steps": 3
+			},
+			"Cursor move command - foldedLine unit move down by foldedLine skips a multi-line fold as one step": {
+				"replayable": false,
+				"reasons": [
+					"hidden-areas"
+				],
+				"steps": 3
+			},
+			"Cursor move command - foldedLine unit move down by foldedLine at last line stays at last line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command - foldedLine unit move up by foldedLine at first line stays at first line": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"Cursor move command - foldedLine unit move down by foldedLine with count clamps to last visible line after fold": {
+				"replayable": false,
+				"reasons": [
+					"hidden-areas"
+				],
+				"steps": 3
+			},
+			"Cursor move command - foldedLine unit move up by foldedLine with count clamps to first visible line before fold": {
+				"replayable": false,
+				"reasons": [
+					"hidden-areas"
+				],
+				"steps": 3
+			}
+		},
+		"src/vs/editor/contrib/wordOperations/test/browser/wordOperations.test.ts": {
+			"WordOperations cursorWordLeft - simple": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 14
+			},
+			"WordOperations cursorWordLeft - with selection": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"WordOperations cursorWordLeft - issue #832": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 16
+			},
+			"WordOperations cursorWordLeft - issue #48046: Word selection doesn't work as usual": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"WordOperations cursorWordLeft - Recognize words": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 7
+			},
+			"WordOperations cursorWordLeft - Does not recognize words": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"WordOperations cursorWordLeft - issue #169904: cursors out of sync": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor"
+				],
+				"steps": 2
+			},
+			"WordOperations cursorWordLeftSelect - issue #74369: cursorWordLeft and cursorWordLeftSelect do not behave consistently": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 5
+			},
+			"WordOperations cursorWordStartLeft": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 17
+			},
+			"WordOperations cursorWordStartLeft - issue #51119: regression makes VS compatibility impossible": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 8
+			},
+			"WordOperations issue #51275 - cursorWordStartLeft does not push undo/redo stack element": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 15
+			},
+			"WordOperations cursorWordEndLeft": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 17
+			},
+			"WordOperations cursorWordRight - simple": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 12
+			},
+			"WordOperations cursorWordRight - selection": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 2
+			},
+			"WordOperations cursorWordRight - issue #832": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 15
+			},
+			"WordOperations cursorWordRight - issue #41199": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 5
+			},
+			"WordOperations cursorWordRight - Recognize words": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 7
+			},
+			"WordOperations cursorWordRight - Does not recognize words": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 4
+			},
+			"WordOperations moveWordEndRight": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 15
+			},
+			"WordOperations moveWordStartRight": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 17
+			},
+			"WordOperations issue #51119: cursorWordStartRight regression makes VS compatibility impossible": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 8
+			},
+			"WordOperations issue #64810: cursorWordStartRight skips first word after newline": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 6
+			},
+			"WordOperations cursorWordAccessibilityLeft": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 11
+			},
+			"WordOperations cursorWordAccessibilityRight": {
+				"replayable": true,
+				"reasons": [],
+				"steps": 11
+			},
+			"WordOperations deleteWordLeft for non-empty selection": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteWordLeft for cursor at beginning of document": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteWordLeft for cursor at end of whitespace": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteWordLeft for cursor just behind a word": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteWordLeft for cursor inside of a word": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteWordRight for non-empty selection": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteWordRight for cursor at end of document": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteWordRight for cursor at beggining of whitespace": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteWordRight for cursor just before a word": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteWordRight for cursor inside of a word": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteWordLeft - issue #832": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 13
+			},
+			"WordOperations deleteWordStartLeft": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 12
+			},
+			"WordOperations deleteWordEndLeft": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 12
+			},
+			"WordOperations deleteWordLeft - issue #24947": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 6
+			},
+			"WordOperations deleteWordRight - issue #832": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 22
+			},
+			"WordOperations deleteWordRight - issue #3882": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteWordStartRight - issue #3882": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteWordEndRight - issue #3882": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteWordStartRight": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 14
+			},
+			"WordOperations deleteWordEndRight": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 14
+			},
+			"WordOperations deleteWordRight - issue #3882 (1): Ctrl+Delete removing entire line when used at the end of line": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteWordLeft - issue #3882 (2): Ctrl+Delete removing entire line when used at the end of line": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteWordLeft - issue #91855: Matching (quote, bracket, paren) doesn't get deleted when hitting Ctrl+Backspace": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteInsideWord - empty line": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteInsideWord - in whitespace 1": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteInsideWord - in whitespace 2": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteInsideWord - in whitespace 3": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 8
+			},
+			"WordOperations deleteInsideWord - in non-words": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 8
+			},
+			"WordOperations deleteInsideWord - in words 1": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 5
+			},
+			"WordOperations deleteInsideWord - in words 2": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 5
+			},
+			"WordOperations deleteInsideWord - onlyWord: does not delete whitespace before last word": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"WordOperations deleteInsideWord - onlyWord: deletes just the word (leaves double spaces)": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			}
+		},
+		"src/vs/editor/test/browser/commands/trimTrailingWhitespaceCommand.test.ts": {
+			"Editor Commands - Trim Trailing Whitespace Command remove trailing whitespace": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"Editor Commands - Trim Trailing Whitespace Command skips strings and regex if configured": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			}
+		},
+		"src/vs/editor/contrib/comment/test/browser/lineCommentCommand.test.ts": {
+			"Editor Contrib - Line Comment Command comment single line": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command case insensitive": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command comment with token column fixed": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command _analyzeLines": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"Editor Contrib - Line Comment Command _normalizeInsertionPoint": {
+				"replayable": false,
+				"reasons": [
+					"api-only"
+				],
+				"steps": 0
+			},
+			"Editor Contrib - Line Comment Command detects indentation": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command detects mixed indentation": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command ignores whitespace lines": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command removes its own": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command works in only whitespace": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command bug 9697 - whitespace before comment token": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command bug 10162 - line comment before caret": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command comment single line - leading whitespace": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command ignores invisible selection": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command multiple lines": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command multiple modes on multiple lines": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command toggle single line": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 4
+			},
+			"Editor Contrib - Line Comment Command toggle multiple lines": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 4
+			},
+			"Editor Contrib - Line Comment Command issue #5964: Ctrl+/ to create comment when cursor is at the beginning of the line puts the cursor in a strange position": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command issue #35673: Comment hotkeys throws the cursor before the comment": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 4
+			},
+			"Editor Contrib - Line Comment Command issue #2837 \"Add Line Comment\" fault when blank lines involved": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command issue #47004: Toggle comments shouldn't move cursor": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command insertSpace false": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment Command insertSpace false does not remove space": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"ignoreEmptyLines false does not ignore whitespace lines": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"ignoreEmptyLines false removes its own": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"ignoreEmptyLines false works in only whitespace": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"ignoreEmptyLines false comments single line": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"ignoreEmptyLines false detects indentation": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment As Block Comment fall back to block comment command": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment As Block Comment fall back to block comment command - toggle": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment As Block Comment bug 9513 - expand single line to uncomment auto block": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment As Block Comment bug 9691 - always expand selection to line boundaries": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 4
+			},
+			"Editor Contrib - Line Comment As Block Comment 2 no selection => uses indentation": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 4
+			},
+			"Editor Contrib - Line Comment As Block Comment 2 can remove": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 12
+			},
+			"Editor Contrib - Line Comment As Block Comment 2 issue #993: Remove comment does not work consistently in HTML": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 4
+			},
+			"Editor Contrib - Line Comment in mixed modes issue #24047 (part 1): Commenting code in JSX files": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment in mixed modes issue #24047 (part 2): Commenting code in JSX files": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Comment in mixed modes issue #36173: Commenting code in JSX tag body": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			}
+		},
+		"src/vs/editor/contrib/comment/test/browser/blockCommentCommand.test.ts": {
+			"Editor Contrib - Block Comment Command empty selection wraps itself": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Block Comment Command invisible selection ignored": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Block Comment Command bug9511": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 4
+			},
+			"Editor Contrib - Block Comment Command one line selection": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Block Comment Command one line selection toggle": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 12
+			},
+			"Editor Contrib - Block Comment Command multi line selection": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Block Comment Command multi line selection toggle": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 10
+			},
+			"Editor Contrib - Block Comment Command fuzzy removes": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 12
+			},
+			"Editor Contrib - Block Comment Command bug #30358": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 4
+			},
+			"Editor Contrib - Block Comment Command issue #34618": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Block Comment Command insertSpace false": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Block Comment Command insertSpace false does not remove space": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			}
+		},
+		"src/vs/editor/contrib/linesOperations/test/browser/linesOperations.test.ts": {
+			"Editor Contrib - Line Operations transpose": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 18
+			},
+			"Editor Contrib - Line Operations toggle case": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 142
+			},
+			"Editor Contrib - Line Operations InsertLineBeforeAction": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 6
+			},
+			"Editor Contrib - Line Operations InsertLineAfterAction": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 6
+			},
+			"Editor Contrib - Line Operations Bug 18276:[editor] Indentation broken when selection is empty": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 3
+			},
+			"Editor Contrib - Line Operations issue #80736: Indenting while the cursor is at the start of a line of text causes the added spaces or tab to be selected": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations Indenting on empty line should move cursor": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations issue #62112: Delete line does not work properly when multiple cursors are on line": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations empty selection in middle of lines": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations empty selection at top of lines": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations empty selection at end of lines": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations with selection in middle of lines": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations with selection at top of lines": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations with selection at end of lines": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations with full line selection in middle of lines": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations with full line selection at top of lines": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations with full line selection at end of lines": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations multicursor 1": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations SortLinesAscendingAction should sort selected lines in ascending order": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations SortLinesAscendingAction should sort lines in ascending order": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 1
+			},
+			"Editor Contrib - Line Operations SortLinesAscendingAction should sort multiple selections in ascending order": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations SortLinesAscendingAction applies to whole document when selection is single line": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations SortLinesDescendingAction should sort selected lines in descending order": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations SortLinesDescendingAction should sort multiple selections in descending order": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations DeleteDuplicateLinesAction should remove duplicate lines within selection": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations DeleteDuplicateLinesAction should remove duplicate lines": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 1
+			},
+			"Editor Contrib - Line Operations DeleteDuplicateLinesAction should remove duplicate lines in multiple selections": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations DeleteDuplicateLinesAction applies to whole document when selection is single line": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations DeleteAllLeftAction should delete to the left of the cursor": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 4
+			},
+			"Editor Contrib - Line Operations DeleteAllLeftAction should jump to the previous line when on first column": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 6
+			},
+			"Editor Contrib - Line Operations DeleteAllLeftAction should keep deleting lines in multi cursor mode": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 3
+			},
+			"Editor Contrib - Line Operations DeleteAllLeftAction should work in multi cursor mode": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 10
+			},
+			"Editor Contrib - Line Operations DeleteAllLeftAction issue #36234: should push undo stop": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 4
+			},
+			"Editor Contrib - Line Operations JoinLinesAction should join lines and insert space if necessary": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 10
+			},
+			"Editor Contrib - Line Operations JoinLinesAction #50471 Join lines at the end of document": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations JoinLinesAction should work in multi cursor mode": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations JoinLinesAction should push undo stop": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 4
+			},
+			"Editor Contrib - Line Operations ReverseLinesAction reverses lines": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 1
+			},
+			"Editor Contrib - Line Operations ReverseLinesAction excludes empty last line": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 1
+			},
+			"Editor Contrib - Line Operations ReverseLinesAction updates cursor": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations ReverseLinesAction preserves cursor on empty last line": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations ReverseLinesAction preserves selected text when selections do not span lines": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations ReverseLinesAction reverses lines within selection": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations ReverseLinesAction reverses lines within partial selection": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations ReverseLinesAction reverses lines with multiple selections": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations ReverseLinesAction updates selection positions after reversal": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations ReverseLinesAction applies to whole document when selection is single line": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations ReverseLinesAction excludes end line when selection ends at column 1": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations ReverseLinesAction applies to whole document when selection is single line [2]": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Line Operations DeleteAllRightAction should be noop on empty": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 5
+			},
+			"Editor Contrib - Line Operations DeleteAllRightAction should delete selected range": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 6
+			},
+			"Editor Contrib - Line Operations DeleteAllRightAction should delete to the right of the cursor": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 4
+			},
+			"Editor Contrib - Line Operations DeleteAllRightAction should join two lines, if at the end of the line": {
+				"replayable": false,
+				"reasons": [
+					"non-insert-command"
+				],
+				"steps": 6
+			},
+			"Editor Contrib - Line Operations DeleteAllRightAction should work with multiple cursors": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 6
+			},
+			"Editor Contrib - Line Operations DeleteAllRightAction should work with undo/redo": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 4
+			}
+		},
+		"src/vs/editor/contrib/linesOperations/test/browser/moveLinesCommand.test.ts": {
+			"Editor Contrib - Move Lines Command move first up / last down disabled": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 4
+			},
+			"Editor Contrib - Move Lines Command move first line down": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Move Lines Command move 2nd line up": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Move Lines Command issue #1322a: move 2nd line up": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Move Lines Command issue #1322b: move last line up": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Move Lines Command issue #1322c: move last line selected up": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Move Lines Command move last line up": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Move Lines Command move 4th line down": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Move Lines Command move multiple lines down": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Move Lines Command invisible selection is ignored": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor contrib - Move Lines Command honors Indentation Rules issue #117255: moving lines preserves a selection ending at the next line": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 8
+			},
+			"Editor contrib - Move Lines Command honors Indentation Rules moving lines preserves a selection ending within removed indentation": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor contrib - Move Lines Command honors Indentation Rules first line indentation adjust to 0": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor contrib - Move Lines Command honors Indentation Rules move lines across block": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor contrib - Move Lines Command honors Indentation Rules move line should still work as before if there is no indentation rules": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor - contrib - Move Lines Command honors onEnter Rules issue #54829. move block across block": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			}
+		},
+		"src/vs/editor/contrib/linesOperations/test/browser/copyLinesCommand.test.ts": {
+			"Editor Contrib - Copy Lines Command copy first line down": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Copy Lines Command copy first line up": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Copy Lines Command copy last line down": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Copy Lines Command copy last line up": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Copy Lines Command issue #1322: copy line up": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Copy Lines Command issue #1322: copy last line up": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Copy Lines Command copy many lines up": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Copy Lines Command ignore empty selection": {
+				"replayable": false,
+				"reasons": [
+					"raw-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Duplicate Selection empty selection": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 2
+			},
+			"Editor Contrib - Duplicate Selection with selection": {
+				"replayable": false,
+				"reasons": [
+					"multi-cursor",
+					"non-insert-command"
+				],
+				"steps": 2
+			}
+		}
+	}
+}

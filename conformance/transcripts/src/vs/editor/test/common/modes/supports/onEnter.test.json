@@ -1,0 +1,64 @@
+{
+	"upstream": {
+		"repository": "microsoft/vscode",
+		"tag": "1.150.0",
+		"commit": "c1c08d4bc39acf595a956a93846b9cd257d466af"
+	},
+	"file": "src/vs/editor/test/common/modes/supports/onEnter.test.ts",
+	"languageConfigurations": {},
+	"options": {},
+	"tests": {
+		"OnEnter uses brackets": {
+			"title": "uses brackets",
+			"titlePath": [
+				"OnEnter",
+				"uses brackets"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"OnEnter Issue #121125: onEnterRules with global modifier": {
+			"title": "Issue #121125: onEnterRules with global modifier",
+			"titlePath": [
+				"OnEnter",
+				"Issue #121125: onEnterRules with global modifier"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"OnEnter uses regExpRules": {
+			"title": "uses regExpRules",
+			"titlePath": [
+				"OnEnter",
+				"uses regExpRules"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"OnEnter issue #141816": {
+			"title": "issue #141816",
+			"titlePath": [
+				"OnEnter",
+				"issue #141816"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		}
+	}
+}

@@ -1,0 +1,3628 @@
+[
+  {
+    "id": "bullet-dash-continue",
+    "lang": "markdown",
+    "note": "Enter at the end of a - item continues the list",
+    "before": {
+      "lines": [
+        "- item"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- item",
+        "- "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "bullet-star-continue",
+    "lang": "markdown",
+    "note": "Enter at the end of a * item continues the list",
+    "before": {
+      "lines": [
+        "* item"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "* item",
+        "* "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "bullet-plus-continue",
+    "lang": "markdown",
+    "note": "Enter at the end of a + item continues the list",
+    "before": {
+      "lines": [
+        "+ item"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "+ item",
+        "+ "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "bullet-continue-then-type",
+    "lang": "markdown",
+    "note": "the continued item accepts typed text",
+    "before": {
+      "lines": [
+        "- one"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "t",
+      "w",
+      "o"
+    ],
+    "after": {
+      "lines": [
+        "- one",
+        "- two"
+      ],
+      "cursor": [
+        1,
+        5
+      ]
+    }
+  },
+  {
+    "id": "bullet-wide-gap-continue",
+    "lang": "markdown",
+    "note": "the gap after the marker is copied",
+    "before": {
+      "lines": [
+        "-   item"
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "-   item",
+        "-   "
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "bullet-indented-continue",
+    "lang": "markdown",
+    "note": "an indented item continues at its indentation",
+    "before": {
+      "lines": [
+        "- a",
+        "  - nested"
+      ],
+      "cursor": [
+        1,
+        10
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        "  - nested",
+        "  - "
+      ],
+      "cursor": [
+        2,
+        4
+      ]
+    }
+  },
+  {
+    "id": "bullet-enter-at-text-start",
+    "lang": "markdown",
+    "note": "Enter right after the marker pushes the text to a new item",
+    "before": {
+      "lines": [
+        "- item"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- ",
+        "- item"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "bullet-enter-mid-text",
+    "lang": "markdown",
+    "note": "Enter in the middle of an item splits it into two items",
+    "before": {
+      "lines": [
+        "- hello world"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- hello",
+        "-  world"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "bullet-enter-at-column-zero",
+    "lang": "markdown",
+    "note": "Enter before the marker is a plain line break",
+    "before": {
+      "lines": [
+        "- item"
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "",
+        "- item"
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "bullet-enter-on-marker",
+    "lang": "markdown",
+    "note": "Enter between marker and space is a plain line break",
+    "before": {
+      "lines": [
+        "- item"
+      ],
+      "cursor": [
+        0,
+        1
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "-",
+        " item"
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "bullet-no-space-is-paragraph",
+    "lang": "markdown",
+    "note": "-item is not a list item",
+    "before": {
+      "lines": [
+        "-item"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "-item",
+        ""
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "thematic-break-dashes",
+    "lang": "markdown",
+    "note": "a --- line is a thematic break, not a list",
+    "before": {
+      "lines": [
+        "- - -"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- - -",
+        ""
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "thematic-break-stars",
+    "lang": "markdown",
+    "note": "a *** line is a thematic break, not a list",
+    "before": {
+      "lines": [
+        "***"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "***",
+        ""
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "bullet-unicode-continue",
+    "lang": "markdown",
+    "note": "UTF-16 columns past an astral character",
+    "before": {
+      "lines": [
+        "- héllo 😀"
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "x"
+    ],
+    "after": {
+      "lines": [
+        "- héllo 😀",
+        "- x"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "bullet-tab-indented-continue",
+    "lang": "markdown",
+    "note": "a tab-indented item keeps its tab",
+    "before": {
+      "lines": [
+        "\t- a"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "\t- a",
+        "\t- "
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ordered-dot-increment",
+    "lang": "markdown",
+    "note": "1. continues as 2.",
+    "before": {
+      "lines": [
+        "1. one"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1. one",
+        "2. "
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ordered-paren-increment",
+    "lang": "markdown",
+    "note": "1) continues as 2)",
+    "before": {
+      "lines": [
+        "1) one"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1) one",
+        "2) "
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ordered-nine-to-ten",
+    "lang": "markdown",
+    "note": "9. continues as 10. with one space",
+    "before": {
+      "lines": [
+        "9. nine"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "9. nine",
+        "10. "
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "ordered-ten-continue",
+    "lang": "markdown",
+    "note": "10. continues as 11.",
+    "before": {
+      "lines": [
+        "10. ten"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "10. ten",
+        "11. "
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "ordered-wide-gap-continue",
+    "lang": "markdown",
+    "note": "the text column is kept",
+    "before": {
+      "lines": [
+        "1.  one"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1.  one",
+        "2.  "
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "ordered-renumber-below-first",
+    "lang": "markdown",
+    "note": "Enter on the first item renumbers the items below",
+    "before": {
+      "lines": [
+        "1. one",
+        "2. two",
+        "3. three"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1. one",
+        "2. ",
+        "3. two",
+        "4. three"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ordered-renumber-below-middle",
+    "lang": "markdown",
+    "note": "Enter on a middle item renumbers the items below",
+    "before": {
+      "lines": [
+        "1. one",
+        "2. two",
+        "3. three"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1. one",
+        "2. two",
+        "3. ",
+        "4. three"
+      ],
+      "cursor": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ordered-enter-mid-text",
+    "lang": "markdown",
+    "note": "Enter in the middle of an ordered item splits and renumbers",
+    "before": {
+      "lines": [
+        "1. hello world",
+        "2. next"
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1. hello",
+        "2.  world",
+        "3. next"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ordered-nested-renumber",
+    "lang": "markdown",
+    "note": "Enter in a nested ordered list renumbers only its level",
+    "before": {
+      "lines": [
+        "1. a",
+        "   1. b",
+        "   2. c",
+        "2. d"
+      ],
+      "cursor": [
+        1,
+        7
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1. a",
+        "   1. b",
+        "   2. ",
+        "   3. c",
+        "2. d"
+      ],
+      "cursor": [
+        2,
+        6
+      ]
+    }
+  },
+  {
+    "id": "ordered-empty-exit-last",
+    "lang": "markdown",
+    "note": "Enter on an empty last item ends the list",
+    "before": {
+      "lines": [
+        "1. one",
+        "2. "
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1. one",
+        ""
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "ordered-empty-exit-middle",
+    "lang": "markdown",
+    "note": "Enter on an empty middle item removes it and renumbers",
+    "before": {
+      "lines": [
+        "1. one",
+        "2. ",
+        "3. three"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1. one",
+        "",
+        "2. three"
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "ordered-continue-then-type",
+    "lang": "markdown",
+    "note": "typing after continuation",
+    "before": {
+      "lines": [
+        "1. one"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "t",
+      "w",
+      "o"
+    ],
+    "after": {
+      "lines": [
+        "1. one",
+        "2. two"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    }
+  },
+  {
+    "id": "ordered-paren-renumber",
+    "lang": "markdown",
+    "note": "1) lists renumber too",
+    "before": {
+      "lines": [
+        "1) a",
+        "2) b"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1) a",
+        "2) ",
+        "3) b"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "ordered-start-at-five",
+    "lang": "markdown",
+    "note": "a list starting at 5 continues from the previous marker",
+    "before": {
+      "lines": [
+        "5. five"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "5. five",
+        "6. "
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "task-unchecked-continue",
+    "lang": "markdown",
+    "note": "a task item continues with [ ]",
+    "before": {
+      "lines": [
+        "- [ ] task"
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- [ ] task",
+        "- [ ] "
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    }
+  },
+  {
+    "id": "task-checked-resets",
+    "lang": "markdown",
+    "note": "a checked item continues with [ ]",
+    "before": {
+      "lines": [
+        "- [x] done"
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- [x] done",
+        "- [ ] "
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    }
+  },
+  {
+    "id": "task-ordered-checked-resets",
+    "lang": "markdown",
+    "note": "an ordered checked item continues as 2. [ ]",
+    "before": {
+      "lines": [
+        "1. [x] done"
+      ],
+      "cursor": [
+        0,
+        11
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1. [x] done",
+        "2. [ ] "
+      ],
+      "cursor": [
+        1,
+        7
+      ]
+    }
+  },
+  {
+    "id": "task-cursor-after-checkbox",
+    "lang": "markdown",
+    "note": "Enter right after the checkbox moves the item down",
+    "before": {
+      "lines": [
+        "- [x] item"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- [ ] ",
+        "- [x] item"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    }
+  },
+  {
+    "id": "task-star-checked",
+    "lang": "markdown",
+    "note": "* [x] continues as * [ ]",
+    "before": {
+      "lines": [
+        "* [x] star"
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "* [x] star",
+        "* [ ] "
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    }
+  },
+  {
+    "id": "task-empty-removes-checkbox",
+    "lang": "markdown",
+    "note": "Enter on an empty task item removes the checkbox first",
+    "before": {
+      "lines": [
+        "- [ ] a",
+        "- [ ] "
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- [ ] a",
+        "- "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "task-empty-then-exit",
+    "lang": "markdown",
+    "note": "a second Enter ends the list",
+    "before": {
+      "lines": [
+        "- [ ] a",
+        "- [ ] "
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- [ ] a",
+        ""
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "task-backspace-checkbox",
+    "lang": "markdown",
+    "note": "Backspace after an empty checkbox removes it",
+    "before": {
+      "lines": [
+        "- [ ] "
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "- "
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "task-nested-empty-outdent",
+    "lang": "markdown",
+    "note": "Enter on an empty nested task item outdents it",
+    "before": {
+      "lines": [
+        "- [ ] a",
+        "  - [ ] "
+      ],
+      "cursor": [
+        1,
+        8
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- [ ] a",
+        "- [ ] "
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    }
+  },
+  {
+    "id": "task-tab-empty",
+    "lang": "markdown",
+    "note": "Tab on an empty task item nests it",
+    "before": {
+      "lines": [
+        "- [ ] a",
+        "- [ ] "
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "- [ ] a",
+        "  - [ ] "
+      ],
+      "cursor": [
+        1,
+        8
+      ]
+    }
+  },
+  {
+    "id": "empty-dash-exit",
+    "lang": "markdown",
+    "note": "Enter on an empty - item ends the list",
+    "before": {
+      "lines": [
+        "- a",
+        "- "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        ""
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "empty-star-exit",
+    "lang": "markdown",
+    "note": "Enter on an empty * item ends the list",
+    "before": {
+      "lines": [
+        "* a",
+        "* "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "* a",
+        ""
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "empty-nested-outdent",
+    "lang": "markdown",
+    "note": "Enter on an empty nested item outdents it first",
+    "before": {
+      "lines": [
+        "- a",
+        "  - "
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        "- "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "empty-nested-outdent-then-exit",
+    "lang": "markdown",
+    "note": "a second Enter ends the list",
+    "before": {
+      "lines": [
+        "- a",
+        "  - "
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        ""
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "empty-three-deep-unwind",
+    "lang": "markdown",
+    "note": "Enter unwinds three levels and then ends the list",
+    "before": {
+      "lines": [
+        "- a",
+        "  - b",
+        "    - "
+      ],
+      "cursor": [
+        2,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "<Enter>",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        "  - b",
+        ""
+      ],
+      "cursor": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "empty-ordered-nested-outdent",
+    "lang": "markdown",
+    "note": "an empty nested ordered item outdents and renumbers",
+    "before": {
+      "lines": [
+        "1. a",
+        "   1. "
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1. a",
+        "2. "
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "empty-item-trailing-spaces",
+    "lang": "markdown",
+    "note": "trailing spaces after the cursor still count as empty",
+    "before": {
+      "lines": [
+        "- a",
+        "-    "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        "   "
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "bs-dash-text-start",
+    "lang": "markdown",
+    "note": "Backspace at the start of an item's text blanks the marker",
+    "before": {
+      "lines": [
+        "- item"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "  item"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "bs-dash-empty",
+    "lang": "markdown",
+    "note": "Backspace on an empty top-level item blanks the marker",
+    "before": {
+      "lines": [
+        "- "
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "  "
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "bs-nested-text-start",
+    "lang": "markdown",
+    "note": "Backspace at the start of a nested item outdents it",
+    "before": {
+      "lines": [
+        "- a",
+        "  - b"
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        "- b"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "bs-ordered-text-start",
+    "lang": "markdown",
+    "note": "Backspace after 1. blanks the marker",
+    "before": {
+      "lines": [
+        "1. one"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "   one"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "bs-ordered-renumber",
+    "lang": "markdown",
+    "note": "Backspace on a middle ordered item renumbers below",
+    "before": {
+      "lines": [
+        "1. one",
+        "2. two",
+        "3. three"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "1. one",
+        "   two",
+        "2. three"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "bs-task-text-start",
+    "lang": "markdown",
+    "note": "Backspace after a checkbox removes the checkbox",
+    "before": {
+      "lines": [
+        "- [ ] task"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "- task"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "bs-mid-text",
+    "lang": "markdown",
+    "note": "Backspace inside item text deletes one character",
+    "before": {
+      "lines": [
+        "- item"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "- iem"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "bs-paragraph",
+    "lang": "markdown",
+    "note": "Backspace in a paragraph deletes one character",
+    "before": {
+      "lines": [
+        "hello"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "hell"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    }
+  },
+  {
+    "id": "bs-double-gap",
+    "lang": "markdown",
+    "note": "Backspace in a wide gap after the marker deletes one space",
+    "before": {
+      "lines": [
+        "-  item"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "- item"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "bs-twice-after-blank",
+    "lang": "markdown",
+    "note": "Backspace twice: blank the marker, then delete indentation",
+    "before": {
+      "lines": [
+        "- item"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    },
+    "keys": [
+      "<BS>",
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "item"
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "tab-empty-item",
+    "lang": "markdown",
+    "note": "Tab on an empty item nests it under the previous item",
+    "before": {
+      "lines": [
+        "- a",
+        "- "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        "  - "
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "tab-item-text-start",
+    "lang": "markdown",
+    "note": "Tab at the start of an item's text nests it",
+    "before": {
+      "lines": [
+        "- a",
+        "- b"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        "  - b"
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "tab-inside-item-text",
+    "lang": "markdown",
+    "note": "Tab inside item text inserts spaces",
+    "before": {
+      "lines": [
+        "- a",
+        "- bc"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        "- b c"
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "tab-first-item",
+    "lang": "markdown",
+    "note": "Tab on the first item has no parent, so it indents by tab size",
+    "before": {
+      "lines": [
+        "- a"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "  - a"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    }
+  },
+  {
+    "id": "tab-ordered-renumber",
+    "lang": "markdown",
+    "note": "Tab on an ordered item nests it and renumbers both levels",
+    "before": {
+      "lines": [
+        "1. a",
+        "2. b",
+        "3. c"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "1. a",
+        "   1. b",
+        "2. c"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    }
+  },
+  {
+    "id": "tab-ordered-paren",
+    "lang": "markdown",
+    "note": "Tab on a 1) item nests it by the parent marker width",
+    "before": {
+      "lines": [
+        "1) a",
+        "2) b"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "1) a",
+        "   1) b"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    }
+  },
+  {
+    "id": "tab-twice",
+    "lang": "markdown",
+    "note": "a second Tab nests one level deeper",
+    "before": {
+      "lines": [
+        "- a",
+        "  - b",
+        "- "
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    },
+    "keys": [
+      "<Tab>",
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        "  - b",
+        "    - "
+      ],
+      "cursor": [
+        2,
+        6
+      ]
+    }
+  },
+  {
+    "id": "tab-then-shift-tab",
+    "lang": "markdown",
+    "note": "Shift-Tab undoes the nesting",
+    "before": {
+      "lines": [
+        "- a",
+        "- b"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    },
+    "keys": [
+      "<Tab>",
+      "<S-Tab>"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        "- b"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "tab-star-nested",
+    "lang": "markdown",
+    "note": "Tab on a * item",
+    "before": {
+      "lines": [
+        "* a",
+        "* b"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "* a",
+        "  * b"
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "stab-nested-item",
+    "lang": "markdown",
+    "note": "Shift-Tab on a nested item outdents it",
+    "before": {
+      "lines": [
+        "- a",
+        "  - b"
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    },
+    "keys": [
+      "<S-Tab>"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        "- b"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "stab-nested-mid-text",
+    "lang": "markdown",
+    "note": "Shift-Tab works anywhere in the item",
+    "before": {
+      "lines": [
+        "- a",
+        "  - bcd"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    },
+    "keys": [
+      "<S-Tab>"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        "- bcd"
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "stab-top-level",
+    "lang": "markdown",
+    "note": "Shift-Tab on a top-level item does nothing",
+    "before": {
+      "lines": [
+        "- a"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    },
+    "keys": [
+      "<S-Tab>"
+    ],
+    "after": {
+      "lines": [
+        "- a"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "stab-ordered-renumber",
+    "lang": "markdown",
+    "note": "Shift-Tab on a nested ordered item renumbers",
+    "before": {
+      "lines": [
+        "1. a",
+        "   1. b",
+        "2. c"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    },
+    "keys": [
+      "<S-Tab>"
+    ],
+    "after": {
+      "lines": [
+        "1. a",
+        "2. b",
+        "3. c"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "tab-paragraph",
+    "lang": "markdown",
+    "note": "Tab in a paragraph is the core tab",
+    "before": {
+      "lines": [
+        "hello"
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "  hello"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "stab-paragraph",
+    "lang": "markdown",
+    "note": "Shift-Tab in a paragraph is the core outdent",
+    "before": {
+      "lines": [
+        "    text"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "<S-Tab>"
+    ],
+    "after": {
+      "lines": [
+        "  text"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "tab-mid-paragraph",
+    "lang": "markdown",
+    "note": "Tab in the middle of a paragraph inserts spaces",
+    "before": {
+      "lines": [
+        "hello"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "he  llo"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    }
+  },
+  {
+    "id": "nested-three-continue",
+    "lang": "markdown",
+    "note": "Enter on the third level continues at that level",
+    "before": {
+      "lines": [
+        "- a",
+        "  - b",
+        "    - c"
+      ],
+      "cursor": [
+        2,
+        7
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        "  - b",
+        "    - c",
+        "    - "
+      ],
+      "cursor": [
+        3,
+        6
+      ]
+    }
+  },
+  {
+    "id": "nested-three-ordered",
+    "lang": "markdown",
+    "note": "Enter on a third-level ordered item",
+    "before": {
+      "lines": [
+        "1. a",
+        "   1. b",
+        "      1. c"
+      ],
+      "cursor": [
+        2,
+        10
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1. a",
+        "   1. b",
+        "      1. c",
+        "      2. "
+      ],
+      "cursor": [
+        3,
+        9
+      ]
+    }
+  },
+  {
+    "id": "nested-three-mixed",
+    "lang": "markdown",
+    "note": "ordered inside bullet inside ordered",
+    "before": {
+      "lines": [
+        "1. a",
+        "   - b",
+        "     1. c"
+      ],
+      "cursor": [
+        2,
+        9
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1. a",
+        "   - b",
+        "     1. c",
+        "     2. "
+      ],
+      "cursor": [
+        3,
+        8
+      ]
+    }
+  },
+  {
+    "id": "nested-build-by-typing",
+    "lang": "markdown",
+    "note": "build three levels with Enter, Tab and text",
+    "before": {
+      "lines": [
+        "- a"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "<Tab>",
+      "b",
+      "<Enter>",
+      "<Tab>",
+      "c"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        "  - b",
+        "    - c"
+      ],
+      "cursor": [
+        2,
+        7
+      ]
+    }
+  },
+  {
+    "id": "nested-ordered-build",
+    "lang": "markdown",
+    "note": "build nested ordered levels",
+    "before": {
+      "lines": [
+        "1. a"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "<Tab>",
+      "b",
+      "<Enter>",
+      "c"
+    ],
+    "after": {
+      "lines": [
+        "1. a",
+        "   1. b",
+        "   2. c"
+      ],
+      "cursor": [
+        2,
+        7
+      ]
+    }
+  },
+  {
+    "id": "nested-renumber-after-outdent",
+    "lang": "markdown",
+    "note": "outdenting a nested item renumbers the outer list",
+    "before": {
+      "lines": [
+        "1. a",
+        "   1. b",
+        "   2. c",
+        "2. d"
+      ],
+      "cursor": [
+        2,
+        6
+      ]
+    },
+    "keys": [
+      "<S-Tab>"
+    ],
+    "after": {
+      "lines": [
+        "1. a",
+        "   1. b",
+        "2. c",
+        "3. d"
+      ],
+      "cursor": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "id": "quote-continue",
+    "lang": "markdown",
+    "note": "Enter in a blockquote continues it",
+    "before": {
+      "lines": [
+        "> quote"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "> quote",
+        "> "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "quote-empty-continues",
+    "lang": "markdown",
+    "note": "Enter on one empty > line still continues",
+    "before": {
+      "lines": [
+        "> a",
+        "> "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "> a",
+        ">",
+        "> "
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "quote-two-empty-ends",
+    "lang": "markdown",
+    "note": "two empty > lines end the blockquote",
+    "before": {
+      "lines": [
+        "> a",
+        "> "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "> a",
+        "",
+        ""
+      ],
+      "cursor": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "quote-list-continue",
+    "lang": "markdown",
+    "note": "a list inside a blockquote continues as a quote line",
+    "before": {
+      "lines": [
+        "> - item"
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "> - item",
+        "> "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "quote-ordered-continue",
+    "lang": "markdown",
+    "note": "an ordered list inside a blockquote",
+    "before": {
+      "lines": [
+        "> 1. one"
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "> 1. one",
+        "> "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "quote-first-line-empty",
+    "lang": "markdown",
+    "note": "an empty > on the first line is removed",
+    "before": {
+      "lines": [
+        "> "
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "quote-list-tab",
+    "lang": "markdown",
+    "note": "Tab on a quoted list item is not list editing",
+    "before": {
+      "lines": [
+        "> - a",
+        "> - "
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "> - a",
+        "> -   "
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    }
+  },
+  {
+    "id": "quote-list-backspace",
+    "lang": "markdown",
+    "note": "Backspace after a quoted marker deletes one character",
+    "before": {
+      "lines": [
+        "> - item"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "> -item"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "fence-enter",
+    "lang": "markdown",
+    "note": "Enter inside a fenced block is the core Enter",
+    "before": {
+      "lines": [
+        "```",
+        "- item",
+        "```"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "```",
+        "- item",
+        "",
+        "```"
+      ],
+      "cursor": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "fence-tilde-enter",
+    "lang": "markdown",
+    "note": "Enter inside a ~~~ block is the core Enter",
+    "before": {
+      "lines": [
+        "~~~",
+        "1. one",
+        "~~~"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "~~~",
+        "1. one",
+        "",
+        "~~~"
+      ],
+      "cursor": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "fence-unclosed",
+    "lang": "markdown",
+    "note": "an unclosed fence runs to the end of the document",
+    "before": {
+      "lines": [
+        "```",
+        "- item"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "```",
+        "- item",
+        ""
+      ],
+      "cursor": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "fence-indented-enter",
+    "lang": "markdown",
+    "note": "core Enter keeps indentation inside a fence",
+    "before": {
+      "lines": [
+        "```",
+        "  - item",
+        "```"
+      ],
+      "cursor": [
+        1,
+        8
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "```",
+        "  - item",
+        "  ",
+        "```"
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "fence-tab",
+    "lang": "markdown",
+    "note": "Tab inside a fence is the core tab",
+    "before": {
+      "lines": [
+        "```",
+        "- a",
+        "```"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "```",
+        "-   a",
+        "```"
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "id": "fence-backspace",
+    "lang": "markdown",
+    "note": "Backspace inside a fence is the core deleteLeft",
+    "before": {
+      "lines": [
+        "```",
+        "- a",
+        "```"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "```",
+        "-a",
+        "```"
+      ],
+      "cursor": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "fence-shift-tab",
+    "lang": "markdown",
+    "note": "Shift-Tab inside a fence is the core outdent",
+    "before": {
+      "lines": [
+        "```",
+        "  - a",
+        "```"
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    },
+    "keys": [
+      "<S-Tab>"
+    ],
+    "after": {
+      "lines": [
+        "```",
+        "- a",
+        "```"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "fence-info-string",
+    "lang": "markdown",
+    "note": "a fence with an info string",
+    "before": {
+      "lines": [
+        "```text",
+        "- a",
+        "```"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "```text",
+        "- a",
+        "",
+        "```"
+      ],
+      "cursor": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "after-fence-continues",
+    "lang": "markdown",
+    "note": "a list after a closed fence is list editing again",
+    "before": {
+      "lines": [
+        "```",
+        "x",
+        "```",
+        "- a"
+      ],
+      "cursor": [
+        3,
+        3
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "```",
+        "x",
+        "```",
+        "- a",
+        "- "
+      ],
+      "cursor": [
+        4,
+        2
+      ]
+    }
+  },
+  {
+    "id": "fence-ts-squote-model-pairs",
+    "lang": "markdown",
+    "note": "' inside a ts fence follows the auto-closing pairs of the model language, markdown",
+    "before": {
+      "lines": [
+        "```ts",
+        "const a = ",
+        "```"
+      ],
+      "cursor": [
+        1,
+        10
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "```ts",
+        "const a = '",
+        "```"
+      ],
+      "cursor": [
+        1,
+        11
+      ]
+    }
+  },
+  {
+    "id": "fence-ts-angle-model-pairs",
+    "lang": "markdown",
+    "note": "< inside a ts fence follows the auto-closing pairs of the model language, markdown",
+    "before": {
+      "lines": [
+        "```ts",
+        "let a = b ",
+        "```"
+      ],
+      "cursor": [
+        1,
+        10
+      ]
+    },
+    "keys": [
+      "<"
+    ],
+    "after": {
+      "lines": [
+        "```ts",
+        "let a = b <>",
+        "```"
+      ],
+      "cursor": [
+        1,
+        11
+      ]
+    }
+  },
+  {
+    "id": "fence-ts-brace-enter",
+    "lang": "markdown",
+    "note": "Enter between braces inside a ts fence uses TypeScript indentation",
+    "before": {
+      "lines": [
+        "```ts",
+        "function f() {}",
+        "```"
+      ],
+      "cursor": [
+        1,
+        14
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "```ts",
+        "function f() {",
+        "  ",
+        "}",
+        "```"
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "fence-ts-jsdoc-enter",
+    "lang": "markdown",
+    "note": "Enter after /** inside a ts fence continues the doc comment",
+    "before": {
+      "lines": [
+        "```ts",
+        "/**",
+        "```"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "```ts",
+        "/**",
+        " * ",
+        "```"
+      ],
+      "cursor": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "id": "prose-jsdoc-enter",
+    "lang": "markdown",
+    "note": "Enter after /** in markdown prose is a plain line break",
+    "before": {
+      "lines": [
+        "/**"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "/**",
+        ""
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "fence-python-colon-enter",
+    "lang": "markdown",
+    "note": "Enter after a colon inside a python fence indents",
+    "before": {
+      "lines": [
+        "```python",
+        "def f():",
+        "```"
+      ],
+      "cursor": [
+        1,
+        8
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "```python",
+        "def f():",
+        "  ",
+        "```"
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "prose-colon-enter",
+    "lang": "markdown",
+    "note": "Enter after a colon in markdown prose does not indent",
+    "before": {
+      "lines": [
+        "def f():"
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "def f():",
+        ""
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "fence-ts-list-like-enter",
+    "lang": "markdown",
+    "note": "a list-like line inside a ts fence gets the TypeScript Enter",
+    "before": {
+      "lines": [
+        "```ts",
+        "- a",
+        "```"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "```ts",
+        "- a",
+        "",
+        "```"
+      ],
+      "cursor": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "fence-ts-closing-brace-outdent",
+    "lang": "markdown",
+    "note": "typing } on an indented line inside a ts fence outdents it",
+    "before": {
+      "lines": [
+        "```ts",
+        "if (a) {",
+        "  b;",
+        "  ",
+        "```"
+      ],
+      "cursor": [
+        3,
+        2
+      ]
+    },
+    "keys": [
+      "}"
+    ],
+    "after": {
+      "lines": [
+        "```ts",
+        "if (a) {",
+        "  b;",
+        "}",
+        "```"
+      ],
+      "cursor": [
+        3,
+        1
+      ]
+    }
+  },
+  {
+    "id": "paragraph-enter",
+    "lang": "markdown",
+    "note": "Enter in a paragraph splits the line",
+    "before": {
+      "lines": [
+        "hello world"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "hello",
+        " world"
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "paragraph-indented-enter",
+    "lang": "markdown",
+    "note": "core Enter keeps paragraph indentation",
+    "before": {
+      "lines": [
+        "  indented"
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "  indented",
+        "  "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "heading-enter",
+    "lang": "markdown",
+    "note": "Enter after a heading",
+    "before": {
+      "lines": [
+        "# Title"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "# Title",
+        ""
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "paragraph-type",
+    "lang": "markdown",
+    "note": "typing into an empty document",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "a",
+      "b",
+      "c"
+    ],
+    "after": {
+      "lines": [
+        "abc"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "paragraph-bracket-autoclose",
+    "lang": "markdown",
+    "note": "[ auto-closes and ] types over",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "[",
+      "x",
+      "]"
+    ],
+    "after": {
+      "lines": [
+        "[x]"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "list-paren-autoclose",
+    "lang": "markdown",
+    "note": "( auto-closes inside a list item",
+    "before": {
+      "lines": [
+        "- "
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    },
+    "keys": [
+      "("
+    ],
+    "after": {
+      "lines": [
+        "- ()"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "list-backtick",
+    "lang": "markdown",
+    "note": "a backtick does not auto-close",
+    "before": {
+      "lines": [
+        "- "
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    },
+    "keys": [
+      "`"
+    ],
+    "after": {
+      "lines": [
+        "- `"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "paragraph-angle-autoclose",
+    "lang": "markdown",
+    "note": "< auto-closes outside strings",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "<"
+    ],
+    "after": {
+      "lines": [
+        "<>"
+      ],
+      "cursor": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "inline-code-angle",
+    "lang": "markdown",
+    "note": "< does not auto-close inside inline code",
+    "before": {
+      "lines": [
+        "`code `"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "<"
+    ],
+    "after": {
+      "lines": [
+        "`code <`"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    }
+  },
+  {
+    "id": "bracket-backspace-pair",
+    "lang": "markdown",
+    "note": "Backspace between auto-closed brackets deletes both",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "[",
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "continuation-enter",
+    "lang": "markdown",
+    "note": "Enter on a wrapped continuation line keeps its indentation",
+    "before": {
+      "lines": [
+        "- item",
+        "  continued"
+      ],
+      "cursor": [
+        1,
+        11
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- item",
+        "  continued",
+        "  "
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "continuation-ordered-enter",
+    "lang": "markdown",
+    "note": "Enter on an ordered continuation line",
+    "before": {
+      "lines": [
+        "1. item",
+        "   more"
+      ],
+      "cursor": [
+        1,
+        7
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1. item",
+        "   more",
+        "   "
+      ],
+      "cursor": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "id": "continuation-renumber-enter",
+    "lang": "markdown",
+    "note": "a new item before a continuation line renumbers below it",
+    "before": {
+      "lines": [
+        "1. a",
+        "   more",
+        "2. b"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1. a",
+        "2. ",
+        "   more",
+        "3. b"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "continuation-renumber-tab",
+    "lang": "markdown",
+    "note": "Tab after a continuation line",
+    "before": {
+      "lines": [
+        "1. a",
+        "   more",
+        "2. b"
+      ],
+      "cursor": [
+        2,
+        3
+      ]
+    },
+    "keys": [
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "1. a",
+        "   more",
+        "   1. b"
+      ],
+      "cursor": [
+        2,
+        6
+      ]
+    }
+  },
+  {
+    "id": "continuation-lazy",
+    "lang": "markdown",
+    "note": "a lazy continuation line is a paragraph line",
+    "before": {
+      "lines": [
+        "- item",
+        "continued"
+      ],
+      "cursor": [
+        1,
+        9
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- item",
+        "continued",
+        ""
+      ],
+      "cursor": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": "continuation-blank-separated",
+    "lang": "markdown",
+    "note": "renumbering crosses a blank line inside an indented item",
+    "before": {
+      "lines": [
+        "1. a",
+        "",
+        "   para",
+        "2. b"
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1. a",
+        "2. ",
+        "",
+        "   para",
+        "3. b"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "type-into-item",
+    "lang": "markdown",
+    "note": "typing words into an item",
+    "before": {
+      "lines": [
+        "- "
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    },
+    "keys": [
+      "h",
+      "e",
+      "l",
+      "l",
+      "o"
+    ],
+    "after": {
+      "lines": [
+        "- hello"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    }
+  },
+  {
+    "id": "type-marker-then-tab",
+    "lang": "markdown",
+    "note": "typing - and space makes a list item that Tab indents",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "-",
+      " ",
+      "<Tab>"
+    ],
+    "after": {
+      "lines": [
+        "  - "
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    }
+  },
+  {
+    "id": "type-ordered-then-enter",
+    "lang": "markdown",
+    "note": "typing 1. a then Enter continues with 2.",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "1",
+      ".",
+      " ",
+      "a",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "1. a",
+        "2. "
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "type-star-then-enter",
+    "lang": "markdown",
+    "note": "typing * x then Enter continues with *",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "*",
+      " ",
+      "x",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "* x",
+        "* "
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "type-task-then-enter",
+    "lang": "markdown",
+    "note": "typing a task item then Enter",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "-",
+      " ",
+      "[",
+      "x",
+      "]",
+      " ",
+      "y",
+      "<Enter>"
+    ],
+    "after": {
+      "lines": [
+        "- [x] y",
+        "- [ ] "
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    }
+  },
+  {
+    "id": "type-marker-backspace",
+    "lang": "markdown",
+    "note": "typing - space then Backspace blanks the marker",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "-",
+      " ",
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "  "
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "type-full-list",
+    "lang": "markdown",
+    "note": "write a two-item list and leave it",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "-",
+      " ",
+      "a",
+      "<Enter>",
+      "b",
+      "<Enter>",
+      "<Enter>",
+      "c"
+    ],
+    "after": {
+      "lines": [
+        "- a",
+        "- b",
+        "c"
+      ],
+      "cursor": [
+        2,
+        1
+      ]
+    }
+  }
+]

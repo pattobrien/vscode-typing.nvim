@@ -1,0 +1,38 @@
+{
+	"upstream": {
+		"repository": "microsoft/vscode",
+		"tag": "1.150.0",
+		"commit": "c1c08d4bc39acf595a956a93846b9cd257d466af"
+	},
+	"file": "src/vs/editor/test/browser/commands/trimTrailingWhitespaceCommand.test.ts",
+	"languageConfigurations": {},
+	"options": {},
+	"tests": {
+		"Editor Commands - Trim Trailing Whitespace Command remove trailing whitespace": {
+			"title": "remove trailing whitespace",
+			"titlePath": [
+				"Editor Commands - Trim Trailing Whitespace Command",
+				"remove trailing whitespace"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"Editor Commands - Trim Trailing Whitespace Command skips strings and regex if configured": {
+			"title": "skips strings and regex if configured",
+			"titlePath": [
+				"Editor Commands - Trim Trailing Whitespace Command",
+				"skips strings and regex if configured"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		}
+	}
+}

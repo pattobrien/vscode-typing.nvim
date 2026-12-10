@@ -1,0 +1,181 @@
+{
+	"upstream": {
+		"repository": "microsoft/vscode",
+		"tag": "1.150.0",
+		"commit": "c1c08d4bc39acf595a956a93846b9cd257d466af"
+	},
+	"file": "src/vs/editor/test/common/modes/supports/characterPair.test.ts",
+	"languageConfigurations": {},
+	"options": {},
+	"tests": {
+		"CharacterPairSupport only autoClosingPairs": {
+			"title": "only autoClosingPairs",
+			"titlePath": [
+				"CharacterPairSupport",
+				"only autoClosingPairs"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"CharacterPairSupport only empty autoClosingPairs": {
+			"title": "only empty autoClosingPairs",
+			"titlePath": [
+				"CharacterPairSupport",
+				"only empty autoClosingPairs"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"CharacterPairSupport only brackets": {
+			"title": "only brackets",
+			"titlePath": [
+				"CharacterPairSupport",
+				"only brackets"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"CharacterPairSupport only empty brackets": {
+			"title": "only empty brackets",
+			"titlePath": [
+				"CharacterPairSupport",
+				"only empty brackets"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"CharacterPairSupport only surroundingPairs": {
+			"title": "only surroundingPairs",
+			"titlePath": [
+				"CharacterPairSupport",
+				"only surroundingPairs"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"CharacterPairSupport only empty surroundingPairs": {
+			"title": "only empty surroundingPairs",
+			"titlePath": [
+				"CharacterPairSupport",
+				"only empty surroundingPairs"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"CharacterPairSupport brackets is ignored when having autoClosingPairs": {
+			"title": "brackets is ignored when having autoClosingPairs",
+			"titlePath": [
+				"CharacterPairSupport",
+				"brackets is ignored when having autoClosingPairs"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"CharacterPairSupport shouldAutoClosePair in empty line": {
+			"title": "shouldAutoClosePair in empty line",
+			"titlePath": [
+				"CharacterPairSupport",
+				"shouldAutoClosePair in empty line"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"CharacterPairSupport shouldAutoClosePair in not interesting line 1": {
+			"title": "shouldAutoClosePair in not interesting line 1",
+			"titlePath": [
+				"CharacterPairSupport",
+				"shouldAutoClosePair in not interesting line 1"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"CharacterPairSupport shouldAutoClosePair in not interesting line 2": {
+			"title": "shouldAutoClosePair in not interesting line 2",
+			"titlePath": [
+				"CharacterPairSupport",
+				"shouldAutoClosePair in not interesting line 2"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"CharacterPairSupport shouldAutoClosePair in interesting line 1": {
+			"title": "shouldAutoClosePair in interesting line 1",
+			"titlePath": [
+				"CharacterPairSupport",
+				"shouldAutoClosePair in interesting line 1"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"CharacterPairSupport shouldAutoClosePair in interesting line 2": {
+			"title": "shouldAutoClosePair in interesting line 2",
+			"titlePath": [
+				"CharacterPairSupport",
+				"shouldAutoClosePair in interesting line 2"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		},
+		"CharacterPairSupport shouldAutoClosePair in interesting line 3": {
+			"title": "shouldAutoClosePair in interesting line 3",
+			"titlePath": [
+				"CharacterPairSupport",
+				"shouldAutoClosePair in interesting line 3"
+			],
+			"replayable": false,
+			"reasons": [
+				"api-only"
+			],
+			"commands": [],
+			"steps": []
+		}
+	}
+}
