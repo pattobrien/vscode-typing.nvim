@@ -3,6 +3,14 @@
     "repository": "https://github.com/microsoft/vscode.git",
     "commit": "c1c08d4bc39acf595a956a93846b9cd257d466af"
   },
+  "extensions": [
+    {
+      "name": "even-better-toml",
+      "repository": "tamasfe/taplo",
+      "commit": "08f343be02ce1b20296470396a42f0fa47820449",
+      "license": "MIT"
+    }
+  ],
   "languages": [
     {
       "id": "bat",
@@ -1293,6 +1301,21 @@
         ".winget"
       ],
       "extension": "yaml"
+    },
+    {
+      "id": "toml",
+      "configuration": "even-better-toml/language-configuration.json",
+      "aliases": [
+        "TOML"
+      ],
+      "extensions": [
+        ".toml"
+      ],
+      "filenames": [
+        "Cargo.lock",
+        "uv.lock"
+      ],
+      "extension": "even-better-toml"
     }
   ],
   "grammars": [
@@ -2083,6 +2106,12 @@
         "keyword.control.flow"
       ],
       "extension": "yaml"
+    },
+    {
+      "language": "toml",
+      "scopeName": "source.toml",
+      "path": "even-better-toml/toml.tmLanguage.json",
+      "extension": "even-better-toml"
     }
   ],
   "files": {
@@ -2225,6 +2254,10 @@
     "yaml/syntaxes/yaml-1.2.tmLanguage.json": "1e62af3f7ccccce7ed45b4ee4f3d8461b7e9c3bee42d40b0057934ba6dd62f80",
     "yaml/syntaxes/yaml-1.1.tmLanguage.json": "577102ecafb5a6fe88b766ceed020c2cc32aa16f82556ae36385f23f7b834963",
     "yaml/syntaxes/yaml-1.0.tmLanguage.json": "6e521c226b702f17fca01ee380479e77350ac754fc4bc127d997ab52c140bd1e",
-    "yaml/syntaxes/yaml-embedded.tmLanguage.json": "b63b60dfef3237d9c51c7dfd2a488735ecc8e22fdb1a0e8fa8b34d2f77bf873e"
+    "yaml/syntaxes/yaml-embedded.tmLanguage.json": "b63b60dfef3237d9c51c7dfd2a488735ecc8e22fdb1a0e8fa8b34d2f77bf873e",
+    "even-better-toml/package.json": "f6fe2436dc286fc3b6fbf423c43f458893af6969fd2f446816a992ee53d7210a",
+    "even-better-toml/LICENSE.md": "552604656340642782345c47dda89218136f141a25aaecdfd1501180841ff98b",
+    "even-better-toml/language-configuration.json": "b7430e9b77e196bb5da5e541f58f7a6b63504ffeda8a48a8e71f1d1b09f696b3",
+    "even-better-toml/toml.tmLanguage.json": "535d51829eee1b852589f501344d88348aa0b8a630285406f004cc51de656a33"
   }
 }

@@ -3580,5 +3580,955 @@
         3
       ]
     }
+  },
+  {
+    "id": "toml-table-header",
+    "lang": "toml",
+    "note": "[ auto-closes and ] types over it",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "[",
+      "s",
+      "]"
+    ],
+    "after": {
+      "lines": [
+        "[s]"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "toml-array-table-header",
+    "lang": "toml",
+    "note": "[[ auto-closes twice and ]] types over both",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "[",
+      "[",
+      "s",
+      "]",
+      "]"
+    ],
+    "after": {
+      "lines": [
+        "[[s]]"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    }
+  },
+  {
+    "id": "toml-autoclose-dquote",
+    "lang": "toml",
+    "note": "\" auto-closes after =",
+    "before": {
+      "lines": [
+        "name = "
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "name = \"\""
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    }
+  },
+  {
+    "id": "toml-autoclose-squote",
+    "lang": "toml",
+    "note": "' auto-closes after =",
+    "before": {
+      "lines": [
+        "name = "
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "'"
+    ],
+    "after": {
+      "lines": [
+        "name = ''"
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    }
+  },
+  {
+    "id": "toml-autoclose-brace",
+    "lang": "toml",
+    "note": "{ auto-closes an inline table",
+    "before": {
+      "lines": [
+        "dep = "
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "{"
+    ],
+    "after": {
+      "lines": [
+        "dep = {}"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    }
+  },
+  {
+    "id": "toml-autoclose-bracket",
+    "lang": "toml",
+    "note": "[ auto-closes an array",
+    "before": {
+      "lines": [
+        "arr = "
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "["
+    ],
+    "after": {
+      "lines": [
+        "arr = []"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    }
+  },
+  {
+    "id": "toml-dquote-typeover",
+    "lang": "toml",
+    "note": "\" types over the auto-closed quote",
+    "before": {
+      "lines": [
+        "name = "
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "\"",
+      "v",
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "name = \"v\""
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    }
+  },
+  {
+    "id": "toml-quote-before-word",
+    "lang": "toml",
+    "note": "\" does not auto-close before a word",
+    "before": {
+      "lines": [
+        "name = x"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "name = \"x"
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    }
+  },
+  {
+    "id": "toml-dquote-inside-string",
+    "lang": "toml",
+    "note": "\" inside a string is not auto-closed",
+    "before": {
+      "lines": [
+        "name = \"ab\""
+      ],
+      "cursor": [
+        0,
+        9
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "name = \"a\"b\""
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    }
+  },
+  {
+    "id": "toml-apostrophe-inside-string",
+    "lang": "toml",
+    "note": "' inside a string is not auto-closed",
+    "before": {
+      "lines": [
+        "name = \"it\""
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "'",
+      "s"
+    ],
+    "after": {
+      "lines": [
+        "name = \"it's\""
+      ],
+      "cursor": [
+        0,
+        12
+      ]
+    }
+  },
+  {
+    "id": "toml-apostrophe-in-comment",
+    "lang": "toml",
+    "note": "' inside a comment is not auto-closed",
+    "before": {
+      "lines": [
+        "# don"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    },
+    "keys": [
+      "'",
+      "t"
+    ],
+    "after": {
+      "lines": [
+        "# don't"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    }
+  },
+  {
+    "id": "toml-bs-autoclosed-quotes",
+    "lang": "toml",
+    "note": "Backspace deletes an auto-closed quote pair",
+    "before": {
+      "lines": [
+        "name = "
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "\"",
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "name = "
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    }
+  },
+  {
+    "id": "toml-bs-autoclosed-brackets",
+    "lang": "toml",
+    "note": "Backspace deletes an auto-closed bracket pair",
+    "before": {
+      "lines": [
+        "arr = "
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "[",
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "arr = "
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    }
+  },
+  {
+    "id": "toml-enter-after-header",
+    "lang": "toml",
+    "note": "Enter after a table header keeps the indent",
+    "before": {
+      "lines": [
+        "[section]"
+      ],
+      "cursor": [
+        0,
+        9
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "k"
+    ],
+    "after": {
+      "lines": [
+        "[section]",
+        "k"
+      ],
+      "cursor": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "toml-enter-after-key",
+    "lang": "toml",
+    "note": "Enter after a key keeps the indent",
+    "before": {
+      "lines": [
+        "name = \"x\""
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "k"
+    ],
+    "after": {
+      "lines": [
+        "name = \"x\"",
+        "k"
+      ],
+      "cursor": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "toml-enter-empty-array",
+    "lang": "toml",
+    "note": "Enter between [] opens an indented line",
+    "before": {
+      "lines": [
+        "arr = []"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "1"
+    ],
+    "after": {
+      "lines": [
+        "arr = [",
+        "  1",
+        "]"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "toml-enter-open-array",
+    "lang": "toml",
+    "note": "Enter after an open [ indents",
+    "before": {
+      "lines": [
+        "arr = ["
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "1"
+    ],
+    "after": {
+      "lines": [
+        "arr = [",
+        "  1"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "toml-enter-array-item",
+    "lang": "toml",
+    "note": "Enter after an array item keeps the indent",
+    "before": {
+      "lines": [
+        "arr = [",
+        "  \"a\",",
+        "]"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "arr = [",
+        "  \"a\",",
+        "  \"\"",
+        "]"
+      ],
+      "cursor": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "id": "toml-enter-inline-table",
+    "lang": "toml",
+    "note": "Enter between {} does not indent",
+    "before": {
+      "lines": [
+        "dep = {}"
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "x"
+    ],
+    "after": {
+      "lines": [
+        "dep = {",
+        "x}"
+      ],
+      "cursor": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "toml-enter-comment",
+    "lang": "toml",
+    "note": "Enter after a comment does not continue it",
+    "before": {
+      "lines": [
+        "# note",
+        "k = 1"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "x"
+    ],
+    "after": {
+      "lines": [
+        "# note",
+        "x",
+        "k = 1"
+      ],
+      "cursor": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "toml-close-bracket-outdent",
+    "lang": "toml",
+    "note": "] on a blank line outdents to the opener",
+    "before": {
+      "lines": [
+        "arr = [",
+        "  \"a\",",
+        "  "
+      ],
+      "cursor": [
+        2,
+        2
+      ]
+    },
+    "keys": [
+      "]"
+    ],
+    "after": {
+      "lines": [
+        "arr = [",
+        "  \"a\",",
+        "]"
+      ],
+      "cursor": [
+        2,
+        1
+      ]
+    }
+  },
+  {
+    "id": "toml-type-array-enter",
+    "lang": "toml",
+    "note": "typing an array across lines",
+    "before": {
+      "lines": [
+        "arr = "
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "[",
+      "<Enter>",
+      "\"",
+      "a",
+      "\"",
+      ","
+    ],
+    "after": {
+      "lines": [
+        "arr = [",
+        "  \"a\",",
+        "]"
+      ],
+      "cursor": [
+        1,
+        6
+      ]
+    }
+  },
+  {
+    "id": "toml-tab-blank",
+    "lang": "toml",
+    "note": "Tab on a blank line indents",
+    "before": {
+      "lines": [
+        "[s]",
+        ""
+      ],
+      "cursor": [
+        1,
+        0
+      ]
+    },
+    "keys": [
+      "<Tab>",
+      "k"
+    ],
+    "after": {
+      "lines": [
+        "[s]",
+        "  k"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": "toml-bs-indent",
+    "lang": "toml",
+    "note": "Backspace in indent goes to the previous tab stop",
+    "before": {
+      "lines": [
+        "arr = [",
+        "    ",
+        "]"
+      ],
+      "cursor": [
+        1,
+        4
+      ]
+    },
+    "keys": [
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "arr = [",
+        "  ",
+        "]"
+      ],
+      "cursor": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "dotenv-autoclose-dquote",
+    "lang": "dotenv",
+    "note": "\" auto-closes a value",
+    "before": {
+      "lines": [
+        "KEY="
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "\"",
+      "v",
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "KEY=\"v\""
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    }
+  },
+  {
+    "id": "dotenv-autoclose-brace",
+    "lang": "dotenv",
+    "note": "{ auto-closes",
+    "before": {
+      "lines": [
+        "KEY=$"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    },
+    "keys": [
+      "{",
+      "A",
+      "}"
+    ],
+    "after": {
+      "lines": [
+        "KEY=${A}"
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    }
+  },
+  {
+    "id": "dotenv-bs-autoclosed-quotes",
+    "lang": "dotenv",
+    "note": "Backspace deletes an auto-closed quote pair",
+    "before": {
+      "lines": [
+        "KEY="
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    },
+    "keys": [
+      "\"",
+      "<BS>"
+    ],
+    "after": {
+      "lines": [
+        "KEY="
+      ],
+      "cursor": [
+        0,
+        4
+      ]
+    }
+  },
+  {
+    "id": "dotenv-enter-after-value",
+    "lang": "dotenv",
+    "note": "Enter after a value keeps the indent",
+    "before": {
+      "lines": [
+        "KEY=1"
+      ],
+      "cursor": [
+        0,
+        5
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "B"
+    ],
+    "after": {
+      "lines": [
+        "KEY=1",
+        "B"
+      ],
+      "cursor": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "properties-autoclose-bracket",
+    "lang": "properties",
+    "note": "[ auto-closes a section header",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "[",
+      "c",
+      "]"
+    ],
+    "after": {
+      "lines": [
+        "[c]"
+      ],
+      "cursor": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "properties-autoclose-dquote",
+    "lang": "properties",
+    "note": "\" auto-closes a value",
+    "before": {
+      "lines": [
+        "name = "
+      ],
+      "cursor": [
+        0,
+        7
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "name = \"\""
+      ],
+      "cursor": [
+        0,
+        8
+      ]
+    }
+  },
+  {
+    "id": "properties-dquote-inside-string",
+    "lang": "properties",
+    "note": "\" inside a string is not auto-closed",
+    "before": {
+      "lines": [
+        "name = \"ab\""
+      ],
+      "cursor": [
+        0,
+        9
+      ]
+    },
+    "keys": [
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "name = \"a\"b\""
+      ],
+      "cursor": [
+        0,
+        10
+      ]
+    }
+  },
+  {
+    "id": "properties-enter-after-section",
+    "lang": "properties",
+    "note": "Enter after a section header keeps the indent",
+    "before": {
+      "lines": [
+        "[core]"
+      ],
+      "cursor": [
+        0,
+        6
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "k"
+    ],
+    "after": {
+      "lines": [
+        "[core]",
+        "k"
+      ],
+      "cursor": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "jsonl-autoclose-brace",
+    "lang": "jsonl",
+    "note": "{ auto-closes",
+    "before": {
+      "lines": [
+        ""
+      ],
+      "cursor": [
+        0,
+        0
+      ]
+    },
+    "keys": [
+      "{",
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "{\"\"}"
+      ],
+      "cursor": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "jsonl-enter-empty-braces",
+    "lang": "jsonl",
+    "note": "Enter between {} opens an indented line",
+    "before": {
+      "lines": [
+        "{}"
+      ],
+      "cursor": [
+        0,
+        1
+      ]
+    },
+    "keys": [
+      "<Enter>",
+      "\""
+    ],
+    "after": {
+      "lines": [
+        "{",
+        "  \"\"",
+        "}"
+      ],
+      "cursor": [
+        1,
+        3
+      ]
+    }
   }
 ]

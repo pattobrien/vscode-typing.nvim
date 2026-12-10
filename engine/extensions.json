@@ -1,0 +1,11 @@
+[
+  {
+    "name": "even-better-toml",
+    "repository": "tamasfe/taplo",
+    "commit": "08f343be02ce1b20296470396a42f0fa47820449",
+    "license": "MIT",
+    "root": "editors/vscode",
+    "licenseFile": "LICENSE.md",
+    "languages": ["toml"]
+  }
+]

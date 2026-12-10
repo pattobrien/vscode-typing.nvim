@@ -42,6 +42,19 @@ const ContributedGrammar = z.object({
   unbalancedBracketScopes: z.array(z.string()).optional(),
 });
 
+const ThirdPartyExtension = z.object({
+  name: z.string(),
+  repository: z.string(),
+  commit: z.string(),
+  license: z.string(),
+  root: z.string(),
+  licenseFile: z.string(),
+  languages: z.array(z.string()),
+});
+const thirdParty = z
+  .array(ThirdPartyExtension)
+  .parse(JSON.parse(readFileSync(path.join(root, "engine", "extensions.json"), "utf8")));
+
 const ExtensionManifest = z.object({
   contributes: z
     .object({
@@ -112,6 +125,25 @@ function vendor(extension: string, relative: string) {
   return target;
 }
 
+function vendorThirdParty(extension: z.infer<typeof ThirdPartyExtension>, relative: string) {
+  const file = path.posix.join(extension.root, normalize(relative));
+  const bytes = execFileSync(
+    "gh",
+    [
+      "api",
+      `repos/${extension.repository}/contents/${file}?ref=${extension.commit}`,
+      "-H",
+      "Accept: application/vnd.github.raw",
+    ],
+    { maxBuffer: 64 * 1024 * 1024 },
+  );
+  const target = `${extension.name}/${normalize(relative)}`;
+  mkdirSync(path.dirname(path.join(outDir, target)), { recursive: true });
+  writeFileSync(path.join(outDir, target), bytes);
+  files[target] = createHash("sha256").update(bytes).digest("hex");
+  return target;
+}
+
 for (const extension of readdirSync(extensionsDir).sort()) {
   const manifestFile = path.join(extensionsDir, extension, "package.json");
   if (!existsSync(manifestFile)) continue;
@@ -128,9 +160,38 @@ for (const extension of readdirSync(extensionsDir).sort()) {
   }
 }
 
+for (const extension of thirdParty) {
+  const manifest = ExtensionManifest.parse(
+    parse(readFileSync(path.join(outDir, vendorThirdParty(extension, "package.json")), "utf8")),
+  );
+  vendorThirdParty(extension, extension.licenseFile);
+  for (const language of manifest.contributes?.languages ?? []) {
+    if (!extension.languages.includes(language.id)) continue;
+    const configuration = language.configuration
+      ? vendorThirdParty(extension, language.configuration)
+      : undefined;
+    languages.push({ ...language, configuration, extension: extension.name });
+  }
+  for (const grammar of manifest.contributes?.grammars ?? []) {
+    if (!grammar.language || !extension.languages.includes(grammar.language)) continue;
+    grammars.push({
+      ...grammar,
+      path: vendorThirdParty(extension, grammar.path),
+      extension: extension.name,
+    });
+  }
+}
+
+const extensions = thirdParty.map(({ name, repository, commit, license }) => ({
+  name,
+  repository,
+  commit,
+  license,
+}));
+
 writeFileSync(
   path.join(outDir, "manifest.json"),
-  `${JSON.stringify({ source: { repository, commit }, languages, grammars, files }, null, 2)}\n`,
+  `${JSON.stringify({ source: { repository, commit }, extensions, languages, grammars, files }, null, 2)}\n`,
 );
 
 console.log(

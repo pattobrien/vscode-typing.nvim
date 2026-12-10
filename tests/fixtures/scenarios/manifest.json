@@ -1,10 +1,10 @@
 {
   "files": {
     "golden.json": {
-      "sha256": "41d039c017e787cf95cfb33e124366214da8b95ecc1f63c2fcdbd15e409cfa8d",
+      "sha256": "816336d3e6cf0f8d5bcab1d12670d62bb7b25eb0219cfa6398f7f17e7219f5ac",
       "source": "scratchpad/proto/oracle/golden.json",
       "producedBy": "engine/scripts/generate-scenarios.ts",
-      "scenarios": 129,
+      "scenarios": 163,
       "options": {
         "tabSize": 2,
         "indentSize": 2,
