@@ -6,6 +6,10 @@
     "#markdown-all-in-one": {
       "types": "./markdown/src/vendored-extension.d.ts",
       "default": "./markdown/dist/extension.js"
+    },
+    "#markdown-language-features": {
+      "types": "./markdown/src/vendored-language-features.d.ts",
+      "default": "./markdown/dist/language-features.js"
     }
   },
   "scripts": {
@@ -15,25 +19,33 @@
     "measure-deadline": "node engine/scripts/build.ts && node engine/scripts/measure-deadline.ts",
     "markdown:vendor": "node markdown/scripts/vendor.ts",
     "markdown:verify": "node markdown/scripts/verify.ts",
+    "reference:vendor": "node reference/scripts/vendor.ts",
+    "reference:verify": "node reference/scripts/verify.ts",
     "markdown:golden": "node engine/scripts/build.ts && node --import ./conformance/harness/hooks.ts markdown/scripts/golden.ts",
     "test": "vp test",
-    "check": "vp check && tsc -p . && node markdown/scripts/verify.ts"
+    "check": "vp check && tsc -p . && node markdown/scripts/verify.ts && node reference/scripts/verify.ts"
   },
   "devDependencies": {
     "@eslint-community/regexpp": "^4.12.4",
     "@msgpack/msgpack": "^3.1.3",
     "@types/mocha": "^10.0.10",
     "@types/node": "^26.6.11",
+    "@vscode/hubrpc": "0.0.2-54",
+    "@vscode/markdown-it-katex": "^1.1.2",
     "diff": "^9.0.0",
     "esbuild": "^0.27.7",
     "jsonc-parser": "^3.3.1",
     "markdown-it": "13.0.2",
+    "markdown-it-14": "npm:markdown-it@^14.2.0",
     "mocha": "^12.0.3",
     "neovim": "^5.5.0",
     "typescript": "^7.0.2",
     "vite-plus": "^1.9.0",
+    "vscode-languageserver-textdocument": "^1.0.16",
     "vscode-oniguruma": "^2.0.1",
     "vscode-textmate": "^9.4.1",
+    "vscode-uri": "^3.2.0",
+    "yaml": "^2.9.1",
     "zod": "^4.6.7"
   },
   "engines": {

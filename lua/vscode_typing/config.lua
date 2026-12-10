@@ -12,6 +12,10 @@
 ---@field trimAutoWhitespace? boolean
 ---@field wordSeparators? string
 
+---@class vscode_typing.MarkdownOptions
+---@field paste_url_as_link? "never"|"smartWithSelection"
+---@field structure? boolean
+
 ---@class vscode_typing.Options
 ---@field node? string
 ---@field filetypes? table<string, string|false>
@@ -19,6 +23,7 @@
 ---@field timeout_ms? integer
 ---@field editor? vscode_typing.EditorOptions
 ---@field verify? boolean
+---@field markdown? vscode_typing.MarkdownOptions
 
 local M = {}
 
@@ -30,6 +35,7 @@ M.defaults = {
 	timeout_ms = 100,
 	editor = {},
 	verify = false,
+	markdown = { paste_url_as_link = "smartWithSelection", structure = false },
 }
 
 ---@type vscode_typing.Options
@@ -40,7 +46,22 @@ M.engine = M.root .. "/engine/dist/main.mjs"
 
 ---@param opts vscode_typing.Options?
 function M.set(opts)
-	M.options = vim.tbl_deep_extend("force", vim.deepcopy(M.defaults), opts or {})
+	local options = vim.tbl_deep_extend("force", vim.deepcopy(M.defaults), opts or {})
+	vim.validate("markdown.paste_url_as_link", options.markdown.paste_url_as_link, function(value)
+		return value == "never" or value == "smartWithSelection"
+	end, '"never" or "smartWithSelection"')
+	M.options = options
+end
+
+---@return "never"|"smartWithSelection"
+function M.paste_url_as_link()
+	return M.options.markdown.paste_url_as_link
+end
+
+---@param language string
+---@return boolean
+function M.structure_for(language)
+	return M.options.markdown.structure == true and language == "markdown"
 end
 
 ---@param filetype string

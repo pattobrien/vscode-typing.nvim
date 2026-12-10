@@ -184,7 +184,7 @@ function M.request(method, ...)
 end
 
 ---@return table?, string?
-function M.key(buf, tick, row, col, key, extras)
+local function ask(method, ...)
 	if not M.ready then
 		return nil, "not-ready"
 	end
@@ -202,7 +202,7 @@ function M.key(buf, tick, row, col, key, extras)
 	M.next_id = M.next_id + 1
 	local id = M.next_id
 	M.awaiting, M.reply = id, nil
-	if not pcall(vim.rpcnotify, M.chan, "key", id, buf, tick, row, col, key, extras) then
+	if not pcall(vim.rpcnotify, M.chan, method, id, ...) then
 		M.awaiting = nil
 		return nil, "exit"
 	end
@@ -221,6 +221,16 @@ function M.key(buf, tick, row, col, key, extras)
 	end
 	M.late = id
 	return nil, "timeout"
+end
+
+---@return table?, string?
+function M.key(buf, tick, row, col, key, extras)
+	return ask("key", buf, tick, row, col, key, extras)
+end
+
+---@return table?, string?
+function M.paste(buf, tick, start, finish, text)
+	return ask("paste", buf, tick, start, finish, text)
 end
 
 return M

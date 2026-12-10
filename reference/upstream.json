@@ -1,0 +1,27 @@
+[
+  {
+    "name": "codemirror-lang-markdown",
+    "repository": "codemirror/lang-markdown",
+    "commit": "8f73fd5013a1aaa3d3319f9165fff3100d159124",
+    "license": "MIT",
+    "paths": ["LICENSE", "test/test-commands.ts"]
+  },
+  {
+    "name": "intellij-community",
+    "repository": "JetBrains/intellij-community",
+    "commit": "61b06c834891c231612c47c13c961c8c0352683b",
+    "license": "Apache-2.0",
+    "paths": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "plugins/markdown/test/src/org/intellij/plugins/markdown/editor/lists",
+      "plugins/markdown/test/src/org/intellij/plugins/markdown/enter",
+      "plugins/markdown/test/data/editor/lists/backspace",
+      "plugins/markdown/test/data/editor/lists/enter",
+      "plugins/markdown/test/data/editor/lists/tab",
+      "plugins/markdown/test/data/editor/lists/typing",
+      "plugins/markdown/test/data/editor/lists/unindent",
+      "plugins/markdown/test/data/enter"
+    ]
+  }
+]

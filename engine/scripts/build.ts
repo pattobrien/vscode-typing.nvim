@@ -4,7 +4,12 @@ import { build } from "esbuild";
 import { emptyCssPlugin, vscodeSpecifierPlugin } from "../../conformance/harness/engineSource.ts";
 import { vendorRoot } from "../../conformance/harness/paths.ts";
 import { transformOptions } from "../../conformance/harness/transform.ts";
-import { buildExtension, buildUpstreamTests } from "../../markdown/scripts/build.ts";
+import {
+  buildExtension,
+  buildLanguageFeatures,
+  buildLanguageFeatureTests,
+  buildUpstreamTests,
+} from "../../markdown/scripts/build.ts";
 import { neverLoaded } from "../../markdown/scripts/resolution.ts";
 
 const root = path.resolve(import.meta.dirname, "..", "..");
@@ -12,6 +17,8 @@ const outDir = path.join(root, "engine", "dist");
 
 await buildExtension();
 await buildUpstreamTests();
+await buildLanguageFeatures();
+await buildLanguageFeatureTests();
 rmSync(outDir, { recursive: true, force: true });
 mkdirSync(outDir, { recursive: true });
 

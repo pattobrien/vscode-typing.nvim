@@ -1,0 +1,526 @@
+{
+  "sources": [
+    {
+      "name": "codemirror-lang-markdown",
+      "repository": "codemirror/lang-markdown",
+      "commit": "8f73fd5013a1aaa3d3319f9165fff3100d159124",
+      "license": "MIT",
+      "paths": [
+        "LICENSE",
+        "test/test-commands.ts"
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07",
+          "gitBlob": "9a91f48619f481743ffb278a3f0ac05176ad7102"
+        },
+        {
+          "path": "test/test-commands.ts",
+          "sha256": "f7993513e8f1abba499a9a8fff3f9511dcc212c220036397234c7d364749cd5a",
+          "gitBlob": "2e466af4853cee278c5509c74abd460ba28c58d0"
+        }
+      ]
+    },
+    {
+      "name": "intellij-community",
+      "repository": "JetBrains/intellij-community",
+      "commit": "61b06c834891c231612c47c13c961c8c0352683b",
+      "license": "Apache-2.0",
+      "paths": [
+        "LICENSE.txt",
+        "NOTICE.txt",
+        "plugins/markdown/test/src/org/intellij/plugins/markdown/editor/lists",
+        "plugins/markdown/test/src/org/intellij/plugins/markdown/enter",
+        "plugins/markdown/test/data/editor/lists/backspace",
+        "plugins/markdown/test/data/editor/lists/enter",
+        "plugins/markdown/test/data/editor/lists/tab",
+        "plugins/markdown/test/data/editor/lists/typing",
+        "plugins/markdown/test/data/editor/lists/unindent",
+        "plugins/markdown/test/data/enter"
+      ],
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "3f382c8820a51e4d1e22b2f50408a52eb6fe6cfff36bcf8a8dfe104df00251a3",
+          "gitBlob": "60fd1a0a3601333c02ab65504355a7edc4f1e6c9"
+        },
+        {
+          "path": "NOTICE.txt",
+          "sha256": "2262ebb5abcd81ca9d05581c37ad2ebbb9d431115fce1b23a5812b414415ebff",
+          "gitBlob": "7297ca08d427a9ba67a539274ed3164ac5d2ab52"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/backspace/deleteIndent-after.md",
+          "sha256": "48539ed12852336ec77c1426bacf2ded453927e991e784273c15974370102757",
+          "gitBlob": "835ca498eaccf95d0d5112bdd95d4a349567f5df"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/backspace/deleteIndent.md",
+          "sha256": "2741ce2475f7d0879ffbd401c90309c977327b515c7a8e658887c288dc326ef4",
+          "gitBlob": "5cf0c6c7657ff77e628925ca3c79bd7874ce1611"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/backspace/deleteIndentCaretAfterEndOfLine.md",
+          "sha256": "a9c3f9b8cf99dee6a11c58ec843cbb46817f51b429ac6f862b6df0f5473740b8",
+          "gitBlob": "e492dfec2e8fc48e67648759c1f0a83c61b3afb6"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/backspace/deleteMarker-after.md",
+          "sha256": "575bf3599e7d651a84495a4c48ff2cf215e666fc8ec7c8ce58feef314542a966",
+          "gitBlob": "4eaa4083cea3a4ff8cee3a5583be0a17c60fd073"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/backspace/deleteMarker.md",
+          "sha256": "986b3159c20332fef78bc9c4a01f172e8a13fe27bc81c78804b4a16ec62fcdb1",
+          "gitBlob": "9aca66e038c80e41bab8b8804f7e5c8a230a6a09"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/backspace/deleteMarkerInSublist-after.md",
+          "sha256": "7ee73399c8ac25ebc6350b3a81930f51dda26f679778e3acd031b1e5e599b895",
+          "gitBlob": "5762081c788576ca2deab8ae74e6f30c7e7615a7"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/backspace/deleteMarkerInSublist.md",
+          "sha256": "75fd1b14a3a5eb4132f92308fff89bc5327d62267ac52381501eec716724dc76",
+          "gitBlob": "57c1944db4c369e2734f234deb087681e03a58a5"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/backspace/iterateIndentLevels-after-1.md",
+          "sha256": "853c42d259956f5d6ca3dd8e633fa61f3ef3f84baf0262db8c4f20edd7f05c1b",
+          "gitBlob": "6a8dc70312872a88dc6a4a90a66af1c7724a09ab"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/backspace/iterateIndentLevels-after-2.md",
+          "sha256": "c918efbca61dbd29572f7c397d6a1d1ec09cb22a19c1cfca962db4f1c0c7eb04",
+          "gitBlob": "6bb8b6087de9d672b009d4639c404163a0c2c927"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/backspace/iterateIndentLevels.md",
+          "sha256": "3d02fccf431a6001a446631ffb63f0fb2b0f3079afceb06773339c0188572c59",
+          "gitBlob": "85844dd42b06ffd061b13e14dc7ce7f9089580e8"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/backspace/iterateIndentLevelsInBlockQuote-after-1.md",
+          "sha256": "7fe8c8a6666541e0f0bc76222a09545d0756af2996165efb4fb0f0deb4b9c980",
+          "gitBlob": "15d180a06606684a1c7d25d09a6ff43a0efdf979"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/backspace/iterateIndentLevelsInBlockQuote-after-2.md",
+          "sha256": "b9af802dd1b94844503e898a601982ba7d5c22cb925a5a9d6bfcc57c41b3f12e",
+          "gitBlob": "700913fb727e98e19482c39fcf5ff35512ba6854"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/backspace/iterateIndentLevelsInBlockQuote.md",
+          "sha256": "8b469ba8ba6912172ba29ca68aa1e4143d4438063b842b2b574edc81bcd898ff",
+          "gitBlob": "3eb9cf49bb74c3d4f04db1d0cb390d388d0619f1"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/enter/enterBeforeItem-after.md",
+          "sha256": "527b490d9bb4b07938293764210b1557ce5b22642e958df0988455eb87b681a6",
+          "gitBlob": "667bff941966c7cd7281a336cce384512da662bf"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/enter/enterBeforeItem.md",
+          "sha256": "bb861fa1e005bcc591f331d11c905c9148504c2ffdf1fc90415c96e5766f7842",
+          "gitBlob": "c02d59bbd49480a6b82e00c77c40150ab08b32b9"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/enter/newItem-after.md",
+          "sha256": "9f6ad4feb3dd396a43958a12eb681fcf8c2085a0320d1cf6debb4a98565ed4e5",
+          "gitBlob": "e9a01e4b384254c19b6c4f6a3db66624239a23c5"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/enter/newItem.md",
+          "sha256": "96262e01196a0df09cfc689cfa4d95c8aa11169cf24836af9f5b0235d2e7056d",
+          "gitBlob": "d4e6eb274275f9e40db1dcc910f421660d22acef"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/enter/newItemInBlockQuote-after.md",
+          "sha256": "980e0e614ff4a3eb2f7f714bc371f23417ce058875049e335100fbcfafa30192",
+          "gitBlob": "3f3547f3b9ea293177edf03f1fe6e9ded88fab98"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/enter/newItemInBlockQuote.md",
+          "sha256": "eebb103d4d1bc0431db022cab2d122e187447ef12c04deeba59b92f730c36e27",
+          "gitBlob": "e0aeadd3d8cb0cd0ca28027a272787c6de9f7bd7"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/enter/newItemTwoSpacesInMarkerAndDocumentEnd-after.md",
+          "sha256": "00b98e9b099928a146d03c8b38f24baf7aca7b0294e518e458d4338fe0cc9572",
+          "gitBlob": "1ab54ac1ad8b4ec9c484e26a69dc5d4b11ab5957"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/enter/newItemTwoSpacesInMarkerAndDocumentEnd.md",
+          "sha256": "eae4db4db3afc034cb89d7a9ca496e61cdcd6e7e3fe9bbf4b3e63bcbdc722322",
+          "gitBlob": "78f6b58e96a7a5641761de18fa6f5388e22098a0"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/enter/splitLineInsideItem-after.md",
+          "sha256": "24d5b5fa69d441c676bb81e9cbf5b010da3fe25e52da6e0c779ce63d38c82159",
+          "gitBlob": "8a91a55c1d2642580d352c655c58e84d068e351b"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/enter/splitLineInsideItem.md",
+          "sha256": "fac570325cb8144424b026a6f71615d2ca36544cdc0743c6e1d288934944e073",
+          "gitBlob": "0928c410aaebcb3d051adc27105977f090826a04"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/tab/complexListItemContent-after.md",
+          "sha256": "6f9cb7d8fb942723ef7f5d19d1f81ebcf590776c6a022294458d465ef0510fa1",
+          "gitBlob": "5d27fe6ca8254ae4dacf0f19c4e4b5d3e22a5766"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/tab/complexListItemContent.md",
+          "sha256": "de31e30e40e7947d4e32f456eb796a463d995068b4046dd8b4b420155be5826c",
+          "gitBlob": "230dfe87de636a822b76bd8ce76173a1cadee061"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/tab/createSubItemWithChildren-after.md",
+          "sha256": "0b75903f72899aa1b51fe2dd444b7ed5dcae845c7fe718a1bbfe0dfb94cb329a",
+          "gitBlob": "c9aa536eb63472327fd78e47ab0521452b0f594a"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/tab/createSubItemWithChildren.md",
+          "sha256": "db530a7a4456ae30fa0e912b49766f00868ce5fa9b2844d075cbb95146924f96",
+          "gitBlob": "e175cb974ee115addbae623ed59e03d94ff8b6b6"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/tab/createSubItemWithChildrenInBlockQuote-after.md",
+          "sha256": "a0e34bee85378ed864da11fe30e76c9bd5e9a21c0e33947cf1d062643866cbb4",
+          "gitBlob": "b0835bdf4c241191ff384eb832ad799618e625c7"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/tab/createSubItemWithChildrenInBlockQuote.md",
+          "sha256": "3abca50c0eb43b7f9407ce0ed45bc544924633875411c5460da574dee6477c1e",
+          "gitBlob": "a9d1002f454706a7d7f426ca2dee8164fda6a379"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/tab/heterogeneousDocument-after.md",
+          "sha256": "eba3d6ee9532c9895d51240ebef7306a5bd374aeaac3cc268f30139e97cd1ed1",
+          "gitBlob": "1405350e4ccb5b60f591a4ba3eba36274450826d"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/tab/heterogeneousDocument.md",
+          "sha256": "1956cfe9c7543da3b502848e880bb8d5c1a46abd33f3d8c8e6d0b664c1a0035b",
+          "gitBlob": "e127ce536775b0a5f87e48bec674b0d0a8515a09"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/typing/renumberOnItemCreation-after.md",
+          "sha256": "e31d99feaab9313291bf9cf361623cbcfdf5bee1b516c1a47499831032a52bbc",
+          "gitBlob": "26c72f2f584b932ac5e491201f75fc8ed129e69a"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/typing/renumberOnItemCreation.md",
+          "sha256": "e2aa31782908f752389f71df4619bb43423d6777e5579024a3033c553c1f128f",
+          "gitBlob": "2bb8f899c847dc9b7e02a9ffdc3a7c7fe601bb38"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/typing/renumberOnItemCreationInBlockQuote-after.md",
+          "sha256": "5905ff06dc7c6269351a9111026b11e26896f931896166bdecf972193fa36df4",
+          "gitBlob": "f75f879ddfb08215ec82f739b34292436d70b162"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/typing/renumberOnItemCreationInBlockQuote.md",
+          "sha256": "57988908795ba18519b50b9bdda62f8c2ecf7184e0ac0d071f137d6f4a23c78f",
+          "gitBlob": "34b954a2bb595bd318002c6b7fe24661ed0ae433"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/unindent/checklistSubItemWithSubItems-after.md",
+          "sha256": "f0fd0ef26fe2ab23363121e484854756adc9c75c17b975434d4a5372c12943b3",
+          "gitBlob": "645518d7ff51d079c2bfa374281419c23c90a0be"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/unindent/checklistSubItemWithSubItems.md",
+          "sha256": "44a8b1bdd52fd4ba98282b6f620ada062550413067e56dc3782cabffea81aa1b",
+          "gitBlob": "751a156ecfdbc4547f98bbba19767acd8c9419bc"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/unindent/checklistSubItemWithSubItemsLargerIndent-after.md",
+          "sha256": "44a8b1bdd52fd4ba98282b6f620ada062550413067e56dc3782cabffea81aa1b",
+          "gitBlob": "751a156ecfdbc4547f98bbba19767acd8c9419bc"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/unindent/checklistSubItemWithSubItemsLargerIndent.md",
+          "sha256": "439fe1443440b182a49fb53a121595fffeb823f64aa7b44899a85ac9586ad69b",
+          "gitBlob": "24edce07a673caf6ad62653853587f29a28453ae"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/unindent/itemAfterSelectionEndNotMoved-after.md",
+          "sha256": "bb0119e77003433d712b0b95d3841491d635e32eb0b4903f2ec83b8a187f7af1",
+          "gitBlob": "95aa224b3b5bb4766080de59d417ec6359e586f1"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/unindent/itemAfterSelectionEndNotMoved.md",
+          "sha256": "24e09dcbd6020e50ec68faff18a91aebc829259df335194a850847477ada52ca",
+          "gitBlob": "af3434fca93202e05e1ebbf435567d818c29ee33"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/unindent/subItemWithChildren-after.md",
+          "sha256": "a535c015bb3586f5e37fe4d0d041d3a065392cbcf2efbbe0fd3d548970462631",
+          "gitBlob": "55a5df5e5e9cd566c83e2a445db5fbc6dc701228"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/unindent/subItemWithChildren.md",
+          "sha256": "a86f6bed6020070873ba403815029506a4f9cc59c9392e4140f805c431f76158",
+          "gitBlob": "1d9a744e8334f936966a58fde22fc7925813469e"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/unindent/subItemWithChildrenInBlockQuote-after.md",
+          "sha256": "ea2310f76aadca93fdb4a08dc5132a0dfa44a97e1661fc88daff917d2e26f67c",
+          "gitBlob": "4b12e4d38db27fadc9b54365f0c8fecc210c3665"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/unindent/subItemWithChildrenInBlockQuote.md",
+          "sha256": "b9a43e925a635b3728ca856419ef0b57dabd6fa6a66054d4f71e246a1704449c",
+          "gitBlob": "bd1c69710c5b80a9b2be928f4dfae66f979b72df"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/unindent/subItemsOfUnselectedItemStayAligned-after.md",
+          "sha256": "c938d0f06d62121afa403e2ab068b6afe0013d40a6505e1e5b7c69d58a8b3d80",
+          "gitBlob": "8b01a209b0c154fcdfc55395b2fb1a76c1a38832"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/unindent/subItemsOfUnselectedItemStayAligned.md",
+          "sha256": "91ae59a65f0c8fd05bda12dfc8d4936fa3523e30dda1a2aa972e80319258721e",
+          "gitBlob": "9afc1d8a71ca47c664b66b1edd44fb6758155eb3"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/unindent/unindentMovesOnlySelectedItems-after.md",
+          "sha256": "c938d0f06d62121afa403e2ab068b6afe0013d40a6505e1e5b7c69d58a8b3d80",
+          "gitBlob": "8b01a209b0c154fcdfc55395b2fb1a76c1a38832"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/unindent/unindentMovesOnlySelectedItems.md",
+          "sha256": "9ffa2cafc2049426a12de1c0e1e9448a163a0513d4f55581752888b40c7ebcd9",
+          "gitBlob": "d52d51a06f2484bb15778e80a72d980b4aa0e127"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/unindent/unselectedItemKeepsNestingOnUnindent-after.md",
+          "sha256": "311f23d146b46a852478f42f9cd8901b670aa55deee058c0b21cebb46d814d6d",
+          "gitBlob": "d67eefad4b715c860fda1fc9a42a3748cfb86517"
+        },
+        {
+          "path": "plugins/markdown/test/data/editor/lists/unindent/unselectedItemKeepsNestingOnUnindent.md",
+          "sha256": "65619d82f569a4ae90e9ef447bd21cc0ee6fe567a8c108746c015cdd82b8e0e3",
+          "gitBlob": "f1ac574cfa6d74e50b4632339326ce832d91027f"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/codeFence.after.md",
+          "sha256": "1663bf31761b4427cae266f7912958ec441786c3be48862dfa5b3cecc7c7ace6",
+          "gitBlob": "c143cc9c8a74135878967be07506de2608fd5d3d"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/codeFence.before.md",
+          "sha256": "bfa1b1d4f6f292de6a5be804f23ff7031c6acb54c0ea8ccbcdd052844e49e6cd",
+          "gitBlob": "f0ddd110c6b0f8caa066550f9fdca213e8754c66"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/codeFenceInListWithoutNewline.after.md",
+          "sha256": "86cdbd68ee58527dd3aec0d6ab1853986a20a521f001fb4d707c2fe893e6de60",
+          "gitBlob": "ad48e61d735592df89c6eedfb4d2a93549848eed"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/codeFenceInListWithoutNewline.before.md",
+          "sha256": "67f348050ea5ec0225a1807920ec0efa6c31ecaffbbcbf112f2097203d929be5",
+          "gitBlob": "5af591b0a53cd3257a92575ea81f767c0ee649fa"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/codeFenceLang.after.md",
+          "sha256": "ad8f8250f8384b499cda808fc79fc7512a59c4cf303e0fe4a472247a6b6d284e",
+          "gitBlob": "6ab5d773b67765a0ec5011948f11b356ad39d86c"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/codeFenceLang.before.md",
+          "sha256": "68c6aed033205d1659985ba8da57a59b4170dc1210ea1afad7f23ae6798992db",
+          "gitBlob": "f0903bf6dc44ac8e3a9f0330ef02295f958d5fbf"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/codeFenceMiddle.after.md",
+          "sha256": "10c1b61210a909f34e97366333f4c781f55ab26016b604b8f8e9d5b333458f53",
+          "gitBlob": "14f44b7d5ab8d3521704f127868da4d61e8c5640"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/codeFenceMiddle.before.md",
+          "sha256": "c62fb2aad2e77df81f1fcec6470c08ffc356dd78a4956af990cd1ccd4e0ac68b",
+          "gitBlob": "576b5135737c4cf5158ec3f8f1af6d89fce7f540"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/codeFenceMiddleEnd.after.md",
+          "sha256": "2f670bb6cc08705a0598128e05077935d4f3ac4ae5c46a8404e8d473a24fe1ff",
+          "gitBlob": "1230c7c51d52270c80429ef7125d7b113e68f80f"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/codeFenceMiddleEnd.before.md",
+          "sha256": "2f670bb6cc08705a0598128e05077935d4f3ac4ae5c46a8404e8d473a24fe1ff",
+          "gitBlob": "1230c7c51d52270c80429ef7125d7b113e68f80f"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/codeFenceWithSpace.after.md",
+          "sha256": "80b0added3dcc09d09aec5558c0dd27c51d858338cabba816c8a4bd4691c95d9",
+          "gitBlob": "04a8e22f57f8017d559499b34d797b29ac4fe38d"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/codeFenceWithSpace.before.md",
+          "sha256": "ec821ed5b26b9f0dc9ca834107588414fd890dae4be7496d18c789150c32c400",
+          "gitBlob": "3fa6bedf6084f4693fcbe9a2a673b7512f3b9fec"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/indentedCodeFence.after.md",
+          "sha256": "96d7f9a69b4db9144bf6a640269f28b29ead6da0960838f09fec29e0bc24524a",
+          "gitBlob": "67fa2405536b60cefd3aabc2cb33bf8fd9696f71"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/indentedCodeFence.before.md",
+          "sha256": "a8dd45db81f9bac4a5421557ad425964cb642e124b0ee0181dc4056e4ae8cf59",
+          "gitBlob": "e0fa861300265aa4b01d8b1db9cd77bab03965d2"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/nestedQuote.after.md",
+          "sha256": "847b7ce4b4fcbae85c0dac5a03b8eedd03196740b5199cd7a4c2ccee31d29b92",
+          "gitBlob": "370f0e46ffdba47ba750181f16a6d26d45e6d17e"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/nestedQuote.before.md",
+          "sha256": "71748335a70116986a63d45c2ebee92eae599e78bf3a42e90b16caa31012b8a6",
+          "gitBlob": "f287414c8ee48e0e3072f0be26aa48c9d7513b76"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quote.after.md",
+          "sha256": "f22d53cdca779d428f82956fbe8ad914c027b52eedacbab89e7fb4a69c1e6cec",
+          "gitBlob": "0f8633a70449445da39a2fbcbea19d410b761adb"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quote.before.md",
+          "sha256": "7d94a2d329f1254c9ca19a0a28846fad205d662517c8d9c00c32312635d49e3b",
+          "gitBlob": "05c264eac69d5b0427bb7dcb378ed208aa85f623"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quoteInList.after.md",
+          "sha256": "4c8407bf34e31cd239c09506fb02e51697bff1adb8a09c5cffb8efe97675b00d",
+          "gitBlob": "0ae6e559ba7a20780530778751c1ed716392589e"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quoteInList.before.md",
+          "sha256": "51c7eea94a9eb1dc80e3942219ee1a76fa92b0919b96c301cba87a5cdcfec649",
+          "gitBlob": "db7c6a61ad3fe4d4b8c8568e38084e530161a0f1"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quoteInList1.after.md",
+          "sha256": "d7c710fcc75d70e5082c7f37912c6a510f83c3341c386dcaf04d285bcd098c64",
+          "gitBlob": "b25b8180fc3decd8fb7e6a25e25da098896ab94e"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quoteInList1.before.md",
+          "sha256": "3d93a4fb8d855823431f1f18a477b406069091c23c34a87a27a714646e77716a",
+          "gitBlob": "65229ea244b527a19ddf68394fa0e7cf5126589d"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quoteInListAfterFirstLine.after.md",
+          "sha256": "5b1eb6e0d46ad9425ca819283287b784b7f8a95fb0a37c9b48f23b0f33afcf77",
+          "gitBlob": "9b569ec3403a9301d6a13c4f0967706a9f0a2442"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quoteInListAfterFirstLine.before.md",
+          "sha256": "7347c64c1cbdb6b71bcdd28a22e09adf671c985df4ff1158cec1bcb1a60a352b",
+          "gitBlob": "f8087742e7487b23c3c319df38943bd713aa0521"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quoteInListBeforeItem.after.md",
+          "sha256": "d90a3d9ef76f6bf357110e85908d196f4d14fd7839faa07b464b592c838de02c",
+          "gitBlob": "8a31a3811e4b85d3cf97c4a8dcc067cbf2c0217e"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quoteInListBeforeItem.before.md",
+          "sha256": "2385346063c8afd4534425306171672e2346b546fbb8398f91f0a2986b2d7df0",
+          "gitBlob": "1c93f3f9ac25caa0e7860b3c9c0e6d36d0c151a3"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quoteInListMiddle.after.md",
+          "sha256": "ad706ab69f87c67d8eaa58a999f9628f231810a4f3dc51eb207f92fce801eab1",
+          "gitBlob": "70f6983a881952d7a30e190608727de819ac5f2d"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quoteInListMiddle.before.md",
+          "sha256": "120ae3b653e6b2626175aacdfe600e2aec6aeda5abb2f5fb58a19a0e4803c730",
+          "gitBlob": "c055ea98fef904fab487b3fd180644682fa2ffeb"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quoteInListMiddleWithSpace.after.md",
+          "sha256": "cce01a25372acd9ae893c7cafd60930b4709980c84d1653d0f617255d15d998f",
+          "gitBlob": "b79ffe804cd00d71c4da1b4d9af653451b54097e"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quoteInListMiddleWithSpace.before.md",
+          "sha256": "a1ae9b3edba58abd56aead65bf88ce06cc38cbfe4b7114f954394049bffcf069",
+          "gitBlob": "33ab4d5d305948b6690c64b491af5c43bba72095"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quoteInListWithSpace.after.md",
+          "sha256": "1edf31cb65ec4b381b50f76fb9a506797671ef0b2860acdde5009e790c6b5fcc",
+          "gitBlob": "27ad83d557b96e23f9c6d36a8b2260fa80351193"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quoteInListWithSpace.before.md",
+          "sha256": "1fad818c79ed9c79dad70fef1dfb0f4354b23b6afc21e617a4e4b0256cd9d370",
+          "gitBlob": "9b0516bf6b556bc9c35337f3e1409adf2a391b07"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quoteInNestedListBeforeItem.after.md",
+          "sha256": "20a199d6778d7ab7a73fdead3a9b9dea8be99c11c9f1fa1120ffbb96f0b17cfa",
+          "gitBlob": "c701eedf207b32061da4229f2a1fa308a0773262"
+        },
+        {
+          "path": "plugins/markdown/test/data/enter/quoteInNestedListBeforeItem.before.md",
+          "sha256": "9963dc8ce92ef7a77150213405a5817565043d73fe53e5092231c5ab310e9912",
+          "gitBlob": "4f38a5649318a50daf933f5d230aff47d80063ef"
+        },
+        {
+          "path": "plugins/markdown/test/src/org/intellij/plugins/markdown/editor/lists/ListItemTabHandlerAdditionalTest.kt",
+          "sha256": "dfbb19a7046d45ebbc197958b932b2fe22ac04f2a180b23985d62a455caad576",
+          "gitBlob": "f36bbbf0cb0c79b95823aeeefc98757ccce0d02b"
+        },
+        {
+          "path": "plugins/markdown/test/src/org/intellij/plugins/markdown/editor/lists/MarkdownListBackspaceHandlerDelegatesTest.kt",
+          "sha256": "e8cc9ca3906dd71774ecc3ab0967303b1761644cf67f3983d927507b1a4f52c9",
+          "gitBlob": "d4bc0761ea9228d55d76d1bdcd3ec0774667ff5b"
+        },
+        {
+          "path": "plugins/markdown/test/src/org/intellij/plugins/markdown/editor/lists/MarkdownListEnterHandlerDelegateTest.kt",
+          "sha256": "96a468dae4bee63822526650c5a9c1dea73f4e8ac9252931c6181b52b2df12d0",
+          "gitBlob": "5c79c413083c481e715b27d4f86a0ac4fb10cab6"
+        },
+        {
+          "path": "plugins/markdown/test/src/org/intellij/plugins/markdown/editor/lists/MarkdownListItemTabHandlerTest.kt",
+          "sha256": "829335c1a518707e9cbd3e90eaf13907c9e7b8efc1c876d895f705eaa8de7102",
+          "gitBlob": "a20037526d67efcca6500dbbdd3f4799e2a6f4a9"
+        },
+        {
+          "path": "plugins/markdown/test/src/org/intellij/plugins/markdown/editor/lists/MarkdownListItemUnindentHandlerTest.kt",
+          "sha256": "571fde6901285e5e6e6d0d937573cb3bef827c0269789d5f0349557a5b305d29",
+          "gitBlob": "9893fed348d952c98da7c71ec15275e4d71bfcff"
+        },
+        {
+          "path": "plugins/markdown/test/src/org/intellij/plugins/markdown/editor/lists/MarkdownListPreviousItemBasedNumberingEnterHandlerTest.kt",
+          "sha256": "73b735ec86b3b66d2353de43b16973b6763dff39386113a80987528ff136a51e",
+          "gitBlob": "66f7c1fe98ac5f5fdbb68670be0e21b6843cb71b"
+        },
+        {
+          "path": "plugins/markdown/test/src/org/intellij/plugins/markdown/editor/lists/MarkdownListShiftEnterHandlerTest.kt",
+          "sha256": "ca1d01e6b51d8ef741ab37df1a65e6270e045ea9f2e131636fa300f7ffac367f",
+          "gitBlob": "8170fd7bcda89cc69b14e290d74105da8ade8a65"
+        },
+        {
+          "path": "plugins/markdown/test/src/org/intellij/plugins/markdown/editor/lists/MarkdownTypedHandlerDelegateTest.kt",
+          "sha256": "c2d353b25ea461a9dbf5bfb0d00e409ff49327fd137e1db9dbaf620de6a4ebe4",
+          "gitBlob": "9e5b5d22513b9794b95d91b4957e8e8aa72c6df7"
+        },
+        {
+          "path": "plugins/markdown/test/src/org/intellij/plugins/markdown/enter/MarkdownEnterHandlerTest.java",
+          "sha256": "d34f4c8bd740530fd7b5e3975d421b46e2009cfbf81b62229083d8459085e8dc",
+          "gitBlob": "cfbb18da136cb153f950fc14db0e9c81ca9be422"
+        }
+      ]
+    }
+  ]
+}

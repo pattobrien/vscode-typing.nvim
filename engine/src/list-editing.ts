@@ -4,6 +4,7 @@ import {
   handleKey,
   idleUiState,
   prepareHost,
+  resolveKey,
 } from "../../markdown/src/index.ts";
 import type {
   CoreCommand,
@@ -19,6 +20,7 @@ import type { Editor } from "./vscode/engine.ts";
 export type ListEditing = {
   readonly host: Host;
   dispatch(key: ListKey, ui: Partial<EditorUiState>): Promise<boolean>;
+  resolves(key: ListKey, ui: Partial<EditorUiState>): boolean;
   prepare(): void;
   dispose(): void;
 };
@@ -116,13 +118,23 @@ export function createEditorHost(
 }
 
 export function createListEditing(editor: Editor, buf: number, languageId: string): ListEditing {
+  return createListEditingAt(editor, `file:///nvim-buffer/${buf}`, languageId);
+}
+
+export function createListEditingAt(editor: Editor, uri: string, languageId: string): ListEditing {
   let ui: EditorUiState = idleUiState;
-  const host = createEditorHost(editor, `file:///nvim-buffer/${buf}`, languageId, () => ui);
+  const host = createEditorHost(editor, uri, languageId, () => ui);
+  const options = platform ? { platform } : {};
   return {
     host,
     async dispatch(key, state) {
       ui = { ...idleUiState, ...state };
-      return handleKey(host, key, platform ? { platform } : {});
+      return handleKey(host, key, options);
+    },
+    resolves(key, state) {
+      ui = { ...idleUiState, ...state };
+      prepareHost(host);
+      return resolveKey(host, key, options) !== undefined;
     },
     prepare: () => prepareHost(host),
     dispose: () => detachHost(host),

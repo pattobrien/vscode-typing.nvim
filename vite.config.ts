@@ -3,6 +3,7 @@ import { defineConfig } from "vite-plus";
 const generated = [
   "conformance/**",
   "markdown/vendor/**",
+  "reference/vendor/**",
   "markdown/dist/**",
   "markdown/golden.json",
   "engine/dist/**",

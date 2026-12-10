@@ -124,20 +124,22 @@ end
 
 local list_keys = { ["<CR>"] = true, ["<Tab>"] = true, ["<S-Tab>"] = true, ["<BS>"] = true }
 
-local function key_extras(state, key, anchor, mode)
+local structure_keys =
+	{ ["<CR>"] = true, ["<Tab>"] = true, ["<S-Tab>"] = true, ["<OpenBelow>"] = true, ["<OpenAbove>"] = true }
+
+local function key_extras(state, key, cursor, anchor, mode)
 	local extras = vim.empty_dict()
 	extras.anchor = anchor
 	if state.list_editing and (list_keys[key] or mode) then
 		extras.ui = require("vscode_typing.ui").state(state.buf, mode)
 	end
+	if state.structure and structure_keys[key] and not anchor then
+		extras.structure = require("vscode_typing.structure.rules").plan(state.buf, key, cursor[1], cursor[2])
+	end
 	return extras
 end
 
-local function request(state, key, cursor, extras)
-	local buf = state.buf
-	local function send()
-		return helper.key(buf, api.nvim_buf_get_changedtick(buf), cursor[1], cursor[2], key, extras)
-	end
+function M.exchange(state, send)
 	local reply, failure = send()
 	if reply and reply.resync then
 		require("vscode_typing.buffer").reset(state)
@@ -148,6 +150,13 @@ local function request(state, key, cursor, extras)
 	end
 	state.needs_reset = true
 	helper.record_fallback(reply and reply.error and "error" or failure or "resync", reply and reply.error)
+end
+
+local function request(state, key, cursor, extras)
+	local buf = state.buf
+	return M.exchange(state, function()
+		return helper.key(buf, api.nvim_buf_get_changedtick(buf), cursor[1], cursor[2], key, extras)
+	end)
 end
 
 local function begin(state, reply)
@@ -200,7 +209,8 @@ function M.run(key, retyping)
 		buffer.reset(state)
 	end
 	local cursor = api.nvim_win_get_cursor(0)
-	local reply = request(state, key, { cursor[1] - 1, cursor[2] }, key_extras(state, key, anchor))
+	cursor[1] = cursor[1] - 1
+	local reply = request(state, key, cursor, key_extras(state, key, cursor, anchor))
 	if not reply then
 		if anchor then
 			return api.nvim_feedkeys(termcodes(select_keys(anchor) .. keymap.lhs(key)), "ni", false)
@@ -246,7 +256,8 @@ function M.open_line(direction)
 	end
 	local row = api.nvim_win_get_cursor(0)[1] - 1
 	local col = direction == "below" and #api.nvim_get_current_line() or 0
-	local reply = request(state, spec.key, { row, col }, key_extras(state, spec.key, nil, "Insert"))
+	local cursor = { row, col }
+	local reply = request(state, spec.key, cursor, key_extras(state, spec.key, cursor, nil, "Insert"))
 	if not reply then
 		return native()
 	end

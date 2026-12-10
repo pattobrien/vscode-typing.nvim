@@ -114,6 +114,10 @@ local function listen(state)
 			if M.states[buf] ~= state then
 				return true
 			end
+			if state.structure then
+				local inserting = guard ~= nil and guard.buf == buf
+				require("vscode_typing.structure.renumber").on_lines(buf, first, last, new_last, inserting)
+			end
 			local transaction = require("vscode_typing.transaction").active
 			if transaction and transaction.buf == buf then
 				transaction:touch(first, last, new_last)
@@ -143,6 +147,9 @@ local function listen(state)
 			if M.states[buf] == state and state.open_sent then
 				vim.schedule(function()
 					M.reset(state)
+					if state.structure then
+						require("vscode_typing.structure.renumber").attach(buf)
+					end
 				end)
 			end
 		end,
@@ -183,8 +190,13 @@ function M.on_opened(buf, triggers, select_triggers, list_editing)
 	state.opened = true
 	state.triggers = triggers
 	state.list_editing = list_editing
+	state.structure = list_editing and config.structure_for(state.language)
+	if state.structure then
+		require("vscode_typing.structure.renumber").attach(buf)
+	end
 	if config.options.default_mappings then
 		keymap.install(buf, triggers, select_triggers)
+		require("vscode_typing.paste").install(buf)
 	end
 	if api.nvim_get_current_buf() == buf and is_typing() then
 		enter_insert(buf)
@@ -227,11 +239,15 @@ function M.detach(buf)
 		return
 	end
 	M.states[buf] = nil
+	if state.structure then
+		require("vscode_typing.structure.renumber").detach(buf)
+	end
 	if guard and guard.buf == buf then
 		leave_insert()
 	end
 	if api.nvim_buf_is_valid(buf) then
 		keymap.uninstall(buf)
+		require("vscode_typing.paste").uninstall(buf)
 	end
 	helper.send("close", buf)
 end
@@ -306,6 +322,17 @@ function M.setup_autocmds()
 			M.send_cursor(event.buf)
 		end,
 	})
+	if config.options.markdown.structure then
+		api.nvim_create_autocmd("TextChanged", {
+			group = group,
+			callback = function(event)
+				local state = M.states[event.buf]
+				if state and state.structure then
+					require("vscode_typing.structure.renumber").flush(event.buf)
+				end
+			end,
+		})
+	end
 	api.nvim_create_autocmd("OptionSet", {
 		group = group,
 		pattern = { "shiftwidth", "tabstop", "expandtab" },

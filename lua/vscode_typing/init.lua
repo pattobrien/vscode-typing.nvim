@@ -4,6 +4,7 @@ local M = {}
 function M.setup(opts)
 	require("vscode_typing.config").set(opts)
 	require("vscode_typing.buffer").setup_autocmds()
+	require("vscode_typing.paste").setup()
 end
 
 function M.run(key)

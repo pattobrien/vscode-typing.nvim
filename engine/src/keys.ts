@@ -174,6 +174,7 @@ function localKeys(
   after: readonly string[],
   hunk: Hunk,
   cursor: Cursor,
+  target?: Cursor,
 ) {
   let { beforeStart, beforeEnd, afterStart, afterEnd } = hunk;
   if (changesLineCount(hunk)) {
@@ -214,10 +215,29 @@ function localKeys(
   const deleteBackward = characterCount(beforeText.slice(prefix, cursorOffset));
   const deleteForward = characterCount(beforeText.slice(cursorOffset, beforeText.length - suffix));
   const inserted = afterText.slice(prefix, afterText.length - suffix);
-  return {
-    keys: "<BS>".repeat(deleteBackward) + "<Del>".repeat(deleteForward) + literalKeys(inserted),
-    end: positionAt(after, afterStart, prefix + inserted.length),
-  };
+  const deletions = "<BS>".repeat(deleteBackward) + "<Del>".repeat(deleteForward);
+  const end = positionAt(after, afterStart, prefix + inserted.length);
+  const tailLength = target && target.line === end.line ? end.character - target.character : 0;
+  const headLength = inserted.length - tailLength;
+  if (
+    target &&
+    tailLength > 0 &&
+    headLength > 0 &&
+    !inserted.includes("\n") &&
+    graphemeBoundaryAtOrBefore(inserted, headLength) === headLength
+  ) {
+    const head = inserted.slice(0, headLength);
+    const tail = inserted.slice(headLength);
+    return {
+      keys:
+        deletions +
+        literalKeys(tail) +
+        "<C-G>U<Left>".repeat(characterCount(tail)) +
+        literalKeys(head),
+      end: target,
+    };
+  }
+  return { keys: deletions + literalKeys(inserted), end };
 }
 
 export function moveCursor(lines: readonly string[], from: Cursor, to: Cursor): string {
@@ -244,6 +264,7 @@ export function translateSegment(
   before: readonly string[],
   after: readonly string[],
   cursor: Cursor,
+  target?: Cursor,
 ): { keys: string; remoteEdits: RemoteEdit[]; end: Cursor } {
   const hunks = lineHunks(before, after);
   const local =
@@ -267,7 +288,7 @@ export function translateSegment(
       end: { line: cursor.line + lineShift, character: cursor.character },
     };
   }
-  const { keys, end } = localKeys(before, after, local, cursor);
+  const { keys, end } = localKeys(before, after, local, cursor, target);
   return { keys, remoteEdits, end };
 }
 
@@ -281,9 +302,14 @@ export function translate(
   let keys = "";
   const remoteEdits: RemoteEdit[] = [];
   let cursor = start;
-  for (const segment of segments) {
+  for (const [index, segment] of segments.entries()) {
     if (segment.undoStopBefore) keys += breakUndo;
-    const result = translateSegment(segment.before, segment.after, cursor);
+    const result = translateSegment(
+      segment.before,
+      segment.after,
+      cursor,
+      index === segments.length - 1 ? end : undefined,
+    );
     for (const edit of result.remoteEdits) {
       remoteEdits.push(edit);
       keys += remoteEditKeys(remoteEdits.length);

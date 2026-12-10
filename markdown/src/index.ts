@@ -19,5 +19,6 @@ export {
   type Platform,
 } from "./keys.ts";
 export { activationLanguages } from "./manifest.ts";
+export { pasteUrlEdit, type SnippetEdit } from "./paste-url.ts";
 export { detachHost, messageShown, setDocumentProvider } from "./vscode/runtime.ts";
 export { onDidChangeSetting, settingValue, updateSetting } from "./vscode/settings.ts";

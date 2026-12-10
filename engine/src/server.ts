@@ -1,4 +1,5 @@
 import type { Languages } from "./languages.ts";
+import { handlePaste } from "./paste-url.ts";
 import {
   CloseParams,
   CommitParams,
@@ -8,6 +9,7 @@ import {
   MirrorParams,
   OpenParams,
   OptionsParams,
+  PasteParams,
   RegisterTestLanguageParams,
   ResetParams,
   TickParams,
@@ -93,7 +95,7 @@ export function createServer(rpc: Rpc, languages: Languages) {
   }
 
   async function key(params: unknown[]) {
-    const [id, buf, tick, row, col, engineKey, { anchor, ui }] = KeyParams.parse(params);
+    const [id, buf, tick, row, col, engineKey, { anchor, ui, structure }] = KeyParams.parse(params);
     const session = sessions.get(buf);
     if (!session) return callLua("resolve", id, { resync: true });
     stats.keys++;
@@ -104,6 +106,7 @@ export function createServer(rpc: Rpc, languages: Languages) {
         anchor: anchor && { row: anchor[0], byteCol: anchor[1] },
         key: engineKey,
         ui,
+        structure,
       });
       if ("resync" in reply) stats.resyncs++;
       callLua("resolve", id, reply);
@@ -116,9 +119,31 @@ export function createServer(rpc: Rpc, languages: Languages) {
     }
   }
 
+  async function paste(params: unknown[]) {
+    const [id, buf, tick, start, end, text] = PasteParams.parse(params);
+    const session = sessions.get(buf);
+    if (!session) return callLua("resolve", id, { resync: true });
+    try {
+      const reply = await handlePaste(session, {
+        tick,
+        start: { row: start[0], byteCol: start[1] },
+        end: { row: end[0], byteCol: end[1] },
+        text,
+      });
+      if ("resync" in reply) stats.resyncs++;
+      callLua("resolve", id, reply);
+    } catch (error) {
+      stats.errors++;
+      callLua("resolve", id, {
+        error: error instanceof Error ? (error.stack ?? error.message) : String(error),
+      });
+    }
+  }
+
   const notifications: Record<string, (params: unknown[]) => unknown> = {
     open,
     key,
+    paste,
     lines(params) {
       const [buf, tick, first, last, lines, typing] = LinesParams.parse(params);
       const session = sessions.get(buf);
@@ -153,10 +178,9 @@ export function createServer(rpc: Rpc, languages: Languages) {
     options(params) {
       const [buf, modelOptions] = OptionsParams.parse(params);
       const session = sessions.get(buf);
-      session?.editor.updateModelOptions({
-        ...modelOptions,
-        trimAutoWhitespace: session.trimAutoWhitespace,
-      });
+      if (!session) return;
+      session.modelOptions = { ...modelOptions, trimAutoWhitespace: session.trimAutoWhitespace };
+      session.editor.updateModelOptions(session.modelOptions);
     },
     reset(params) {
       const [buf, tick, lines] = ResetParams.parse(params);

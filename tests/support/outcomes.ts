@@ -12,18 +12,24 @@ export type ExpectedFailCategory =
   | "listener-edit"
   | "unrecorded-tokens";
 
-export type Outcome =
+export type OutcomeOf<Category extends string, Reason extends string> =
   | { readonly outcome: "pass" }
   | {
       readonly outcome: "expected-fail";
-      readonly category: ExpectedFailCategory;
+      readonly category: Category;
       readonly reason: string;
     }
-  | { readonly outcome: "not-replayable"; readonly reasons: readonly NotReplayableReason[] };
+  | { readonly outcome: "not-replayable"; readonly reasons: readonly Reason[] };
+
+export type Outcome = OutcomeOf<ExpectedFailCategory, NotReplayableReason>;
 
 export const pass = { outcome: "pass" } as const satisfies Outcome;
 
-export function testWithOutcome(name: string, outcome: Outcome, body: () => Promise<void>) {
+export function testWithOutcome(
+  name: string,
+  outcome: OutcomeOf<string, string>,
+  body: () => Promise<void>,
+) {
   switch (outcome.outcome) {
     case "pass":
       return test(name, body);

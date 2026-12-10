@@ -3,6 +3,8 @@ local api = vim.api
 local T = { seq = 0, notifications = {} }
 _G.T = T
 
+T.original_paste = vim.paste
+
 local original_notify = vim.notify
 vim.notify = function(message, level, opts)
 	T.notifications[#T.notifications + 1] = message

@@ -371,6 +371,12 @@ declare module "#vscode/editor/contrib/linesOperations/browser/copyLinesCommand.
   ) => EditCommand;
 }
 
+declare module "#vscode/editor/contrib/snippet/browser/snippetParser.ts" {
+  export class SnippetParser {
+    parse(value: string): { toString(): string };
+  }
+}
+
 declare module "#vscode/editor/common/textModelEditSource.ts" {
   const editSourceBrand: unique symbol;
   export type TextModelEditSource = { readonly [editSourceBrand]: true };

@@ -137,6 +137,169 @@
           "gitBlob": "f22fff26467c99220388777a3f4d99d0fa89c76c"
         }
       ]
+    },
+    {
+      "name": "markdown-language-features",
+      "repository": "microsoft/vscode",
+      "release": "1.150.0",
+      "commit": "c1c08d4bc39acf595a956a93846b9cd257d466af",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "9480271317925265e806a9a196aaa33410a962fa9d4d1e248a4a5187bc8c9df9",
+          "gitBlob": "0ac28ee234d232ac0691f39cebf95bf6b2a763a5"
+        },
+        {
+          "path": "extensions/markdown-language-features/package.json",
+          "sha256": "47750c17ae9652ce8e017e7ee863e5c4612f3422a7b8a64d58de98cb8aa4eade",
+          "gitBlob": "af45a4cd4ea435bcdb0855d0085ca9f58574fbc2"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/client/inMemoryDocument.ts",
+          "sha256": "8c2e65f0fd4a11347fa249f03df1ff775b62c339737cb31d20036a0b9241e3b9",
+          "gitBlob": "2726adb6de16fd9c6b56876f204c023fc65517fe"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/extensions/yamlPreamble/yamlPreamble.ts",
+          "sha256": "da735b96263bff138220994bc7c344c171c87470bd33da8bf2dded711948220b",
+          "gitBlob": "7f827a4273eaf8153b86a96b3030281e78ddd466"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/languageFeatures/copyFiles/pasteUrlProvider.ts",
+          "sha256": "2f281c899785e072d702e6135262f1fc7104ff95bc533ecd4d97508ce86f47fb",
+          "gitBlob": "faad54e10c342cefc87ac55d027b6ebc9ec46dc5"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/languageFeatures/copyFiles/shared.ts",
+          "sha256": "16c57ef36e27cd2cc94d5e7ea92b2b8165aa9091b708b0a0448dc3e09710fd2a",
+          "gitBlob": "100a596cf6428e8949f07bba8cd29cfb5cef9e58"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/languageFeatures/copyFiles/smartDropOrPaste.ts",
+          "sha256": "2fe89ea1bd447dd7140135523ae4e1ee3a01a651d9e008cbf8be2104b6756ebf",
+          "gitBlob": "deaa4b58212a64f9e15efe3d363bcfe2777cc036"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/languageFeatures/copyFiles/snippets.ts",
+          "sha256": "42ee81346b0df8516c8857bb8df1d178b5221030b26c9f371aad2423725781bf",
+          "gitBlob": "4f50f301cb5a581df0ed0011792eaf43b0892d72"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/markdownEngine.ts",
+          "sha256": "14988cff08af8e86f67c9665c83352094ace585e2d857a5b2d637c8d5bc38650",
+          "gitBlob": "32ab663d499d1db5f5a482123f6225b9f111a43a"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/markdownExtensions.ts",
+          "sha256": "0cf2026046c3fba91be5105b91549cbe6b4677bab9cf42851dd0b7b6336d6ad3",
+          "gitBlob": "88132ddc20400dfae6214df630aa48b2bb85b2e4"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/preview/markdownEditorProtocol.ts",
+          "sha256": "89c0c0cbf49851d168912287dcf96c4fbf96d20126597c6a83abc62622d98256",
+          "gitBlob": "f400d9bb17b3b845723bcdf60818b2ae36b0d179"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/preview/previewConfig.ts",
+          "sha256": "f7bf6a5cae50dc661908c1168e07c8ff26b6683ab753bd32d331855752e2865f",
+          "gitBlob": "821bbb7840595c72b06b2ad12bc193462cb10b43"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/slugify.ts",
+          "sha256": "ed95c6042911bc18463e1ceacce53abf3c252328dacaaa73c847f9cb0d752912",
+          "gitBlob": "645d9ab6ae80e6707879c089e764593dc3876bbd"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/test/engine.ts",
+          "sha256": "496059a9dee1b0e1e45d2b28aae45c02cf5824822556d3ba8acbcf2013e838c7",
+          "gitBlob": "7361d90275c068e46448f5637019c0db774ac874"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/test/nulLogging.ts",
+          "sha256": "ce040f7ec60874f05bf95f7878be0019b250635583a9ad3763033bdb89a0a14a",
+          "gitBlob": "035e7d74c6dc695fac29f75cbdf12ecd0105f2c4"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/test/pasteUrl.test.ts",
+          "sha256": "6a3fac6f3494488d2c5ca8c79b1e88c28b9101ab69c1baa9dda4ccd5b20d7a39",
+          "gitBlob": "45737c354dad51a275a70478059074f94457d55d"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/test/util.ts",
+          "sha256": "b02de6b25e241bd4a5b89f9d724d0020a822d29db39069d1403493439c17a729",
+          "gitBlob": "d50e9ca5db27d8aa250cab869449c90e43da77c0"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/util/arrays.ts",
+          "sha256": "f9128260f30f8a448e030e32bda4c74a417a229568a22593c80b0568c88f0a5c",
+          "gitBlob": "8163fee0c73082949dcef0f06988ea0a38fb952b"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/util/cancellation.ts",
+          "sha256": "7867fea8987e439dd98503c6a727b4db8d00660aeaf41d3eb1a2d9e3abd322f5",
+          "gitBlob": "a0aa6583864e0a5f5b4ca10ced9e90ac91f0ddf5"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/util/dispose.ts",
+          "sha256": "2c186b65909804a63b261487d3a046aa959646d932b0d021f19e844e996616a1",
+          "gitBlob": "1517754b4a7a9cae54ddb8402cb89245edee9529"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/util/document.ts",
+          "sha256": "126db9b1b1b3332470ef7b6b43e9a76235982a6976111327d82a75975091827a",
+          "gitBlob": "856226a7376922aa48aed8921182b80bef71347d"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/util/dom.ts",
+          "sha256": "500798e4e19fe1184de8fcb16ef4b9274a121a2e7d1a71e6c0c17068ce1a36a2",
+          "gitBlob": "68cd47cdbf16c1e29ce95d2484875371ea626acf"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/util/file.ts",
+          "sha256": "064b9d191af4591d0233e53dcfd19355488dd8f053d0e8d47448cfc8ad1f8e6d",
+          "gitBlob": "df745296df46ac1470f14c3693733797c27df699"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/util/mimes.ts",
+          "sha256": "5072b37f47fea395597f52cef8668bff7a501d0633ddafdab9645f1ed8b6f2fd",
+          "gitBlob": "32dcc021815bad9476eb287a54dc4dd50536b51b"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/util/schemes.ts",
+          "sha256": "504c8aee814054fdd0f2920689ce333d57d93ec39627cfd4546f16c5ad658ce1",
+          "gitBlob": "dbb3d14d5e2ad0ff2abadcba182cadc1e20a9b18"
+        },
+        {
+          "path": "extensions/markdown-language-features/src/util/uriList.ts",
+          "sha256": "969bc6ed02c2cf4ace76072eb1c8ff221ac024f24121d6b67c0ec256732f2686",
+          "gitBlob": "8b7f52e568f07ed910662cda08cf9347a3fc331c"
+        },
+        {
+          "path": "extensions/markdown-language-features/tsconfig.json",
+          "sha256": "25fb399893eb0c9accb799984d95e9f8e56d6d6332e2dc3aac96170985189959",
+          "gitBlob": "e5f4c7d1a62dc0660ad7e433e82dab9d3d6256c0"
+        },
+        {
+          "path": "extensions/markdown-math/package.json",
+          "sha256": "4151797dbc1216fcc06a72ed04f6fc70bd8ed3813d02b2a7fcde1d53296aa355",
+          "gitBlob": "71faf484932f251197188310bd6272a3bf501aa6"
+        },
+        {
+          "path": "extensions/markdown-math/src/extension.ts",
+          "sha256": "b5f4f0443d3c0dc2ffadd35a82a10f089449b00892f5d5274caa2c564dc3668c",
+          "gitBlob": "6491b0c145967b2d4049e91c7bb7a839f72e9334"
+        },
+        {
+          "path": "extensions/markdown-math/tsconfig.json",
+          "sha256": "b3ce00c31b11a22edabbd21fbec5991e7b05896d260e5479159a817a90b650be",
+          "gitBlob": "09c0ecce15207bf3ac205b2118621741d0632910"
+        },
+        {
+          "path": "extensions/tsconfig.base.json",
+          "sha256": "f3df7bb184ba02e97c8af11c32038aba10a5481efad2d36d60bb31303059e81a",
+          "gitBlob": "db32799b3ba2551efa1d759bf95766f7a2f12335"
+        }
+      ]
     }
   ]
 }

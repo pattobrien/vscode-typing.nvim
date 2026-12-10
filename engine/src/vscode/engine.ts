@@ -41,6 +41,7 @@ import type {
 } from "#vscode/editor/common/viewModel/viewModelImpl.ts";
 import { CopyLinesCommand } from "#vscode/editor/contrib/linesOperations/browser/copyLinesCommand.ts";
 import { MoveLinesCommand } from "#vscode/editor/contrib/linesOperations/browser/moveLinesCommand.ts";
+import { SnippetParser } from "#vscode/editor/contrib/snippet/browser/snippetParser.ts";
 import { IInstantiationService } from "#vscode/platform/instantiation/common/instantiation.ts";
 import { InstantiationService } from "#vscode/platform/instantiation/common/instantiationService.ts";
 import { ServiceCollection } from "#vscode/platform/instantiation/common/serviceCollection.ts";
@@ -244,6 +245,10 @@ export function registerTokenizer<State extends TokenizerState>(
 
 export function encodeTokenMetadata(languageId: number, type: StandardTokenTypeValue): number {
   return languageId | (type << 8);
+}
+
+export function snippetText(template: string): string {
+  return new SnippetParser().parse(template).toString();
 }
 
 class ComputedEditorOptions implements ComputedOptions {

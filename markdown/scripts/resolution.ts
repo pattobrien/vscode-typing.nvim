@@ -1,6 +1,6 @@
 import { join } from "node:path";
 import type { Plugin } from "esbuild";
-import { packageRoot } from "./upstream.ts";
+import { packageRoot, type UpstreamName } from "./upstream.ts";
 
 export const extensionEntries = ["src/listEditing.ts", "src/editor-context-service/manager.ts"];
 
@@ -12,6 +12,43 @@ export const testEntries = [
 ];
 
 export const extensionFiles = ["LICENSE", "package.json", "tsconfig.json", "tsconfig.base.json"];
+
+const languageFeatures = "extensions/markdown-language-features";
+const math = "extensions/markdown-math";
+
+export const languageFeatureExports = {
+  [`${languageFeatures}/src/languageFeatures/copyFiles/pasteUrlProvider.ts`]:
+    "registerPasteUrlSupport",
+  [`${languageFeatures}/src/markdownEngine.ts`]: "MarkdownItEngine",
+  [`${languageFeatures}/src/slugify.ts`]: "githubSlugifier",
+  [`${languageFeatures}/src/util/cancellation.ts`]: "noopToken",
+  [`${languageFeatures}/src/util/file.ts`]: "markdownLanguageIds",
+  [`${math}/src/extension.ts`]: "activate as activateMath",
+};
+
+export const languageFeatureTestEntries = [`${languageFeatures}/src/test/pasteUrl.test.ts`];
+
+const languageFeatureFiles = [
+  "LICENSE.txt",
+  "extensions/tsconfig.base.json",
+  `${languageFeatures}/package.json`,
+  `${languageFeatures}/tsconfig.json`,
+  `${math}/package.json`,
+  `${math}/tsconfig.json`,
+];
+
+export const languageFeatureAliases = { "markdown-it": "markdown-it-14" };
+
+export const vendored = {
+  "markdown-all-in-one": {
+    entries: [...extensionEntries, ...testEntries],
+    files: extensionFiles,
+  },
+  "markdown-language-features": {
+    entries: [...Object.keys(languageFeatureExports), ...languageFeatureTestEntries],
+    files: languageFeatureFiles,
+  },
+} satisfies Record<UpstreamName, { entries: readonly string[]; files: readonly string[] }>;
 
 const standIns = new Map([
   [

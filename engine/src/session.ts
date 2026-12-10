@@ -3,10 +3,17 @@ import { translate } from "./keys.ts";
 import type { Cursor, RemoteEdit, Segment } from "./keys.ts";
 import { createListEditing, hasListEditing } from "./list-editing.ts";
 import type { ListEditing } from "./list-editing.ts";
-import type { EngineKey } from "./protocol.ts";
+import type { EngineKey, Structure } from "./protocol.ts";
+import { runStructure } from "./structure.ts";
 import { byteToUtf16, minimalReplacement, utf16ToByte } from "./text.ts";
 import { createEditor } from "./vscode/engine.ts";
-import type { ContentChange, Editor, EditorOptions, ModelOptions } from "./vscode/engine.ts";
+import type {
+  ContentChange,
+  ContentRange,
+  Editor,
+  EditorOptions,
+  ModelOptions,
+} from "./vscode/engine.ts";
 
 type Recording = {
   pushes: number;
@@ -18,6 +25,8 @@ export type Session = {
   readonly languageId: string;
   readonly editor: Editor;
   readonly trimAutoWhitespace: boolean;
+  readonly editorOptions: EditorOptions;
+  modelOptions: ModelOptions;
   lines: string[];
   tick: number;
   stale: boolean;
@@ -67,6 +76,8 @@ export function createSession(init: {
     languageId: init.languageId,
     editor,
     trimAutoWhitespace: init.modelOptions.trimAutoWhitespace,
+    editorOptions: init.editorOptions,
+    modelOptions: init.modelOptions,
     lines: editor.linesContent(),
     tick: init.tick,
     stale: false,
@@ -113,14 +124,14 @@ function positionAfter(
   return { lineNumber, column };
 }
 
-export function replaceLines(
-  session: Session,
+export function lineRangeEdit(
+  lines: readonly string[],
   first: number,
   last: number,
   newLines: readonly string[],
-) {
-  const lineCount = session.lines.length;
-  const oldLines = session.lines.slice(first, last);
+): { range: ContentRange; text: string } | undefined {
+  const lineCount = lines.length;
+  const oldLines = lines.slice(first, last);
   let start: { lineNumber: number; column: number };
   let oldText: string;
   let newText: string;
@@ -129,7 +140,7 @@ export function replaceLines(
     oldText = oldLines.map((line) => `${line}\n`).join("");
     newText = newLines.map((line) => `${line}\n`).join("");
   } else if (first > 0) {
-    start = { lineNumber: first, column: (session.lines[first - 1] ?? "").length + 1 };
+    start = { lineNumber: first, column: (lines[first - 1] ?? "").length + 1 };
     oldText = oldLines.length > 0 ? `\n${blockText(oldLines)}` : "";
     newText = newLines.length > 0 ? `\n${blockText(newLines)}` : "";
   } else {
@@ -139,22 +150,33 @@ export function replaceLines(
   }
   const replacement = minimalReplacement(oldText, newText);
   if (replacement.start === replacement.deleteEnd && replacement.start === replacement.insertEnd)
-    return;
+    return undefined;
   const from = positionAfter(start, oldText, replacement.start);
   const to = positionAfter(
     from,
     oldText.slice(replacement.start),
     replacement.deleteEnd - replacement.start,
   );
-  session.editor.applyEdit(
-    {
+  return {
+    range: {
       startLineNumber: from.lineNumber,
       startColumn: from.column,
       endLineNumber: to.lineNumber,
       endColumn: to.column,
     },
-    newText.slice(replacement.start, replacement.insertEnd),
-  );
+    text: newText.slice(replacement.start, replacement.insertEnd),
+  };
+}
+
+export function replaceLines(
+  session: Session,
+  first: number,
+  last: number,
+  newLines: readonly string[],
+) {
+  const edit = lineRangeEdit(session.lines, first, last, newLines);
+  if (!edit) return;
+  session.editor.applyEdit(edit.range, edit.text);
   session.editedSinceCursorSync = true;
 }
 
@@ -219,7 +241,13 @@ function runCoreKey(editor: Editor, key: EngineKey) {
   }
 }
 
-async function runKey(session: Session, key: EngineKey, ui: Partial<EditorUiState>) {
+async function runKey(
+  session: Session,
+  key: EngineKey,
+  ui: Partial<EditorUiState>,
+  structure: Structure | undefined,
+) {
+  if (structure && (await runStructure(session, key, ui, structure))) return;
   const listKey = listKeys[key];
   if (session.listEditing && listKey && (await session.listEditing.dispatch(listKey, ui))) return;
   runCoreKey(session.editor, key);
@@ -233,9 +261,10 @@ export type KeyRequest = {
   anchor?: BytePosition | undefined;
   key: EngineKey;
   ui?: Partial<EditorUiState> | undefined;
+  structure?: Structure | undefined;
 };
 
-function toCursor(session: Session, position: BytePosition): Cursor | undefined {
+export function toCursor(session: Session, position: BytePosition): Cursor | undefined {
   const line = session.lines[position.row];
   if (line === undefined) return undefined;
   return { line: position.row, character: byteToUtf16(line, position.byteCol) };
@@ -260,7 +289,7 @@ export async function handleKey(session: Session, request: KeyRequest): Promise<
   const recording: Recording = { pushes: session.editor.undoElementPushes(), segments: [] };
   session.recording = recording;
   try {
-    await runKey(session, request.key, request.ui ?? {});
+    await runKey(session, request.key, request.ui ?? {}, request.structure);
   } finally {
     session.recording = undefined;
   }

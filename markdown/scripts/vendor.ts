@@ -1,7 +1,7 @@
 import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, relative, resolve } from "node:path";
 import { build } from "esbuild";
-import { extensionEntries, extensionFiles, testEntries, vendoredGraph } from "./resolution.ts";
+import { vendored, vendoredGraph } from "./resolution.ts";
 import {
   ensureCheckout,
   gitBlobId,
@@ -17,10 +17,10 @@ import {
   type Upstream,
 } from "./upstream.ts";
 
-async function moduleClosure(checkout: string): Promise<string[]> {
+async function moduleClosure(checkout: string, entries: readonly string[]): Promise<string[]> {
   const result = await build({
     absWorkingDir: checkout,
-    entryPoints: [...extensionEntries, ...testEntries],
+    entryPoints: [...entries],
     bundle: true,
     write: false,
     metafile: true,
@@ -35,13 +35,10 @@ async function moduleClosure(checkout: string): Promise<string[]> {
     .filter((path) => !path.startsWith(".."));
 }
 
-async function filesFor(checkout: string): Promise<string[]> {
-  return [...extensionFiles, ...(await moduleClosure(checkout))];
-}
-
 async function vendor(upstream: Upstream): Promise<ManifestSource> {
   const checkout = ensureCheckout(upstream);
-  const paths = [...new Set(await filesFor(checkout))].sort();
+  const { entries, files: extras } = vendored[upstream.name];
+  const paths = [...new Set([...extras, ...(await moduleClosure(checkout, entries))])].sort();
   const blobs = listBlobs(upstream, paths);
   const root = sourceRoot(upstream.name);
   const files = paths.map((path): ManifestFile => {

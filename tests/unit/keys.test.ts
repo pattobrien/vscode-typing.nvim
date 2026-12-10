@@ -32,9 +32,9 @@ describe("cursor movement", () => {
 });
 
 describe("translate", () => {
-  test("auto-close inserts the pair and steps back inside", () => {
+  test("auto-close types the closer first so the typed opener is the last character inserted", () => {
     const result = translate([segment(["foo"], ["foo()"])], ["foo()"], at(0, 3), at(0, 4), false);
-    expect(result).toEqual({ keys: "()<C-G>U<Left>", remoteEdits: [] });
+    expect(result).toEqual({ keys: ")<C-G>U<Left>(", remoteEdits: [] });
   });
 
   test("type-over only moves the cursor", () => {

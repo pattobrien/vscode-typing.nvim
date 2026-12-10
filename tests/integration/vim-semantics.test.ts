@@ -116,6 +116,31 @@ describe("Vim insert-mode features", () => {
     expect(await nvim.lua("return _G.typed")).toEqual(expect.arrayContaining(["a", "b", "c"]));
   });
 
+  test("an auto-closed opener is the last character Vim sees before the text change", async () => {
+    await openTypeScript(nvim);
+    await nvim.lua(
+      `vim.g.typed_before_change = {}
+       local last = ""
+       local group = vim.api.nvim_create_augroup("typed_before_change", {})
+       vim.api.nvim_create_autocmd("InsertCharPre", { group = group, buffer = 0, callback = function() last = vim.v.char end })
+       vim.api.nvim_create_autocmd("TextChangedI", { group = group, buffer = 0, callback = function()
+         local seen = vim.g.typed_before_change
+         seen[#seen + 1] = last
+         vim.g.typed_before_change = seen
+       end })`,
+    );
+    await nvim.input("ifoo(");
+    await expectBuffer(nvim, ["foo()"]);
+    await nvim.input('"');
+    await expectBuffer(nvim, ['foo("")']);
+    expect(
+      await nvim.lua(
+        "local seen = vim.g.typed_before_change return { seen[#seen - 1], seen[#seen] }",
+      ),
+    ).toEqual(["(", '"']);
+    await nvim.input("<Esc>");
+  });
+
   test("insert-mode register paste is literal and keeps the mirror", async () => {
     await openTypeScript(nvim);
     await nvim.lua("vim.fn.setreg('a', 'x(y')");

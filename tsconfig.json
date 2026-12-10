@@ -24,6 +24,8 @@
     "engine/scripts",
     "markdown/src",
     "markdown/scripts",
+    "reference/src",
+    "reference/scripts",
     "tests",
     "vite.config.ts"
   ]

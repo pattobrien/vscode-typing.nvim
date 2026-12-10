@@ -2589,6 +2589,11 @@
 			"gitBlob": "3e79cb3436ed19fb182fb21ce70df708353b66bf"
 		},
 		{
+			"path": "src/vs/editor/contrib/snippet/browser/snippetParser.ts",
+			"sha256": "e042ea774eb6ed25cb997ef13e5c51e93ab8777d25859620f18e2fbe8c18c8c7",
+			"gitBlob": "8a76e164db6b0e5fcff3f639330db3cfc5e23fa4"
+		},
+		{
 			"path": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
 			"sha256": "6b5770a41581b0fa14124b712db6f7ac091974bea9a7bfbd6911c28046898f70",
 			"gitBlob": "8e944c23c3f92f4eb506aed66c7a88207e614c81"

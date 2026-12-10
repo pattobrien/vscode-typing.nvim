@@ -71,7 +71,20 @@ const UiState = z
   })
   .partial();
 
-const KeyExtras = z.object({ anchor: BytePosition.optional(), ui: UiState.optional() });
+export const Structure = z.object({
+  view: z.object({ first: z.number().int(), prefixes: z.array(z.number().int()) }).optional(),
+  itemLast: z.number().int().optional(),
+  edits: z
+    .array(z.object({ first: z.number().int(), last: z.number().int(), lines: Lines }))
+    .optional(),
+  cursor: BytePosition.optional(),
+});
+
+const KeyExtras = z.object({
+  anchor: BytePosition.optional(),
+  ui: UiState.optional(),
+  structure: Structure.optional(),
+});
 
 export const KeyParams = z.tuple([
   z.number().int(),
@@ -81,6 +94,14 @@ export const KeyParams = z.tuple([
   z.number().int(),
   EngineKey,
   KeyExtras,
+]);
+export const PasteParams = z.tuple([
+  z.number().int(),
+  BufferId,
+  Tick,
+  BytePosition,
+  BytePosition,
+  z.string(),
 ]);
 export const MirrorParams = z.tuple([BufferId]);
 
@@ -106,3 +127,4 @@ export const RegisterTestLanguageParams = z.tuple([TestLanguage]);
 export type TestLanguage = z.infer<typeof TestLanguage>;
 export type SerializedRegExp = z.infer<typeof SerializedRegExp>;
 export type EngineKey = z.infer<typeof EngineKey>;
+export type Structure = z.infer<typeof Structure>;

@@ -13,9 +13,12 @@ const changed = new EventEmitter<string>();
 
 export const onDidChangeSetting = changed.event;
 
-export function settingValue(key: string): unknown {
+export function settingValue(
+  key: string,
+  defaults: ReadonlyMap<string, unknown> = configurationDefaults,
+): unknown {
   if (userValues.has(key)) return userValues.get(key);
-  if (configurationDefaults.has(key)) return configurationDefaults.get(key);
+  if (defaults.has(key)) return defaults.get(key);
   return coreDefaults.get(key);
 }
 
@@ -25,15 +28,19 @@ export function updateSetting(key: string, value: unknown): void {
   changed.fire(key);
 }
 
-export function getConfiguration(section?: string) {
-  const qualify = (key: string) =>
-    section === undefined || section === "" ? key : `${section}.${key}`;
-  return {
-    get(key: string, defaultValue?: unknown): unknown {
-      const value = settingValue(qualify(key));
-      return value === undefined ? defaultValue : value;
-    },
-    has: (key: string) => settingValue(qualify(key)) !== undefined,
-    update: async (key: string, value: unknown) => updateSetting(qualify(key), value),
+export function configurationWith(defaults: ReadonlyMap<string, unknown>) {
+  return (section?: string) => {
+    const qualify = (key: string) =>
+      section === undefined || section === "" ? key : `${section}.${key}`;
+    return {
+      get(key: string, defaultValue?: unknown): unknown {
+        const value = settingValue(qualify(key), defaults);
+        return value === undefined ? defaultValue : value;
+      },
+      has: (key: string) => settingValue(qualify(key), defaults) !== undefined,
+      update: async (key: string, value: unknown) => updateSetting(qualify(key), value),
+    };
   };
 }
+
+export const getConfiguration = configurationWith(configurationDefaults);

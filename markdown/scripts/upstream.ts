@@ -13,7 +13,7 @@ const cacheRoot = join(packageRoot, ".cache", "upstream");
 const Commit = z.string().regex(/^[0-9a-f]{40}$/);
 
 const Upstream = z.object({
-  name: z.literal("markdown-all-in-one"),
+  name: z.enum(["markdown-all-in-one", "markdown-language-features"]),
   repository: z.string(),
   release: z.string(),
   commit: Commit,
@@ -38,12 +38,37 @@ export const sparsePatterns = {
     "/tsconfig.base.json",
     "/src/",
   ],
+  "markdown-language-features": [
+    "/LICENSE.txt",
+    "/extensions/tsconfig.base.json",
+    "/extensions/markdown-language-features/package.json",
+    "/extensions/markdown-language-features/tsconfig.json",
+    "/extensions/markdown-language-features/src/",
+    "/extensions/markdown-math/package.json",
+    "/extensions/markdown-math/tsconfig.json",
+    "/extensions/markdown-math/src/",
+  ],
 } satisfies Record<UpstreamName, readonly string[]>;
 
+const VscodePin = z.object({ repository: z.string(), tag: z.string(), commit: Commit });
+
+function languageFeatures(): Upstream {
+  const pin = VscodePin.parse(
+    JSON.parse(readFileSync(join(packageRoot, "..", "conformance", "upstream.json"), "utf8")),
+  );
+  return {
+    name: "markdown-language-features",
+    repository: pin.repository,
+    release: pin.tag,
+    commit: pin.commit,
+  };
+}
+
 export function readUpstreams(): Upstream[] {
-  return z
+  const pinned = z
     .array(Upstream)
     .parse(JSON.parse(readFileSync(join(packageRoot, "upstream.json"), "utf8")));
+  return [...pinned, languageFeatures()];
 }
 
 export function readManifest(): Manifest {
