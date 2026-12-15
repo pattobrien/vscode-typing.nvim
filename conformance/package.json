@@ -20,5 +20,12 @@
     "mocha": "^10.8.2",
     "sinon": "^12.0.1",
     "typescript": "^7.0.2"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    }
   }
 }
