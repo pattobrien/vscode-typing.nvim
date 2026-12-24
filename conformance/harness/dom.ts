@@ -24,20 +24,5 @@ for (const key of keys) {
 	target[key] = typeof value === 'function' && /^[a-z]/.test(key) ? value.bind(window) : value;
 }
 
-class StaticMediaQueryList extends window.EventTarget {
-	readonly media: string;
-	readonly matches = false;
-	onchange: ((event: Event) => void) | null = null;
-	constructor(media: string) {
-		super();
-		this.media = media;
-	}
-	addListener(): void { }
-	removeListener(): void { }
-}
-
-const matchMedia = (media: string) => new StaticMediaQueryList(media);
-Object.defineProperty(window, 'matchMedia', { value: matchMedia, configurable: true, writable: true });
-target['matchMedia'] = matchMedia;
 target['window'] = window;
 target['self'] = window;
