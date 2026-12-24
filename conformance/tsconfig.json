@@ -1,11 +1,11 @@
 {
   "compilerOptions": {
-    "target": "es2024",
+    "target": "es2026",
     "noUncheckedIndexedAccess": true,
     "exactOptionalPropertyTypes": true,
     "module": "nodenext",
     "moduleResolution": "nodenext",
-    "lib": ["ES2024", "DOM"],
+    "lib": ["ES2026", "DOM"],
     "strict": true,
     "noEmit": true,
     "allowImportingTsExtensions": true,
