@@ -1,3 +1,4 @@
 node_modules/
 engine/dist/
 markdown/dist/
+!engine/languages/**/dist/
